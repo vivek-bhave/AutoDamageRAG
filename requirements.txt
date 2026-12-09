@@ -1,0 +1,43 @@
+
+# Core RAG Framework
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+
+# Vector Database
+chromadb
+langchain-chroma
+
+# Embeddings
+sentence-transformers
+langchain-huggingface
+
+# LLM - Groq
+langchain-groq
+
+# PDF Processing
+pypdf
+
+# Evaluation
+deepeval
+sentry-sdk>=2.40
+
+# Custom Retrieval Metrics
+scikit-learn
+# Experiment Tracking
+mlflow
+
+# Application
+streamlit
+
+# Configuration and Environment
+python-dotenv
+PyYAML
+
+# Data Analysis and Visualization
+pandas
+matplotlib
+
+# Testing
+pytest

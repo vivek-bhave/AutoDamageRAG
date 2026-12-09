@@ -1,0 +1,66 @@
+cost-aware-rag/
+│
+├── app.py
+├── main.py
+├── pyproject.toml
+├── .env
+├── .gitignore
+├── README.md
+│
+├── configs/
+│   ├── default.yaml
+│   └── experiments.yaml
+│
+├── data/
+│   ├── documents/
+│   └── evaluation/
+│       └── test_dataset.json
+│
+├── src/
+│   ├── __init__.py
+│   │
+│   ├── rag/
+│   │   ├── __init__.py
+│   │   ├── ingestion.py
+│   │   ├── chunking.py
+│   │   ├── embeddings.py
+│   │   ├── vector_store.py
+│   │   ├── retriever.py
+│   │   ├── reranker.py
+│   │   ├── generator.py
+│   │   └── pipeline.py
+│   │
+│   └── experiments/
+│       ├── __init__.py
+│       ├── run_experiment.py
+│       ├── experiment_config.py
+│       ├── dependency_manager.py
+│       └── tracking.py
+│
+├── evals/
+│   ├── __init__.py
+│   ├── eval_retriever.py
+│   ├── eval_generator.py
+│   ├── eval_rag_pipeline.py
+│   ├── eval_application.py
+│   ├── eval_cost.py
+│   ├── eval_latency.py
+│   └── compare.py
+│
+├── goldens/
+│   ├── retriever_goldens.json
+│   ├── generator_goldens.json
+│   └── rag_goldens.json
+│
+├── vector_db/
+│
+├── results/
+│   ├── experiment_results.csv
+│   └── plots/
+│
+├── mlruns/
+│
+└── tests/
+    ├── test_retriever.py
+    ├── test_generator.py
+    └── test_pipeline.py

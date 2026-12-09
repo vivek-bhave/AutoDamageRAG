@@ -1,0 +1,614 @@
+[
+  {
+    "id": "g029",
+    "query": "What expenses are covered under the Key Protect add-on if the insured vehicle's keys are lost, stolen or damaged?",
+    "ideal_answer": "The Key Protect add-on covers the cost of repairing or replacing vehicle keys, locks and locksets, including locksmith charges, when keys are lost, misplaced, stolen or damaged, or when the lock is broken during burglary, attempted burglary, theft or attempted theft. In cases of theft, burglary, misplacement or loss of keys, the entire set comprising the key, lock and lockset is replaced. Claims arising from burglary or theft require an acknowledgement from the Police Authority, and replacements must be of the same nature and kind as the original. The cover is available for private cars up to 10 years of age.",
+    "source": "toyota-add-on-covers--private-carA029-20260216140355-798960096418(5).pdf",
+    "section": [
+      "KEY PROTECT"
+    ],
+    "page_number": [
+      2
+    ],
+    "reference_context": [
+      "The Company hereby undertakes to indemnify the Insured the cost incurred towards repairing/ replacing the vehicle keys which are lost, misplaced, stolen or the vehicle lock is broken at the time of burglary or attempted burglary, theft or attempted theft, damage to the keys arising out of an accident by a new set of lock/ lock set (including lock mechanism) & keys including locksmith charges during the Policy Period.",
+      "A claim resulting from burglary or theft is supported by an acknowledgement from the Police Authority.",
+      "The replaced keys/ lock/ lockset should be of same nature and kind as the one for which the claim is being made.",
+      "In case of theft/burglary/misplace/loss of key(s), entire set comprising of key, lock and lockset would be replaced."
+    ]
+  },
+  {
+    "id": "g007",
+    "query": "If my insured two-wheeler is stolen and never recovered, can the Return to Invoice add-on pay the original invoice value?",
+    "ideal_answer": "The Return to Invoice add-on provides for payment of the vehicle's replacement value as per the invoice in the event of an admissible Total Loss or Constructive Total Loss following an accident, or theft during the insurance period where the vehicle is not recovered. If the vehicle is no longer manufactured, the payment is based on its original invoice value at the time of purchase. The claim must be valid and admissible under Section I (Own Damage). Theft claims without an FIR, inadmissible Total Loss or Constructive Total Loss claims, and claims involving separately invoiced non-built-in accessories that are not insured or mentioned in the policy schedule are excluded.",
+    "source": "Twowheeler-Addons-671038810446(3).pdf",
+    "section": [
+      "RETURN TO INVOICE",
+      "Special Exclusion(s)"
+    ],
+    "page_number": [
+      4,
+      5
+    ],
+    "reference_context": [
+      "In consideration of the payment of an additional premium it is hereby understood and agreed that the Company undertakes to pay in case of a Total Loss / Constructive Total Loss following an accident or if the insured vehicle is stolen during the period of insurance and not recovered, leading to a valid and admissible claim under Section I (Own Damage) of Two Wheeler Package Policy.",
+      "1. Replacement value of the vehicle as per the invoice;\n2. If the vehicle is not manufactured any more than the original value (as per invoice) of the vehicle at the time of purchase.",
+      "The Company will not be liable for\n1. Total Loss /Constructive Total Loss/theft claims not admissible under Section I of this policy\n2. Theft claims where FIR has not been lodged;\n3. Any non built-in accessories electrical / non electrical / electronic including bi-fuel kit or fibre glass fuel tanks mentioned separately in the Invoice but not insured / mentioned in the Policy Schedule."
+    ]
+  },
+  {
+    "id": "g071",
+    "query": "Does the Zero Depreciation Claim add-on cover tyres, and if I buy Tyre Secure instead, how is the payout calculated?",
+    "ideal_answer": "No, the Zero Depreciation Claim add-on explicitly excludes tyres. Under the Tyre Secure add-on, accidental damage to tyres and tubes (such as burst, bulge, cut, or puncture, even without damage to the rest of the vehicle, for up to 4 tyres) is indemnified based on the mean residual tread depth at the time of loss: 90% for 5.6 mm or more, 75% for 4.2 mm to less than 5.6 mm, 60% for 2.8 mm to less than 4.2 mm, and Nil (0%) if the residual tread depth is less than 2.8 mm.",
+    "source": "private-car-Addons-879219051916.pdf",
+    "section": [
+      "ZERO DEPRECIATION CLAIM",
+      "TYRE SECURE"
+    ],
+    "page_number": [
+      7,
+      8,
+      9
+    ],
+    "reference_context": [
+      "Exclusion: This cover excludes tyres.",
+      "1) The basis of indemnity shall be assessed based on unused tread depth of the damaged tyre at the time of loss and shall be payable as per Table 1. Table 1 Sr. No. Mean residual tread depth in mm Indemnity payable 1 >= 5.6 mm 90% 2 <5.6 mm and >=4.2 mm 75% 3 <4.2 mm and >=2.8 mm 60% 4 <2.8 mm Nil",
+      "2) Maximum 4 numbers of tyres are covered under the add on cover."
+    ]
+  },
+  {
+    "id": "g063",
+    "query": "What coverage and exclusions apply if I extend my private car policy to cover a trailer under IMT.30?",
+    "ideal_answer": "Under Endorsement IMT.30 (applicable to Private Cars only), payment of an additional premium extends policy indemnity to the specified registered trailer up to its declared IDV, provided that the term Trailer does not include its contents or anything contained thereon, and the indemnity does not apply in respect of death or bodily injury to any person.",
+    "source": "standalone-motor-own-damage-cover-private-cars-318519217227.pdf",
+    "section": [
+      "ENDORSEMENT WORDINGS",
+      "IMT. 30. Trailers. (Applicable to Private Cars Only)"
+    ],
+    "page_number": [
+      14
+    ],
+    "reference_context": [
+      "In consideration of the payment of an additional premium it is hereby understood and agreed that the indemnity granted by this policy shall extend to apply to the Trailer (Registration No )\" Provided always that, *a. the IDV of such Trailer shall be deemed not to exceed ** b. the term \"Trailer\" shall not include its contents or anything contained thereon. c. such indemnity shall not apply in respect of death or bodily injury to any person Subject otherwise to the terms, conditions limitations and exceptions of this policy."
+    ]
+  },
+  {
+    "id": "g058",
+    "query": "What are the timelines for surveyor assignment, workshop visit, and survey report submission for a private car claim?",
+    "ideal_answer": "A surveyor is assigned immediately and within 24 hours of receiving claim intimation. If the car is already at the workshop, the surveyor will visit within 4 working hours of intimation. The surveyor must share an interim report with the Company within 15 days from the date of first appointment and submit the final report within 15 days (unless an extension is sought due to exceptions or replacement/reinstatement difficulties).",
+    "source": "standalone-motor-own-damage-cover-private-cars-318519217227.pdf",
+    "section": [
+      "Claims process",
+      "B) Survey of loss"
+    ],
+    "page_number": [
+      6,
+      7
+    ],
+    "reference_context": [
+      "1. Surveyor is assigned on immediate basis and in any case within 24 hours of the receipt of intimation from the insured.",
+      "3. The Surveyor will co-ordinate with the Insured and if the vehicle is already in the workshop, surveyor will visit the workshop within 4 working hours of Intimation,.",
+      "4. The Surveyor assesses the loss based and shares an interim report with the Company within the shortest time but not later than15days from the date of first appointment.",
+      "6. The surveyor shall submit a report with within 15 days to the Company. In case of any exception in terms or circumstances or any difficulty associated with replacement/reinstatement, the surveyor can seek for an extension from the Company for submission of his report."
+    ]
+  },
+  {
+    "id": "g036",
+    "query": "What are the time excess periods for the first and second EMI Cover options, and how many claims are allowed during the policy period?",
+    "ideal_answer": "The time excess for the first EMI Cover option is 15 days, while the time excess for the second EMI Cover option is 45 days. Only one claim is allowed during the policy period. The number of monthly instalments payable depends on the option exercised by the insured at the time of policy issuance and is subject to the repair period exceeding the applicable time excess.",
+    "source": "toyota-add-on-covers---pcv-916754555107.pdf",
+    "section": "EMI COVER",
+    "page_number": 9,
+    "reference_context": "Only 1 claim is allowed during the policy period. Time Excess (No. of Days beyond which company is liable to pay) for 1st EMI cover is 15 Days and for 2nd EMI cover is 45 Days. Number of monthly instalments payable will depend on option exercised by the insured at the time of policy issuance and is subject to repair time exceeding the Time Excess specified for each option."
+  },
+  {
+    "id": "g027",
+    "query": "What does the Nil Depreciation Cover provide, and what are its eligibility and claim limits?",
+    "ideal_answer": "The Nil Depreciation Cover indemnifies depreciation on the replacement of parts for Partial Loss Claims. It is available for private cars up to 10 years of age, does not permit midterm inclusion, and has no limit on the number of claims during the policy period. Total Loss and Constructive Total Loss claims are settled on the basis of the Insured Declared Value (IDV).",
+    "source": "toyota-add-on-covers--private-carA029-20260216140355-798960096418(5).pdf",
+    "section": [
+      "NIL DEPRECIATION COVER"
+    ],
+    "page_number": [
+      1
+    ],
+    "reference_context": [
+      "Depreciation on replacement of parts for Partial Loss Claims.",
+      "Midterm inclusion of cover is not permitted.",
+      "Available for private cars up to the age of 10 years only.",
+      "No limit on the number of claims during the policy period.",
+      "Total Loss and Constructive Total Loss will be settled on the basis of IDV."
+    ]
+  },
+  {
+    "id": "g140",
+    "query": "What are the maximum reimbursement limits for towing/protecting a disabled two-wheeler and authorizing emergency repairs without prior insurer approval, and how are tyre/tube damage and painting depreciation calculated under Section I?",
+    "ideal_answer": "Under Section I (Loss of or Damage to the Vehicle Insured), if the two-wheeler is disabled by covered loss or damage, the Company bears the reasonable cost of protection, removal to the nearest repairer, and redelivery to the insured up to a maximum of Rs. 300/- in respect of any one accident. The insured may authorize emergency repairs necessitated by covered damage without prior approval provided the estimated cost (including replacements) does not exceed Rs. 150/-, a detailed cost estimate is furnished forthwith to the Company, and the insured gives every assistance to verify necessity and reasonableness. Additionally, damage to tyres and tubes is covered only if the insured vehicle is damaged at the same time (limited to 50% of replacement cost), and painting charges incur a 50% depreciation rate solely on the material cost, which is treated as 25% of total painting charges in a consolidated bill.",
+    "source": "2.two-wheeler-package-policy---policy-wording-547472571509.pdf",
+    "section": [
+      "SECTION I: LOSS OF OR DAMAGE TO THE VEHICLE INSURED"
+    ],
+    "page_number": [
+      1,
+      2
+    ],
+    "reference_context": [
+      "5. Rate of Depreciation for Painting: In the case of painting, the depreciation rate of 50% shall be applied only on the material cost of total painting charges. In case of a consolidated bill for painting charges, the material component shall be considered as 25% of total painting charges for the purpose of applying the depreciation.",
+      "(b) damage to Tyres and Tubes unless the vehicle insured is damaged at the same time in which case the liability of the company shall be limited to 50% of the cost of replacement.",
+      "In the event of the vehicle being disabled by reason of loss or damage covered under this Policy the Company will bear the reasonable cost of protection and removal to the nearest repairer and redelivery to the insured but not exceeding in all Rs. 300/- in respect of any one accident.",
+      "The insured may authorize the repair of the vehicle necessitated by damage for which the Company may be liable under this Policy provided that:- (a) the estimated cost of such repair including replacements, if any, does not exceed Rs.150/- (b) the Company is furnished forthwith a detailed estimate of the cost of repairs and (c) the insured shall give the Company every assistance to see that such repair is necessary and the charges are reasonable."
+    ]
+  },
+  {
+    "id": "g023",
+    "query": "What steps must I take to notify the insurer after an accident or theft that may result in an insurance claim?",
+    "ideal_answer": "The insured must immediately notify the company in writing after any accidental loss or damage and provide all information and assistance requested by the company. Any claim letters, writs, summonses or legal processes received must also be forwarded immediately. If the insured becomes aware of an impending prosecution, inquest or fatal inquiry connected with the occurrence, written notice must be given immediately. In case of theft or a criminal act that may result in a claim, the insured must immediately notify the police and cooperate with the company in securing the conviction of the offender.",
+    "source": "trailers-package---policy-wording-812070588067(2).pdf",
+    "section": [
+      "CONDITIONS"
+    ],
+    "page_number": [
+      4
+    ],
+    "reference_context": [
+      "Notice shall be given in writing to the Company immediately upon the occurrence of any accidental loss or damage and in the event of any claim and thereafter the insured shall give all such information and assistance as the Company shall require.",
+      "Every letter claim writ summons and/or process or copy thereof shall be forwarded to the Company immediately on receipt by the insured.",
+      "Notice shall also be given in writing to the Company immediately the insured shall have knowledge of any impending prosecution Inquest or Fatal Inquiry in respect of any occurrence which may give rise to a claim under this policy.",
+      "In case of theft or criminal act which may be the subject of a claim under this policy the insured shall give immediate notice to the police and co-operate with the company in securing the conviction of the offender."
+    ]
+  },
+  {
+    "id": "g109",
+    "query": "What happens to my Private Car Package Policy if the sole insured dies, and what documents must legal heirs submit to transfer it?",
+    "ideal_answer": "Under Condition 8, in the event of the death of the sole insured, the policy does not immediately lapse; it remains valid for three months from the date of death or until the policy expires, whichever is earlier. Within that period, the legal heir(s) to whom custody and use of the vehicle pass may apply to have the policy transferred into their name(s) or obtain a new policy by submitting an application accompanied by: (a) the Death Certificate of the insured, (b) Proof of title to the vehicle, and (c) the Original Policy.",
+    "source": "motor-insurance--pricing-revision--private-cars-874041984563.pdf",
+    "section": [
+      "CONDITIONS"
+    ],
+    "page_number": [
+      4
+    ],
+    "reference_context": [
+      "8. In the event of the death of the sole insured, this policy will not immediately lapse but will remain valid for a period of three months from the date of the death of insured or until the expiry of this policy (whichever is earlier). During the said period, legal heir(s) of the insured to whom the custody and use of the Motor Vehicle passes may apply to have this Policy transferred to the name(s) of the heir(s) or obtain a new insurance policy for the Motor Vehicle. Where such legal heir(s) desire(s) to apply for transfer of this policy or obtain a new policy for the vehicle such heir(s) should make an application to the Company accordingly within the aforesaid period. All such applications should be accompanied by:- a) Death Certificate in respect of the insured b) Proof of title to the vehicle c) Original Policy"
+    ]
+  },
+  {
+    "id": "g009",
+    "query": "My two-wheeler's engine was damaged after water entered it while the vehicle was submerged in a waterlogged area. Can the Drive Through Protection for Engine add-on cover the damage?",
+    "ideal_answer": "The Drive Through Protection for Engine add-on covers the engine, including its block and child parts, along with the gearbox, when damage is caused by water entering the engine or leakage of lubricating oil from the engine or assembly due to accidental damage. For water damage, there must be evidence that the vehicle was submerged or had stopped in a waterlogged area. For lubricating oil leakage, visible evidence of accidental damage to the engine or respective assembly is required. The insured must take all reasonable precautions to avoid or prevent aggravation of the damage. The benefit is limited to one claim paid or pending during each policy year. The cost of lubricating oils, damage covered under a manufacturer's warranty or recall campaign, and increased damage, including corrosion, due to delay in intimation or retrieving the vehicle from a waterlogged area are excluded.",
+    "source": "Twowheeler-Addons-671038810446(3).pdf",
+    "section": [
+      "DRIVE THROUGH PROTECTION FOR ENGINE",
+      "Special condition(s)"
+    ],
+    "page_number": [
+      6
+    ],
+    "reference_context": [
+      "In consideration of the payment of an additional premium it is hereby understood and agreed that the Company undertakes to provide cover to the engine of Insured vehicle including its block and child parts along with the gear box provided, the loss or damage is due to the ingress of water in the engine or leakage of lubricating oil from the engine/assembly due to accidental damage.",
+      "1. Water damage cover will commence only when the raisin evidence of vehicle is being sumerged or having stopped in water logged area.\n2. Leakage of lubricating oil cover (peril) will commence provided there is a visible evidence of accidental damage to the engine or respective assembly.\n3. All reasonable precautions are taken to avoid any loss or damage and also to prevent aggravation of loss.\n4. The benefit will be available for not more than one claim paid or pending during each policy year.",
+      "The Company will not be liable for\n1. Cost of Lubricating oils used in the assembly.\n2. Loss or damage covered under Manufacturer's Warranty or recall campaign.\n3. Increase in loss or damage including corrosion due to delay in intimation and / or retrieving the vehicle from water logged area by the Insured."
+    ]
+  },
+  {
+    "id": "g008",
+    "query": "My two-wheeler took 5 days to repair after an admissible partial-loss claim. How much cash allowance will I receive, and from which date is the allowance calculated?",
+    "ideal_answer": "The Cash Allowance add-on pays Rs. 200 per day for a valid and admissible Section I (Own Damage) claim. For partial-loss repairs, the maximum payable period is 10 days. Although there is a three-day franchise, if the repair period exceeds three days, the allowance is paid for the full number of days taken for repair, subject to the 10-day maximum. Therefore, for a five-day repair period, the allowance would be Rs. 1,000. Entitlement starts when the vehicle is delivered to the workshop and the insurer is informed, and ends when the workshop informs the insured that the vehicle is ready for delivery. The benefit is limited to one claim paid or pending per policy year. Delays caused by the unavailability of parts or materials at the workshop are not payable.",
+    "source": "Twowheeler-Addons-671038810446(3).pdf",
+    "section": [
+      "CASH ALLOWANCE",
+      "Special Conditions"
+    ],
+    "page_number": [
+      5
+    ],
+    "reference_context": [
+      "In consideration of the payment of an additional premium it is hereby understood and agreed that the Company undertakes to pay you Cash Allowance of Rs 200 per day if claim under Section I (Own Damage) of Two Wheeler Package Insurance is valid and admissible. This is subject to the following:",
+      "1. The cash allowance will be paid for maximum period of 10 days in case of repair for partial loss only.\n2. The cash allowance will be subject to a franchise of 3 days and this will be counted from the date of survey. Franchise hereby would mean deductible wherein the Company makes no payment if repair period is less than 3 days. However If the repair period is more than 3 days it is paid for full number of days taken for repair subject to maximum period of 10 days.\n3. The entitlement for cash allowance will start from the day the vehicle is delivered to the workshop and intimated to us and shall end on the day when workshop intimates to the insured to take delivery of the vehicle.\n4. The benefit will be available for not more than one claim paid or pending during each policy year.",
+      "Cash allowance will not be paid for the period for which vehicle may be stuck for repair due to non-availability of any part/and or material at workshop."
+    ]
+  },
+  {
+    "id": "g024",
+    "query": "Can the insurance company accept a delayed claim notification or late submission of claim documents if the delay was beyond my control?",
+    "ideal_answer": "The company may condone delays in claim intimation or document submission on merit when it is established that the delay occurred due to reasons beyond the insured's control. However, such a delay will not be condoned if the claim would otherwise have been rejected even if it had been reported within the required time.",
+    "source": "trailers-package---policy-wording-812070588067(2).pdf",
+    "section": [
+      "CONDITIONS",
+      "Condonation of delay"
+    ],
+    "page_number": [
+      4
+    ],
+    "reference_context": [
+      "The Company may condone delay in claim intimation/ document submission on merit, where it is proved that delay in reporting of claim or submission of claim documents, is due to reasons beyond the control of the insured.",
+      "Notwithstanding the above, delay in claim intimation or submission of claim documents due to reasons beyond the control of the insured shall not be condoned where such claims would have otherwise been rejected even if reported in time."
+    ]
+  },
+  {
+    "id": "g056",
+    "query": "If I switch insurers and do not have proof of my previous No Claim Bonus, how can I still claim it and what is the risk if I am wrong?",
+    "ideal_answer": "If you cannot produce evidence such as a renewal notice or confirmation letter from your previous insurer, the claimed NCB may still be permitted if you submit a signed declaration confirming the NCB rate is correct and that no claim arose in the expiring policy period (along with a copy of the expiring policy). However, if this declaration is found to be incorrect, all benefits under Section I of the policy will stand forfeited.",
+    "source": "standalone-motor-own-damage-cover-private-cars-318519217227.pdf",
+    "section": [
+      "CONDITIONS"
+    ],
+    "page_number": [
+      6
+    ],
+    "reference_context": [
+      "Where the insured is unable to produce such evidence of NCB entitlement from the previous insurer, the claimed NCB may be permitted after obtaining from the insured a declaration as per the following wording: \"I / We declare that the rate of NCB claimed by me/us is correct and that no claim as arisen in the expiring policy period (copy of the policy enclosed). I/We further undertake that if this declaration is found to be incorrect, all benefits under the policy in respect of Section I of the Policy will stand forfeited.\""
+    ]
+  },
+  {
+    "id": "g060",
+    "query": "What happens to my insurance coverage if I lay up my private car in a garage during a declared period under IMT.11.A?",
+    "ideal_answer": "During the declared lay-up period when the vehicle is in a garage and not in use, all insurer liability is suspended except for loss or damage caused by fire, explosion, self-ignition, lightning, burglary, housebreaking, theft, riot, strike, malicious damage, terrorism, storm, tempest, flood, inundation, or earthquake perils. In return, you can opt either for a specified deduction from the next renewal premium (with NCB calculated on the renewal premium after that deduction) or an extension of the policy period upon paying additional premium for the Fire and/or Theft cover during the lay-up period.",
+    "source": "standalone-motor-own-damage-cover-private-cars-318519217227.pdf",
+    "section": [
+      "ENDORSEMENT WORDINGS",
+      "IMT. 11. A. Vehicle Laid Up(Lay up period declared)"
+    ],
+    "page_number": [
+      10
+    ],
+    "reference_context": [
+      "Notwithstanding anything to the contrary contained herein it is hereby understood and agreed that from to the vehicle insured is laid up in garage and not in use and during this period all liability of the insurer under this policy in respect of the vehicle insured is suspended SAVE ONLY IN RESPECT OF LOSS OR DAMAGE TO THE SAID VEHICLE CAUSED BY FIRE EXPLOSION SELF IGNITION OR LIGHTNING OR BURGLARY, HOUSEBREAKING, THEFT OR RIOT STRIKE MALICIOUS DAMAGE TERRORISM OR STORM TEMPEST FLOOD INUNDATION OR EARTHQUAKE PERILS, in consideration whereof a. # the insurer will deduct from the next renewal premium the sum of Rs. * and the No Claim Bonus (if any) shall be calculated on the next renewal premium after deduction of such sum. b. # the period of insurance by this policy is extended to In view of the payment of an additional premium of Rs. **"
+    ]
+  },
+  {
+    "id": "g130",
+    "query": "How are depreciation deductions calculated on replaced parts and painting charges under Section I, and when does the Goods Carrying Vehicle Package Policy cover tyre/tube damage or stolen accessories?",
+    "ideal_answer": "Under Section I (Loss of or Damage to the Vehicle Insured), replaced parts are subject to depreciation of 50% for rubber/nylon/plastic parts, tyres, tubes, batteries, and air bags; 30% for fibre glass components; Nil for glass parts; and an age-based schedule from Nil (up to 6 months) to 50% (exceeding 10 years) for all other parts including wooden parts. For painting charges, a 50% depreciation rate applies only to the material cost, which is treated as 25% of total painting charges in a consolidated bill. Additionally, damage to tyres and tubes is covered only if the insured vehicle is damaged at the same time (limited to 50% of replacement cost), and burglary, housebreaking, or theft of accessories is covered only if the insured vehicle is stolen at the same time.",
+    "source": "gcv-package---policy-wording-766167832011.pdf",
+    "section": [
+      "SECTION I - LOSS OF OR DAMAGE TO THE VEHICLE INSURED"
+    ],
+    "page_number": [
+      1
+    ],
+    "reference_context": [
+      "Subject to a deduction for depreciation at the rates mentioned below in respect of parts replaced : 1. For all rubber/nylon/plastic parts, tyres, tubes, batteries and air bags - 50% 2. For fibre glass components - 30% 3. For all parts made of glass - Nil 4. Rate of depreciation for all other parts including wooden parts will be as per the following schedule ... 5. Rate of Depreciation for painting: In the case of painting, the depreciation rate of 50% shall be applied only on the material cost of total painting charges. In case of a consolidated bill for painting charges, the material component shall be considered as 25% of total painting charges for the purpose of applying the depreciation.",
+      "nor for loss of or damage to accessories by burglary, housebreaking or theft unless such insured vehicle is stolen at the same time. b. damage to Tyres and Tubes unless the vehicle insured is damaged at the same time in which case the liability of the company shall be limited to 50% of the cost of replacement."
+    ]
+  },
+  {
+    "id": "g152",
+    "query": "What perils and repair expenses are covered under the EV Electric Motor Cover (Cover 2), and what customer obligation and specific exclusions apply?",
+    "ideal_answer": "Upon payment of an additional premium, Cover 2 (Electric Motor Cover) indemnifies loss or damage to the insured EV's propulsion motor and/or its related internal child parts arising out of water ingression and/or leakage of oil or grease. Covered expenses include the repair or replacement of the propulsion motor and related internal child parts, labour costs incurred to overhaul the damaged propulsion motor, and other machining charges prescribed by the manufacturer. Under Customer Obligations, the customer must follow all precautionary measures when the vehicle is stopped or parked in a water-logged area for a considerable amount of time, and the cover specifically excludes: (i) any loss concurrently covered under a manufacturer's warranty, recall campaign, or other package, and (ii) any consequential loss arising out of the covered damage.",
+    "source": "EVMotorAddOns-737446523799.pdf",
+    "section": [
+      "COVER 2: ELECTRIC MOTOR COVER"
+    ],
+    "page_number": [
+      3
+    ],
+    "reference_context": [
+      "On the payment of additional premium, the Company agrees to indemnify the Insured for loss or damage to the propulsion motor and/or its related Internal child parts of the Insured vehicle arising out of Water ingression and / or leakage of any oil or grease subject otherwise to the terms, exceptions, deductibles, conditions and limitations of the Policy.",
+      "The Company will indemnify for the following: • Repair/replacement of propulsion motor and related Internal child parts. Labour cost incurred to overhaul the damaged propulsion motor • Other machining charges as prescribed by the manufacturer.",
+      "CUSTOMER OBLIGATIONS: 1. Customer to follow all precautionary measures for a vehicle that is stopped or parked in a water-logged area for a considerable amount of time. SPECIFIC EXCLUSIONS: i. Where a loss is covered under any manufacturer's warranty or recall campaign or under any other such package at the same time. ii. Any consequential loss arising out of the loss or damage specified under this cover."
+    ]
+  },
+  {
+    "id": "g051",
+    "query": "Up to what repair cost limit can I authorise immediate repairs on my private car without waiting for the insurer, and what conditions apply?",
+    "ideal_answer": "You may authorise repairs necessitated by damage for which the Company may be liable provided that: (a) the estimated cost of repair including replacements does not exceed Rs. 500/-, (b) the Company is furnished forthwith with a detailed estimate of the cost of repairs, and (c) you give the Company every assistance to verify that the repair is necessary and the charges are reasonable.",
+    "source": "standalone-motor-own-damage-cover-private-cars-318519217227.pdf",
+    "section": [
+      "SECTION : LOSS OF OR DAMAGE TO THE VEHICLE INSURED"
+    ],
+    "page_number": [
+      2
+    ],
+    "reference_context": [
+      "The insured may authorise the repair of the vehicle necessitated by damage for which the Company may be liable under this Policy provided that:- (a) the estimated cost of such repair including replacements, if any, does not exceed Rs.500/- (b) the Company is furnished forthwith a detailed estimate of the cost of repairs and (c) the insured shall give the Company every assistance to see that such repair is necessary and the charges are reasonable."
+    ]
+  },
+  {
+    "id": "g108",
+    "query": "What is the maximum repair cost I can authorize on my own after an accident without prior insurer approval, and how much is covered for towing a disabled vehicle?",
+    "ideal_answer": "Under Section I, you may authorize repairs necessitated by covered damage without prior insurer approval provided that: (a) the estimated cost of repair including replacements does not exceed Rs. 500/-, (b) the Company is furnished forthwith with a detailed estimate of the repair costs, and (c) you give the Company every assistance to verify that the repair is necessary and the charges are reasonable. If the vehicle is disabled due to covered loss or damage, the Company bears the reasonable cost of protection, removal to the nearest repairer, and redelivery to the insured up to Rs. 1500/- in total for any one accident.",
+    "source": "motor-insurance--pricing-revision--private-cars-874041984563.pdf",
+    "section": [
+      "SECTION I: LOSS OF OR DAMAGE TO THE VEHICLE INSURED"
+    ],
+    "page_number": [
+      1
+    ],
+    "reference_context": [
+      "In the event of the vehicle being disabled by reason of loss or damage covered under this Policy the Company will bear the reasonable cost of protection and removal to the nearest repairer and redelivery to the insured but not exceeding in all Rs. 1500/- in respect of any one accident.",
+      "The insured may authorize the repair of the vehicle necessitated by damage for which the Company may be liable under this Policy provided that:- (a) the estimated cost of such repair including replacements, if any, does not exceed Rs.500/- (b) the Company is furnished forthwith a detailed estimate of the cost of repairs and (c) the insured shall give the Company every assistance to see that such repair is necessary and the charges are reasonable."
+    ]
+  },
+  {
+    "id": "g057",
+    "query": "Can I transfer my No Claim Bonus earned on a company-owned car to my personal policy when the company transfers the car's ownership to me?",
+    "ideal_answer": "Yes, the percentage of NCB earned on a vehicle owned by an institution during the period it was allotted to and exclusively operated by an employee will be passed on to the employee upon transfer of vehicle ownership to their name, provided a suitable letter from the employer is submitted confirming that the vehicle was allotted to and exclusively operated by that employee during the period in which the NCB was earned.",
+    "source": "standalone-motor-own-damage-cover-private-cars-318519217227.pdf",
+    "section": [
+      "CONDITIONS"
+    ],
+    "page_number": [
+      5,
+      6
+    ],
+    "reference_context": [
+      "c) The percentage of NCB earned on a vehicle owned by an institution during the period when it was allotted to and exclusively operated by an employee should be passed on to the employee if the ownership of the vehicle is transferred in the name of the employee. This will however require submission of a suitable letter from the employer confirming that prior to transfer of ownership of the vehicle to the employee, it was allotted to and exclusively operated by the employee during the period in which the NCB was earned."
+    ]
+  },
+  {
+    "id": "g115",
+    "query": "Under which loss scenarios does the No Claim Bonus Protection add-on allow a commercial vehicle owner to retain their NCB, and how many claims are permitted?",
+    "ideal_answer": "Under the No Claim Bonus Protection add-on, the insured retains their applicable No Claim Bonus despite a partial loss or damage claim under Section 1 in three specific scenarios: (a) loss or accidental damage solely to the windshield glass caused by an external object, (b) loss or damage to a parked vehicle caused by accidental external means, and (c) loss or damage to a parked vehicle caused by flood, earthquake, or Act of God (AOG) perils. This benefit applies only to covered partial losses and is limited to a maximum of 3 occurrences during the policy period.",
+    "source": "MotorInsurance-CommercialVehicles-Addons-410685450214.pdf",
+    "section": [
+      "1. NO CLAIM BONUS PROTECTION"
+    ],
+    "page_number": [
+      1
+    ],
+    "reference_context": [
+      "it is hereby understood & agreed that the No Claim Bonus as applicable will be allowed to be retained by the Insured notwithstanding a loss or damage to the vehicle Insured under section 1 of this Policy specified below; a) Loss/Accidental damage to only Windshield Glass by External Object b) Loss/Damage to Parked Vehicle due to accidental external means c) Loss/Damage to a Parked Vehicle due to flood/earthquake/AOG perils",
+      "This clause is applicable only to partial losses covered and is further subject to a maximum of 3 occurrences during the course of the policy."
+    ]
+  },
+  {
+    "id": "g072",
+    "query": "Which electronic items and valuables are covered or excluded under the Loss of Personal Belongings add-on, and how are electronics depreciated?",
+    "ideal_answer": "Under the Loss of Personal Belongings add-on, only Mobile Phones, Tablets, and Laptops (not older than 10 years) are covered among electronic items; all other electronic items, as well as Valuables (such as money, debit/credit cards, jewellery, watches, glasses, and travel tickets), are excluded. For covered electronic items, depreciation is 40% for items up to 6 months old, 50% for items above 6 months to 1 year old, and 75% for items above 1 year old. A claim is admissible only if there is an admissible Own Damage claim under the policy and it is intimated within 30 days of loss.",
+    "source": "private-car-Addons-879219051916.pdf",
+    "section": [
+      "Loss of Personal Belongings"
+    ],
+    "page_number": [
+      10,
+      11,
+      13
+    ],
+    "reference_context": [
+      "Special condition: Claim under this section is admissible only if there is a valid and admissible claim under Own Damage section of the Policy.",
+      "iii. Loss of or damage to Valuables",
+      "xii. Any claim intimated to the Company after 30 days of such loss.",
+      "xvi. Electronic Items other than Mobile Phones, Tablets and Laptops xvii. Mobile Phones, Tablets and Laptops older than 10 years",
+      "Def 9. Valuables - means Money, Securities, Debit/Credit cards, Cheques Bank drafts or any other negotiable instrument, Gems & Jewelry, sculptures or any other item similar in nature, Lens, Glasses, Travel tickets, Watches, Manuscripts and Paintings.",
+      "Depreciation Table for Electronic Items Age of Item % of Depreciation Up to 6 months 40% Above 6 months to 1 Year 50% Above 1 Year 75%"
+    ]
+  },
+  {
+    "id": "g002",
+    "query": "If I choose a voluntary deductible of Rs. 3000, how much discount will I receive, and will it replace the compulsory deductible?",
+    "ideal_answer": "Choosing a voluntary deductible of Rs. 3,000 provides a 25% discount on the two-wheeler's own damage premium. However, the voluntary deductible applies over and above the compulsory deductible under the main motor insurance policy; it does not replace it.",
+    "source": "Twowheeler-Addons-671038810446(3).pdf",
+    "section": [
+      "VOLUNTARY DEDUCTIBLE"
+    ],
+    "page_number": [
+      1,
+      2
+    ],
+    "reference_context": [
+      "VOLUNTARY DEDUCTIBLE                                               DISCOUNT\nRs. 500                             5% on the OD premium of the two wheeler\nRs. 750                            10% on the OD premium of the two wheeler",
+      "Rs. 1000                           15% on the OD premium of the two wheeler\nRs. 1500                           20% on the OD premium of the two wheeler\nRs. 3000                           25% on the OD premium of the two wheeler\nRs. 5000                           40% on the OD premium of the two wheeler",
+      "The voluntary deductible would be applicable over and above the compulsory deductible applicable under the main motor insurance policy."
+    ]
+  },
+  {
+    "id": "g041",
+    "query": "Are my two-wheeler's tyres and accessories covered if they are damaged or stolen on their own?",
+    "ideal_answer": "Damage to tyres and tubes is excluded unless the insured vehicle is damaged at the same time, in which case the Company's liability is limited to 50% of the replacement cost. For accessories, loss or damage caused by covered perils (such as fire, riot, earthquake, flood, or accidental external means) while fitted on the vehicle is covered subject to applicable part-wise depreciation; however, loss of or damage to accessories by burglary, housebreaking, or theft is excluded unless the vehicle is stolen at the same time, unless separately covered under Endorsement IMT. 33 for specifically declared accessories.",
+    "source": "standalone-motor-own-damage-cover-two-wheeler-890743644068.pdf",
+    "section": [
+      "LOSS OF OR DAMAGE TO THE VEHICLE INSURED",
+      "ENDORSEMENT WORDINGS",
+      "IMT. 33. LOSS OF ACCESSORIES (Applicable to Motorised Two Wheeler Policies only)"
+    ],
+    "page_number": [
+      1,
+      11
+    ],
+    "reference_context": [
+      "The Company will indemnify the insured against loss or damage to the vehicle insured hereunder and/or its accessories whilst thereon\ni. by fire explosion self ignition or lightning;\nii. by burglary housebreaking or theft;\niii. by riot and strike;\niv. by earthquake (fire and shock damage);\nV. by flood typhoon hurricane storm tempest inundation cyclone hailstorm frost;\nvi. by accidental external means;\nvii. by malicious act;\nviii. by terrorist activity;\nix. whilst in transit by road rail inland- waterway lift elevator or air;\nX. by landslide rockslide.",
+      "The Company shall not be liable to make any payment in respect of:\n(a) consequential loss, depreciation, wear and tear, mechanical or electrical breakdown failures or breakages;\n(b) damage to Tyres and Tubes unless the vehicle insured is damaged at the same time in which case the liability of the company shall be limited to 50% of the cost of replacement. And,\n(c) loss of or damage to accessories by burglary housebreaking or theft unless the vehicle is stolen at the same time; and",
+      "In consideration of the payment of an additional premium of Rs. it is hereby understood and agreed that as from ..../....../..... notwithstanding anything to the contrary contained in Section I but subject otherwise to the terms exceptions conditions and limitations of this Policy the insurer will indemnify the insured in respect of loss of or damage to accessories the property of the insured, specifically declared by the insured caused by burglary, housebreaking or theft.\nSubject otherwise to the terms conditions limitations and exceptions of this policy."
+    ]
+  },
+  {
+    "id": "g144",
+    "query": "What happens to a Two Wheeler Package Policy upon the death of the sole insured, what documents must legal heirs submit to transfer or replace it, and how are total versus partial losses settled under Condition 3?",
+    "ideal_answer": "Under Condition 8, if the sole insured dies, the policy does not immediately lapse; instead, it remains valid for three months from the date of death or until the policy's expiry date, whichever is earlier. Within that period, legal heirs to whom custody and use of the two-wheeler passes may apply to transfer the policy to their names or obtain a new policy by submitting: (a) the insured's Death Certificate, (b) proof of title to the vehicle, and (c) the Original Policy. Under Condition 3, the Company may at its option repair, reinstate, replace, or pay in cash, with liability capped at: (a) the vehicle's IDV (including accessories) less wreck value for Total Loss or Constructive Total Loss, and (b) actual and reasonable repair and/or replacement costs subject to specified depreciation limits for partial losses.",
+    "source": "2.two-wheeler-package-policy---policy-wording-547472571509.pdf",
+    "section": [
+      "CONDITIONS"
+    ],
+    "page_number": [
+      6,
+      7
+    ],
+    "reference_context": [
+      "3. The Company may at its own option repair reinstate or replace the vehicle or part thereof and/or its accessories or may pay in cash the amount of the loss or damage and the liability of the Company shall not exceed: a. for total loss/ constructive total loss of the vehicle - the Insured's Declared Value (IDV) of the vehicle (including accessories thereon) as specified in the Schedule less the value of the wreck. b. for partial losses, i.e. losses other than Total Loss/ Constructive Total Loss of the vehicle - actual and reasonable costs of repair and/or replacement of parts lost/damaged subject to depreciation as per limits specified.",
+      "8. In the event of the death of the sole insured, this policy will not immediately lapse but will remain valid for a period of three months from the date of the death of insured or until the expiry of this policy (whichever is earlier).",
+      "All such applications should be accompanied by:- a) Death Certificate in respect of the insured b) Proof of title to the vehicle c) Original Policy"
+    ]
+  },
+  {
+    "id": "g088",
+    "query": "If I employ a Soldier, Sailor, or Airman to drive my car, what protection does Endorsement IMT.32 provide and what does it cost?",
+    "ideal_answer": "For a flat additional premium of Rs. 100/- (irrespective of the insurance period not exceeding 12 months; extensions beyond 12 months require further additional premium), Endorsement IMT.32 extends the policy to relieve the insured of their liability to indemnify the Ministry of Defence under the respective regulations if any Soldier, Sailor, or Airman employed by the insured to drive the vehicle is injured or killed while so employed.",
+    "source": "PivateCar-Bundled-PolicyWording_TPchange..-221520120878.pdf",
+    "section": [
+      "POLICY WORDING - PRIVATE CAR POLICY - BUNDLED",
+      "ENDORSEMENT WORDINGS",
+      "IMT.32. ACCIDENTS TO SOLDIERS /SAILORS/ AIRMEN EMPOYED AS DRIVERS"
+    ],
+    "page_number": [
+      18,
+      19
+    ],
+    "reference_context": [
+      "In consideration of the payment of an additional premium of Rs 100/-* it is hereby understood and agreed that in the event of any Soldier/Sailor/Airman employed by the Insured to drive the vehicle insured being injured or killed whilst so employed, this Policy will extend to relieve the Insured of his liability to indemnify Ministry of Defence under the respective Regulations. Subject otherwise to the terms, conditions limitations and exceptions of this Policy. * This additional premium is flat and irrespective of period of insurance not exceeding 12 months. Any extension of the Policy period beyond 12 months will call for payment of further additional premium under this Endorsement."
+    ]
+  },
+  {
+    "id": "g148",
+    "query": "How do endorsements IMT. 28, IMT. 29, IMT. 31, IMT. 32, and IMT. 33 cover paid drivers, non-driver employees, reliability trials/rallies, military drivers, and standalone theft of two-wheeler accessories?",
+    "ideal_answer": "Under IMT. 28, an additional premium of Rs. 50/- covers legal liability under the Employee Compensation Act, 2010, Fatal Accidents Act, 1855, or Common Law for personal injury to a paid driver (with the wage/name record-keeping clause deleted for private motorised two-wheelers not used for hire or reward, and no premium refund on insured-requested cancellation). Under IMT. 29, an additional premium of Rs. 50/- per employee covers Common Law and Fatal Accidents Act, 1855 liability for non-driver employees traveling in or driving a private two-wheeler (subject to rateable repayment if carrying more than the insured number of employees including the driver). Under IMT. 31, additional premium extends coverage to a specified reliability trial or rally (excluding organised racing, pacemaking, or speed testing), but excludes death or bodily injury to occupants during the event and imposes an increased Section I event deductible. Under IMT. 32, a flat Rs. 100/- additional premium (up to 12 months) relieves the insured of liability to indemnify the Ministry of Defence if a Soldier, Sailor, or Airman employed as driver is injured or killed. Finally, IMT. 33 (applicable to Motorised Two Wheeler Policies only) covers specifically declared accessories against burglary, housebreaking, or theft for an additional premium.",
+    "source": "2.two-wheeler-package-policy---policy-wording-547472571509.pdf",
+    "section": [
+      "ENDORSEMENT WORDINGS",
+      "IMT.28. LEGAL LIBILITY TO PAID DRIVER AND/OR CONDUCTOR AND/OR CLEANER EMPLOYED IN CONNECTION WITH THE OPERATION OF INSURED VEHICLE",
+      "IMT.29.LEGAL LIBILITY TO EMPLOYEES OF THE INSURED OTHER THAN PAID DRIVER AND / OR CONDUCTOR AND / OR CLEANER WHO MAY BE TRAVELLING OR DRIVING IN THE EMPLOYER'S CAR",
+      "IMT.31. RELIABILITY TRIALS AND RALLIES",
+      "IMT.32. ACCIDENTS TO SOLDIERS /SAILORS/ AIRMEN EMPOYED AS DRIVERS",
+      "IMT. 33. LOSS OF ACCESSORIES"
+    ],
+    "page_number": [
+      14,
+      15,
+      16
+    ],
+    "reference_context": [
+      "IMT.28. LEGAL LIBILITY TO PAID DRIVER AND/OR CONDUCTOR AND/OR CLEANER EMPLOYED IN CONNECTION WITH THE OPERATION OF INSURED VEHICLE (For all Classes of vehicles) In consideration of an additional premium of Rs. 50/- ... *In case of Private cars/ motorised two wheelers (not used for hire or reward) delete this para.",
+      "IMT.29.LEGAL LIBILITY TO EMPLOYEES OF THE INSURED OTHER THAN PAID DRIVER AND / OR CONDUCTOR AND / OR CLEANER WHO MAY BE TRAVELLING OR DRIVING IN THE EMPLOYER'S CAR (Private Car's only/ Motorised two wheelers [not for hire or reward]) In consideration of the payment of an additional premium @ Rs.50/- per employee insured",
+      "IMT.31. RELIABILITY TRIALS AND RALLIES (Private Cars and Motorised Two Wheelers Only) ... This Policy does not cover use for organised racing, pace making, or speed testing. During the course of the *, the Company shall not be liable in respect of death of or bodily injury to any person being carried in or upon or entering or getting on to or alighting from the vehicle insured",
+      "IMT.32. ACCIDENTS TO SOLDIERS /SAILORS/ AIRMEN EMPOYED AS DRIVERS In consideration of the payment of an additional premium of Rs 100/-* ... relieve the Insured of his liability to indemnify Ministry of Defence under the respective Regulations.",
+      "IMT. 33. LOSS OF ACCESSORIES (Applicable to Motorised Two Wheeler Policies only) In consideration of the payment of an additional premium of Rs. ... indemnify the insured in respect of loss of or damage to accessories the property of the insured, specifically declared by the insured caused by burglary, house breaking or theft."
+    ]
+  },
+  {
+    "id": "g020",
+    "query": "Does the third-party liability section cover injuries or property damage caused while loading or unloading the insured vehicle?",
+    "ideal_answer": "Yes. Subject to the limits of liability specified in the policy schedule, the insurer indemnifies the insured against legally payable sums, including claimant's costs and expenses, for death or bodily injury to any person and damage to property caused by or arising out of the use of the insured vehicle. This expressly includes liability arising during loading and unloading. The indemnity remains subject to the section's exclusions and limitations.",
+    "source": "trailers-package---policy-wording-812070588067(2).pdf",
+    "section": [
+      "LIABILITY TO THIRD PARTIES"
+    ],
+    "page_number": [
+      2
+    ],
+    "reference_context": [
+      "Subject to the limits of liability as laid down in the Schedule hereto the Company will indemnify the insured in the event of an accident caused by or arising out of the use of the vehicle against all sums including claimant’s cost and expenses which the insured shall become legally liable to pay in respect of",
+      "death of or bodily injury to any person caused by or arising out of the use (including the loading and/or unloading) of the vehicle.",
+      "damage to property caused by the use (including the loading and/or unloading) of the vehicle."
+    ]
+  },
+  {
+    "id": "g028",
+    "query": "Under the Engine Protect add-on, when is damage to the engine or gearbox covered following accidental undercarriage damage?",
+    "ideal_answer": "When accidental external means cause damage to the vehicle's undercarriage, the Engine Protect add-on covers consequential engine, engine-part, gearbox, gearbox-part, transmission or differential assembly damage only when there is evidence that the undercarriage damage caused oil leakage, which then resulted in damage to the covered components. The cover also pays for lubricating oil or coolant lost due to leakage. Normal wear and tear and claims covered by another insurance policy or manufacturer's warranty are excluded.",
+    "source": "toyota-add-on-covers--private-carA029-20260216140355-798960096418(5).pdf",
+    "section": [
+      "ENGINE PROTECT"
+    ],
+    "page_number": [
+      1,
+      2
+    ],
+    "reference_context": [
+      "In case of accidental external means resulting in loss or damage to the vehicles under carriage, indemnification under this add-on would be made only when there is evidence of such damage leading to oil leakage and resulting in damage to Engine and Engine Parts and/or Gear Box and Gear Box Parts and/or Transmission or Differential Parts Assembly.",
+      "This cover will also pay for the cost of lubricants oil/coolant lost due to leakage.",
+      "Any claims related to loss or damage due to normal wear and tear."
+    ]
+  },
+  {
+    "id": "g123",
+    "query": "What restrictions apply to goods carrying vehicles confined to sites under IMT. 14, and how does Personal Accident cover work for unnamed hirers and pillion passengers on two-wheelers under IMT. 18?",
+    "ideal_answer": "Under Endorsement IMT. 14 (applicable to Goods Carrying Vehicles), the insurer is not liable while the vehicle is used anywhere outside a site to which the public has no general right of access, provided the vehicle is not required to be registered under the Motor Vehicles Act, 1988. Under Endorsement IMT. 18 (for motorised two-wheelers with or without a sidecar), paying an additional premium provides Personal Accident compensation (100% of Capital Sum Insured for death, loss of two limbs/sight of two eyes/one limb and one eye, or permanent total disablement; 50% for loss of one limb or sight of one eye) to an unnamed hirer/driver and/or unnamed pillion/sidecar passenger for violent, accidental, external, and visible injuries resulting within three calendar months, subject to the insured's approval, exclusions for intentional self-injury or intoxication, and the vehicle not carrying more than the specified maximum number of persons/passengers.",
+    "source": "misc-d-package---policy-wording-857115678022.pdf",
+    "section": [
+      "Endorsements: Special Conditions for your Insurance Policy",
+      "13. IMT. 14. USE OF VEHICLE CONFINED TO SITES",
+      "15. IMT. 18. PERSONAL ACCIDENT TO UNNAMED HIRER AND UNNAMED PILLION PASSENGERS"
+    ],
+    "page_number": [
+      9,
+      10
+    ],
+    "reference_context": [
+      "It is hereby understood and agreed that the insurer shall not be liable in respect of the vehicle insured while it is being used elsewhere than on site to which the public have no general right of access and the vehicle is not required to be registered under the Motor Vehicles Act, 1988.",
+      "the insurer undertakes to pay compensation to any unnamed hirer/ driver/ any unnamed pillion/ sidecar passenger* on the scale provided below for bodily injury caused by violent, accidental, external and visible means whilst mounting into/onto and/or dismounting from or traveling in/on the vehicle insured which independently of any other cause shall within three calendar months of the occurrence of such injury results in:-"
+    ]
+  },
+  {
+    "id": "g098",
+    "query": "How is the Insured's Declared Value (IDV) determined for vehicles older than 5 years or obsolete models, and when is a vehicle treated as a Constructive Total Loss?",
+    "ideal_answer": "While vehicles up to 5 years old follow a fixed depreciation schedule ranging from 5% to 50% on the manufacturer's listed selling price, the IDV of vehicles beyond 5 years of age and obsolete models (models discontinued by the manufacturer) is determined on the basis of an understanding between the insurer and the insured. IDV is treated as the Market Value throughout the policy period without further depreciation for Total Loss (TL) or Constructive Total Loss (CTL) claims, and the vehicle is treated as a CTL if the aggregate cost of retrieval and/or repair exceeds 75% of its IDV.",
+    "source": "pcv-package---policy-wording-358551525593.pdf",
+    "section": [
+      "SUM INSURED - INSURED'S DECLARED VALUE (IDV)"
+    ],
+    "page_number": [
+      2
+    ],
+    "reference_context": [
+      "IDV of vehicles beyond 5 years of age and of obsolete models of the vehicles (i.e. models which the manufacturers have discontinued to manufacture) is to be determined on the basis of an understanding between the insurer and the insured.",
+      "IDV will be treated as the „Market Value throughout the policy period without any further depreciation for the purpose of Total Loss (TL) / Constructive Total Loss (CTL) claims",
+      "The insured vehicle will be treated as a CTL if the aggregate cost of retrieval and / or repair of the vehicle, subject to terms and conditions of the policy, exceeds 75% of the IDV of the vehicle."
+    ]
+  },
+  {
+    "id": "g044",
+    "query": "What happens to my policy and No Claim Bonus if the sole insured person passes away?",
+    "ideal_answer": "Upon the death of the sole insured, the policy remains valid for three months from the date of death or until the policy's expiry, whichever is earlier. During this period, the legal heir(s) to whom custody and use of the vehicle pass may apply to transfer the policy or obtain a new one by submitting the Death Certificate, proof of title to the vehicle, and the original policy. If the insured was an individual and custody and use pass to their spouse, children, and/or parents, the original insured's NCB entitlement also transfers to them.",
+    "source": "standalone-motor-own-damage-cover-two-wheeler-890743644068.pdf",
+    "section": [
+      "CONDITIONS",
+      "No Claim Bonus"
+    ],
+    "page_number": [
+      3,
+      4
+    ],
+    "reference_context": [
+      "8. In the event of the death of the sole insured, this policy will not immediately lapse but will remain valid for a period of three months from the date of the death of insured or until the expiry of this policy (whichever is earlier). During the said period, legal heir(s) of the insured to whom the custody and use of the Motor Vehicle passes may apply to have this Policy transferred to the name(s) of the heir(s) or obtain a new insurance policy for the Motor Vehicle. Where such legal heir(s) desire(s) to apply for transfer of this policy or obtain a new policy for the vehicle such heir(s) should make an application to the Company accordingly within the aforesaid period. All such applications should be accompanied by:-\na) Death Certificate in respect of the insured\nb) Proof of title to the vehicle\nc) Original Policy",
+      "Provided that where the insured is an individual, and on his/her death the custody and use of the vehicle pass to his/her spouse and/or children and/or parents, the NCB entitlement of the original insured will pass on to such person/s to whom the custody and use of the vehicle pass."
+    ]
+  },
+  {
+    "id": "g014",
+    "query": "How is depreciation calculated on painting charges when repairing an accident-damaged vehicle?",
+    "ideal_answer": "Depreciation on painting is 50%, but it applies only to the material cost of the total painting charges. If the bill contains consolidated painting charges without separately identifying the material cost, the material component is considered to be 25% of the total painting charges for calculating depreciation.",
+    "source": "trailers-package---policy-wording-812070588067(2).pdf",
+    "section": [
+      "LOSS OF OR DAMAGE TO THE VEHICLE INSURED"
+    ],
+    "page_number": [
+      1
+    ],
+    "reference_context": [
+      "Rate of Depreciation for painting: In the case of painting, the depreciation rate of 50% shall be applied only on the material cost of total painting charges. In case of a consolidated bill for painting charges, the material component shall be considered as 25% of total painting charges for the purpose of applying the depreciation."
+    ]
+  },
+  {
+    "id": "g012",
+    "query": "What depreciation rates apply when replacing rubber or plastic parts, fibre-glass components and glass parts after an accident?",
+    "ideal_answer": "The applicable depreciation rates are 50% for rubber, nylon and plastic parts, tyres, tubes, batteries and airbags; 30% for fibre-glass components; and Nil depreciation for all parts made of glass.",
+    "source": "trailers-package---policy-wording-812070588067(2).pdf",
+    "section": [
+      "LOSS OF OR DAMAGE TO THE VEHICLE INSURED"
+    ],
+    "page_number": [
+      1
+    ],
+    "reference_context": [
+      "For all rubber/nylon/plastic parts, tyres, tubes, batteries and air bags - 50%",
+      "For fibre glass components - 30%",
+      "For all parts made of glass - Nil"
+    ]
+  },
+  {
+    "id": "g049",
+    "query": "What premium discount is available if a two-wheeler is specially modified for a person with disabilities?",
+    "ideal_answer": "Under Endorsement IMT.12, a discount of 50% on the Own Damage premium is allowed if the insured vehicle is specially designed or modified for use by blind, handicapped, and mentally challenged persons, provided a suitable endorsement to this effect has been incorporated in the Registration Book by the Registering Authority.",
+    "source": "standalone-motor-own-damage-cover-two-wheeler-890743644068.pdf",
+    "section": [
+      "ENDORSEMENT WORDINGS",
+      "IMT.12.DISCOUNT FOR SPECIALY DESIGNED/MODIFIED VEHICLES FOR THE BLIND, HANDICAPPED AND MENTALLY CHALLENGED PERSONS"
+    ],
+    "page_number": [
+      6
+    ],
+    "reference_context": [
+      "Notwithstanding anything to the contrary contained in the Policy it is hereby understood and agreed that the vehicle insured being specially designed /modified for use of blind, handicapped and mentally challenged persons and suitable endorsement to this effect having been incorporated in the Registration Book by the Registering Authority, a discount of 50% on the Own Damage premium for the vehicle insured is hereby allowed to the Insured. Subject otherwise to the terms exceptions conditions and limitations of the Policy."
+    ]
+  }
+]

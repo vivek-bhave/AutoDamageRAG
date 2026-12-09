@@ -1,0 +1,772 @@
+[
+  {
+    "input": "What expenses are covered under the Key Protect add-on if the insured vehicle's keys are lost, stolen or damaged?",
+    "expected_output": "The Key Protect add-on covers the cost of repairing or replacing vehicle keys, locks and locksets, including locksmith charges, when keys are lost, misplaced, stolen or damaged, or when the lock is broken during burglary, attempted burglary, theft or attempted theft. In cases of theft, burglary, misplacement or loss of keys, the entire set comprising the key, lock and lockset is replaced. Claims arising from burglary or theft require an acknowledgement from the Police Authority, and replacements must be of the same nature and kind as the original. The cover is available for private cars up to 10 years of age.",
+    "metrics": [
+      {
+        "name": "Contextual Recall",
+        "score": 1.0,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 1.00 because all information in the expected output is fully supported by node(s) in retrieval context, making the recall complete and accurate.",
+        "error": null
+      },
+      {
+        "name": "Contextual Precision",
+        "score": 1.0,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 1.00 because all the relevant nodes providing details on key replacement and coverage are perfectly ranked ahead of the irrelevant nodes discussing personal belongings and roadside assistance.",
+        "error": null
+      }
+    ]
+  },
+  {
+    "input": "If my insured two-wheeler is stolen and never recovered, can the Return to Invoice add-on pay the original invoice value?",
+    "expected_output": "The Return to Invoice add-on provides for payment of the vehicle's replacement value as per the invoice in the event of an admissible Total Loss or Constructive Total Loss following an accident, or theft during the insurance period where the vehicle is not recovered. If the vehicle is no longer manufactured, the payment is based on its original invoice value at the time of purchase. The claim must be valid and admissible under Section I (Own Damage). Theft claims without an FIR, inadmissible Total Loss or Constructive Total Loss claims, and claims involving separately invoiced non-built-in accessories that are not insured or mentioned in the policy schedule are excluded.",
+    "metrics": [
+      {
+        "name": "Contextual Recall",
+        "score": 1.0,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 1.00 because all statements in the expected output are fully supported by the node(s) in retrieval context.",
+        "error": null
+      },
+      {
+        "name": "Contextual Precision",
+        "score": 1.0,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 1.00 because the only relevant node is perfectly ranked at the very first position, addressing the theft and original invoice value for the insured two-wheeler as stated in \"It directly supports the answer by stating that the company undertakes to pay in case of a Total Loss / Constructive Total Loss following an accident or 'if the insured vehicle is stolen during the period of insurance and not recovered', and mentions 'Replacement value of the vehicle as per the invoice' and original value if no longer manufactured.\" Meanwhile, all irrelevant nodes correctly appear below it and should be ranked lower: the second node discusses option structures for Total Loss and Constructive Total Loss with different options like 'Existing Invoice' which does not directly match the specific details of the primary Two-Argument Return to Invoice terms used in the expected output; the third node refers to an 'Insured Car' and 'On Road Price for New Car', whereas the input and expected output pertain to a two-wheeler; the fourth node discusses Option 2: New Invoice for another policy type, which is not part of the expected output; and the fifth document focuses mainly on 'CASH ALLOWANCE' and unrelated exclusions, providing no primary use for answering the specific two-wheeler theft question.",
+        "error": null
+      }
+    ]
+  },
+  {
+    "input": "Does the Zero Depreciation Claim add-on cover tyres, and if I buy Tyre Secure instead, how is the payout calculated?",
+    "expected_output": "No, the Zero Depreciation Claim add-on explicitly excludes tyres. Under the Tyre Secure add-on, accidental damage to tyres and tubes (such as burst, bulge, cut, or puncture, even without damage to the rest of the vehicle, for up to 4 tyres) is indemnified based on the mean residual tread depth at the time of loss: 90% for 5.6 mm or more, 75% for 4.2 mm to less than 5.6 mm, 60% for 2.8 mm to less than 4.2 mm, and Nil (0%) if the residual tread depth is less than 2.8 mm.",
+    "metrics": [
+      {
+        "name": "Contextual Recall",
+        "score": 1.0,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 1.00 because all information regarding the Zero Depreciation Claim add-on excluding tyres and the detailed indemnity structure for tyres based on tread depth is perfectly captured by the nodes in retrieval context, specifically nodes 1, 3, 4, and 5.",
+        "error": null
+      },
+      {
+        "name": "Contextual Precision",
+        "score": 1.0,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 1.00 because all relevant nodes are perfectly ranked at the top, starting with the first node explaining that 'It provides Table 1 which details the indemnity payable based on 'Mean residual tread depth in mm' under the Tyre Secure add-on.', followed by the second node noting that 'It continues the basis of indemnity and specifies that 'Maximum 4 numbers of tyres are covered under the add on cover.'', the third node stating that 'It explicitly states under the Zero Depreciation Claim exclusion that 'This cover excludes the following parts, a) Tyres b) Batteries'.', the fourth node confirming that 'This cover excludes the following parts, a) tyres' under Zero Depreciation, and finally the fifth node mentioning that 'TYRE SECURE' is introduced while Zero Depreciation exclusion excludes tyres. Fantastic retrieval precision!",
+        "error": null
+      }
+    ]
+  },
+  {
+    "input": "What coverage and exclusions apply if I extend my private car policy to cover a trailer under IMT.30?",
+    "expected_output": "Under Endorsement IMT.30 (applicable to Private Cars only), payment of an additional premium extends policy indemnity to the specified registered trailer up to its declared IDV, provided that the term Trailer does not include its contents or anything contained thereon, and the indemnity does not apply in respect of death or bodily injury to any person.",
+    "metrics": [
+      {
+        "name": "Contextual Recall",
+        "score": 1.0,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 1.00 because all information regarding Endorsement IMT.30 was successfully and accurately attributed to the nodes in the retrieval context, such as the 1st, 2nd, and 4th nodes!",
+        "error": null
+      },
+      {
+        "name": "Contextual Precision",
+        "score": 0.9166666666666666,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 0.92 because most relevant nodes about IMT.30 trailers are ranked near the top, such as the first node which states that 'the indemnity granted by this policy shall extend to apply to the Trailer' and notes exclusions like 'the term “Trailer” shall not include its contents or anything contained thereon'. However, the score is not higher due to the presence of irrelevant nodes like the third node which discusses IMT.31 regarding 'RELIABILITY TRIALS AND RALLIES' and the fifth node which refers to IMT.48 for Agricultural and Forestry Vehicles, both of which should be ranked lower than the relevant nodes.",
+        "error": null
+      }
+    ]
+  },
+  {
+    "input": "What are the timelines for surveyor assignment, workshop visit, and survey report submission for a private car claim?",
+    "expected_output": "A surveyor is assigned immediately and within 24 hours of receiving claim intimation. If the car is already at the workshop, the surveyor will visit within 4 working hours of intimation. The surveyor must share an interim report with the Company within 15 days from the date of first appointment and submit the final report within 15 days (unless an extension is sought due to exceptions or replacement/reinstatement difficulties).",
+    "metrics": [
+      {
+        "name": "Contextual Recall",
+        "score": 1.0,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 1.00 because all statements in the expected output are fully supported by the nodes in retrieval context (specifically, nodes 1, 2, 4, and 5).",
+        "error": null
+      },
+      {
+        "name": "Contextual Precision",
+        "score": 0.8875,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 0.89 because the first, second, fourth, and fifth nodes in retrieval contexts are relevant, providing timelines for surveyor assignment and report submission such as 'if the vehicle is already in the workshop, surveyor will visit the workshop within 4 working hours of Intimation', 'shares an interim report with the Company within the shortest time but not later than 15 days from the date of first visit', 'The surveyor shall submit a report within 15 days to the Company', and 'Surveyor is assigned on immediate basis and in any case within 72 hours'. However, the score is not higher because the third node in retrieval contexts is irrelevant, as it 'discusses a 30-day report submission timeline which contradicts the actual 15-day timeline mentioned in the correct document and output', and it should have been ranked lower than the relevant nodes.",
+        "error": null
+      }
+    ]
+  },
+  {
+    "input": "What are the time excess periods for the first and second EMI Cover options, and how many claims are allowed during the policy period?",
+    "expected_output": "The time excess for the first EMI Cover option is 15 days, while the time excess for the second EMI Cover option is 45 days. Only one claim is allowed during the policy period. The number of monthly instalments payable depends on the option exercised by the insured at the time of policy issuance and is subject to the repair period exceeding the applicable time excess.",
+    "metrics": [
+      {
+        "name": "Contextual Recall",
+        "score": 1.0,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 1.00 because all information regarding the EMI Cover options, claim limits, and monthly instalments in the expected output is fully supported by node(s) in retrieval context 1. Excellent retrieval performance!",
+        "error": null
+      },
+      {
+        "name": "Contextual Precision",
+        "score": 1.0,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 1.00 because the first and second nodes, which correctly state 'It clearly provides the required details, stating 'Only 1 claim is allowed during the policy period' and 'Time Excess (...) for 1st EMI cover is 15 Days and for 2nd EMI cover is 45 Days'' and 'It also mentions the time excess and claim limits as it duplicates the terms and conditions from the first document.', are ranked right at the top before the irrelevant ones.",
+        "error": null
+      }
+    ]
+  },
+  {
+    "input": "What does the Nil Depreciation Cover provide, and what are its eligibility and claim limits?",
+    "expected_output": "The Nil Depreciation Cover indemnifies depreciation on the replacement of parts for Partial Loss Claims. It is available for private cars up to 10 years of age, does not permit midterm inclusion, and has no limit on the number of claims during the policy period. Total Loss and Constructive Total Loss claims are settled on the basis of the Insured Declared Value (IDV).",
+    "metrics": [
+      {
+        "name": "Contextual Recall",
+        "score": 0.25,
+        "threshold": 0.7,
+        "success": false,
+        "reason": "The score is 0.25 because sentence 1 is successfully attributed to the 2nd node in retrieval context, while sentences 2, 3, and 4 lack any matching information in the provided retrieval contexts.",
+        "error": null
+      },
+      {
+        "name": "Contextual Precision",
+        "score": 0.0,
+        "threshold": 0.7,
+        "success": false,
+        "reason": "The score is 0.00 because all retrieved nodes are irrelevant. Specifically, the first node was considered irrelevant because 'This context discusses zero depreciation claims and limits on the number of claims to not more than one claim, which conflicts with the expected output's statement that there is 'no limit on the number of claims during the policy period'.', the second node because 'This context discusses a 'Depreciation waiver' and mentions 'The benefit will be available for not more than one claim paid or pending during each policy year', which does not match the expected output's claim limits.', the third node because 'This context discusses personal belongings, total loss, and partial loss limits for belongings, which is unrelated to the Nil Depreciation Cover for vehicles.', the fourth node because 'This context discusses general charges, depreciation exclusions, and wear and tear, but does not provide eligibility or claim limits for Nil Depreciation Cover.', and the fifth node because 'This context lists exclusions and the cost of protection and removal of a disabled vehicle, which is not relevant to the specific details of the Nil Depreciation Cover.'.",
+        "error": null
+      }
+    ]
+  },
+  {
+    "input": "What are the maximum reimbursement limits for towing/protecting a disabled two-wheeler and authorizing emergency repairs without prior insurer approval, and how are tyre/tube damage and painting depreciation calculated under Section I?",
+    "expected_output": "Under Section I (Loss of or Damage to the Vehicle Insured), if the two-wheeler is disabled by covered loss or damage, the Company bears the reasonable cost of protection, removal to the nearest repairer, and redelivery to the insured up to a maximum of Rs. 300/- in respect of any one accident. The insured may authorize emergency repairs necessitated by covered damage without prior approval provided the estimated cost (including replacements) does not exceed Rs. 150/-, a detailed cost estimate is furnished forthwith to the Company, and the insured gives every assistance to verify necessity and reasonableness. Additionally, damage to tyres and tubes is covered only if the insured vehicle is damaged at the same time (limited to 50% of replacement cost), and painting charges incur a 50% depreciation rate solely on the material cost, which is treated as 25% of total painting charges in a consolidated bill.",
+    "metrics": [
+      {
+        "name": "Contextual Recall",
+        "score": 0.3333333333333333,
+        "threshold": 0.7,
+        "success": false,
+        "reason": "The score is 0.33 because the first and second sentences of the expected output regarding protection costs and emergency repairs are not supported by node(s) in retrieval context, while only the third sentence on tyres and tubes is supported by the 2nd and 3rd nodes.",
+        "error": null
+      },
+      {
+        "name": "Contextual Precision",
+        "score": 0.5833333333333333,
+        "threshold": 0.7,
+        "success": false,
+        "reason": "The score is 0.58 because the second node (ranked 2) and third node (ranked 3) correctly provide relevant details regarding tyre/tube damage and towing costs, but the first node (ranked 1) is irrelevant as it only 'discusses parts replacement costs and manufacturer price lists, which are not relevant to towing limits, emergency repairs, tyre damage, or painting depreciation mentioned in the expected output'. Additionally, the fourth and fifth nodes are also irrelevant, meaning the irrelevant nodes were not all successfully ranked below the relevant ones.",
+        "error": null
+      }
+    ]
+  },
+  {
+    "input": "What steps must I take to notify the insurer after an accident or theft that may result in an insurance claim?",
+    "expected_output": "The insured must immediately notify the company in writing after any accidental loss or damage and provide all information and assistance requested by the company. Any claim letters, writs, summonses or legal processes received must also be forwarded immediately. If the insured becomes aware of an impending prosecution, inquest or fatal inquiry connected with the occurrence, written notice must be given immediately. In case of theft or a criminal act that may result in a claim, the insured must immediately notify the police and cooperate with the company in securing the conviction of the offender.",
+    "metrics": [
+      {
+        "name": "Contextual Recall",
+        "score": 1.0,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 1.00 because all sentences in the expected output are fully supported by the 1st node in the retrieval context. Outstanding job!",
+        "error": null
+      },
+      {
+        "name": "Contextual Precision",
+        "score": 1.0,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 1.00 because all the nodes in the retrieval contexts are perfectly relevant and ranked ideally, starting with the first node which 'directly states the steps for notification', followed by the second node noting 'Notice shall be given in writing', the third node detailing the 'forwarding of claims, writs, and summons', the fourth node outlining actions 'In case of theft or criminal act', and finally the fifth node including 'relevant policy notification rules'.",
+        "error": null
+      }
+    ]
+  },
+  {
+    "input": "What happens to my Private Car Package Policy if the sole insured dies, and what documents must legal heirs submit to transfer it?",
+    "expected_output": "Under Condition 8, in the event of the death of the sole insured, the policy does not immediately lapse; it remains valid for three months from the date of death or until the policy expires, whichever is earlier. Within that period, the legal heir(s) to whom custody and use of the vehicle pass may apply to have the policy transferred into their name(s) or obtain a new policy by submitting an application accompanied by: (a) the Death Certificate of the insured, (b) Proof of title to the vehicle, and (c) the Original Policy.",
+    "metrics": [
+      {
+        "name": "Contextual Recall",
+        "score": 1.0,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 1.00 because all information in the expected output is fully supported by the 1st, 4th, and 5th nodes in retrieval context, making the retrieval perfectly accurate!",
+        "error": null
+      },
+      {
+        "name": "Contextual Precision",
+        "score": 0.7,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 0.70 because while the first node correctly states 'It clearly explains Condition 8 that in the event of death, the policy remains valid for three months and lists the required documents such as the 'Death Certificate', 'Proof of title to the vehicle', and 'Original Policy'.' and the fifth node properly notes 'It provides the correct details regarding Condition 8 concerning what happens upon the death of the sole insured and the validity period of three months.', the score is not higher because irrelevant nodes like the second node, which pivots to 'No Claim Bonus' and percentages of discount, the third node, which is incomplete as it misses the 'Original Policy' requirement found in the main clause, and the fourth node, which refers to Condition 9 instead of Condition 8 and contains irrelevant rules regarding 'TANKERS CARRYING HAZARDOUS CHEMICALS', were ranked higher than the fifth relevant node.",
+        "error": null
+      }
+    ]
+  },
+  {
+    "input": "My two-wheeler's engine was damaged after water entered it while the vehicle was submerged in a waterlogged area. Can the Drive Through Protection for Engine add-on cover the damage?",
+    "expected_output": "The Drive Through Protection for Engine add-on covers the engine, including its block and child parts, along with the gearbox, when damage is caused by water entering the engine or leakage of lubricating oil from the engine or assembly due to accidental damage. For water damage, there must be evidence that the vehicle was submerged or had stopped in a waterlogged area. For lubricating oil leakage, visible evidence of accidental damage to the engine or respective assembly is required. The insured must take all reasonable precautions to avoid or prevent aggravation of the damage. The benefit is limited to one claim paid or pending during each policy year. The cost of lubricating oils, damage covered under a manufacturer's warranty or recall campaign, and increased damage, including corrosion, due to delay in intimation or retrieving the vehicle from a waterlogged area are excluded.",
+    "metrics": [
+      {
+        "name": "Contextual Recall",
+        "score": 1.0,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 1.00 because all information in the expected output is fully supported by the node(s) in retrieval context.",
+        "error": null
+      },
+      {
+        "name": "Contextual Precision",
+        "score": 0.95,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 0.95 because the first, second, third, and fifth nodes are correctly ranked higher due to reasons like 'There is evidence that the Insured Vehicle stopped in water logged area resulting in damage to the internal parts of the engine', 'It similarly provides details on specific conditions for water ingression and damage to the internal parts of the engine', 'Water damage cover will commence only when the raisin evidence of vehicle is being sumerged or having stopped in water logged area', and 'Loss or damage including corrosion of engine and/ or gear box due to delay in intimation to the Insurer or delay in retrieval of the Insured Vehicle from the water logged area', while the irrelevant fourth node explaining 'It discusses general consequential damage and undercarriage oil leakage which is less relevant to the specific water subdual scenario asked in the input' is appropriately ranked lower at rank 4, though a minor penalty applies since it wasn't placed at the very bottom.",
+        "error": null
+      }
+    ]
+  },
+  {
+    "input": "My two-wheeler took 5 days to repair after an admissible partial-loss claim. How much cash allowance will I receive, and from which date is the allowance calculated?",
+    "expected_output": "The Cash Allowance add-on pays Rs. 200 per day for a valid and admissible Section I (Own Damage) claim. For partial-loss repairs, the maximum payable period is 10 days. Although there is a three-day franchise, if the repair period exceeds three days, the allowance is paid for the full number of days taken for repair, subject to the 10-day maximum. Therefore, for a five-day repair period, the allowance would be Rs. 1,000. Entitlement starts when the vehicle is delivered to the workshop and the insurer is informed, and ends when the workshop informs the insured that the vehicle is ready for delivery. The benefit is limited to one claim paid or pending per policy year. Delays caused by the unavailability of parts or materials at the workshop are not payable.",
+    "metrics": [
+      {
+        "name": "Contextual Recall",
+        "score": 0.8571428571428571,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 0.86 because the first five sentences of the expected output are successfully supported by node(s) in retrieval context 1 and 3, while the final calculation regarding the specific amount for a five-day repair period lacks direct attribution.",
+        "error": null
+      },
+      {
+        "name": "Contextual Precision",
+        "score": 0.8333333333333333,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 0.83 because the first node in the retrieval contexts is correctly ranked high as 'It explains the Cash Allowance details, stating that the Company undertakes to pay you Cash Allowance of Rs 200 per day for a valid claim, and mentions that The cash allowance will be paid for maximum period of 10 days in case of repair for partial loss only.' and the third node is also relevant since 'It explicitly details the calculation rule regarding the 3-day franchise and dates, stating that entitlement for cash allowance will start from the day the vehicle is delivered to the workshop and intimated to us and shall end on the day when workshop intimates to the insured to take delivery of the vehicle.' However, the score is not higher because irrelevant nodes such as the second node stating 'This document discusses different terms and conditions such as a minimum number of 5 days and other clauses not relevant to the specific calculation and date criteria for the partial loss in the expected output.' are ranked above the third node, and other irrelevant nodes appear higher than they should.",
+        "error": null
+      }
+    ]
+  },
+  {
+    "input": "Can the insurance company accept a delayed claim notification or late submission of claim documents if the delay was beyond my control?",
+    "expected_output": "The company may condone delays in claim intimation or document submission on merit when it is established that the delay occurred due to reasons beyond the insured's control. However, such a delay will not be condoned if the claim would otherwise have been rejected even if it had been reported within the required time.",
+    "metrics": [
+      {
+        "name": "Contextual Recall",
+        "score": 1.0,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 1.00 because all sentences in the expected output are fully supported by the 2nd node in the retrieval context.",
+        "error": null
+      },
+      {
+        "name": "Contextual Precision",
+        "score": 1.0,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 1.00 because all retrieved nodes are entirely relevant, with the first node noting that 'It directly states that the company condones delays due to 'reasons beyond the control of the insured' and specifies exceptions where 'such claims would have otherwise been rejected'', perfectly addressing the query right from the start!",
+        "error": null
+      }
+    ]
+  },
+  {
+    "input": "If I switch insurers and do not have proof of my previous No Claim Bonus, how can I still claim it and what is the risk if I am wrong?",
+    "expected_output": "If you cannot produce evidence such as a renewal notice or confirmation letter from your previous insurer, the claimed NCB may still be permitted if you submit a signed declaration confirming the NCB rate is correct and that no claim arose in the expiring policy period (along with a copy of the expiring policy). However, if this declaration is found to be incorrect, all benefits under Section I of the policy will stand forfeited.",
+    "metrics": [
+      {
+        "name": "Contextual Recall",
+        "score": 1.0,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 1.00 because all sentences in the expected output are fully supported by the 1st, 2nd, and 5th nodes in retrieval context, ensuring complete and accurate retrieval!",
+        "error": null
+      },
+      {
+        "name": "Contextual Precision",
+        "score": 0.8666666666666667,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 0.87 because the first, second, and fifth nodes in the retrieval contexts are appropriately ranked high as they directly answer how to claim NCB without evidence by stating 'Where the insured is unable to produce such evidence of NCB entitlement from the previous insurer, the claimed NCB may be permitted after obtaining from the insured a declaration' and outlines the risk that 'all benefits under the policy in respect of Section I of the Policy will stand forfeited.' However, the score is not higher because the third and fourth nodes in the retrieval contexts are ranked above the fifth relevant node despite being irrelevant, as the third node discusses legal heirs and general No Claim Bonus duration rules, which are not relevant to claiming NCB without proof from a previous insurer, and the fourth node discusses the transfer of NCB entitlement to a transferee or substituted vehicle, which does not answer the specific question about lacking proof of previous NCB.",
+        "error": null
+      }
+    ]
+  },
+  {
+    "input": "What happens to my insurance coverage if I lay up my private car in a garage during a declared period under IMT.11.A?",
+    "expected_output": "During the declared lay-up period when the vehicle is in a garage and not in use, all insurer liability is suspended except for loss or damage caused by fire, explosion, self-ignition, lightning, burglary, housebreaking, theft, riot, strike, malicious damage, terrorism, storm, tempest, flood, inundation, or earthquake perils. In return, you can opt either for a specified deduction from the next renewal premium (with NCB calculated on the renewal premium after that deduction) or an extension of the policy period upon paying additional premium for the Fire and/or Theft cover during the lay-up period.",
+    "metrics": [
+      {
+        "name": "Contextual Recall",
+        "score": 1.0,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 1.00 because all sentences in the expected output are fully supported by the 1st node in the retrieval context, ensuring complete recall!",
+        "error": null
+      },
+      {
+        "name": "Contextual Precision",
+        "score": 0.8875,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 0.89 because the relevant nodes, specifically the first, second, fourth, and fifth nodes in the retrieval contexts, are mostly ranked higher, explaining that 'It clearly outlines the terms of IMT. 11. A. Vehicle Laid Up(Lay up period declared) stating that liability is suspended except for specified perils and mentions the deduction and policy extension options', 'It reiterates the specifics of IMT. 11.A. Vehicle Laid Up(Lay up period declared) regarding the suspension of liability during the declared period', 'It provides relevant details on IMT. 11. A. Vehicle Laid Up(Lay up period declared) regarding the vehicle being laid up in a garage and the suspended liability', and 'It includes text pertaining to IMT. 11. A. VEHICLES LAID UP (Lay up period declared) which explains the suspension of liability during the lay-up period'. However, the score is not higher because the third node in the retrieval contexts is an irrelevant node that should be ranked lower, as it notes that 'This context refers to IMT. 11. B. Vehicle Laid Up (Lay up period not declared), which is not what the input asked about'.",
+        "error": null
+      }
+    ]
+  },
+  {
+    "input": "How are depreciation deductions calculated on replaced parts and painting charges under Section I, and when does the Goods Carrying Vehicle Package Policy cover tyre/tube damage or stolen accessories?",
+    "expected_output": "Under Section I (Loss of or Damage to the Vehicle Insured), replaced parts are subject to depreciation of 50% for rubber/nylon/plastic parts, tyres, tubes, batteries, and air bags; 30% for fibre glass components; Nil for glass parts; and an age-based schedule from Nil (up to 6 months) to 50% (exceeding 10 years) for all other parts including wooden parts. For painting charges, a 50% depreciation rate applies only to the material cost, which is treated as 25% of total painting charges in a consolidated bill. Additionally, damage to tyres and tubes is covered only if the insured vehicle is damaged at the same time (limited to 50% of replacement cost), and burglary, housebreaking, or theft of accessories is covered only if the insured vehicle is stolen at the same time.",
+    "metrics": [
+      {
+        "name": "Contextual Recall",
+        "score": 0.6666666666666666,
+        "threshold": 0.7,
+        "success": false,
+        "reason": "The score is 0.67 because sentences 1 and 2 of the expected output regarding specific depreciation percentages and the age-based schedule are not attributed to any node in the retrieval context, whereas sentences 3 and 4 are well-supported by nodes 2, 3, 4, and 5.",
+        "error": null
+      },
+      {
+        "name": "Contextual Precision",
+        "score": 1.0,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 1.00 because all the relevant nodes are ranked at the top, perfectly addressing depreciation deductions on replaced parts, painting charges, and the conditions for tyre/tube damage or stolen accessories under the Goods Carrying Vehicle Package Policy.",
+        "error": null
+      }
+    ]
+  },
+  {
+    "input": "What perils and repair expenses are covered under the EV Electric Motor Cover (Cover 2), and what customer obligation and specific exclusions apply?",
+    "expected_output": "Upon payment of an additional premium, Cover 2 (Electric Motor Cover) indemnifies loss or damage to the insured EV's propulsion motor and/or its related internal child parts arising out of water ingression and/or leakage of oil or grease. Covered expenses include the repair or replacement of the propulsion motor and related internal child parts, labour costs incurred to overhaul the damaged propulsion motor, and other machining charges prescribed by the manufacturer. Under Customer Obligations, the customer must follow all precautionary measures when the vehicle is stopped or parked in a water-logged area for a considerable amount of time, and the cover specifically excludes: (i) any loss concurrently covered under a manufacturer's warranty, recall campaign, or other package, and (ii) any consequential loss arising out of the covered damage.",
+    "metrics": [
+      {
+        "name": "Contextual Recall",
+        "score": 0.0,
+        "threshold": 0.7,
+        "success": false,
+        "reason": "The score is 0.00 because the retrieval context fails to mention the details regarding Cover 2 (Electric Motor Cover) indemnifying loss due to water ingression and related internal child parts, as noted in the 1st node in retrieval context.",
+        "error": null
+      },
+      {
+        "name": "Contextual Precision",
+        "score": 1.0,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 1.00 because all the relevant nodes are perfectly ranked at the top, starting with the first node which outlines specific exclusions for Cover 2 ('Where a loss is covered under any manufacturer's warranty' and 'Any consequential loss'). Meanwhile, the irrelevant nodes, such as the second node which discusses 'general exclusions and mechanical/electrical breakdown for other sections, not specifically Cover 2', the third node which pertains to 'Cover 1: Battery, Charger and Accessories Cover', the fourth node which discusses 'definitions and rules related to battery, SLI batteries, and HEV systems', and the fifth node which outlines 'Cover 3: Zero Depreciation Claim for Battery, Charger and Accessories Cover', are all correctly ranked lower.",
+        "error": null
+      }
+    ]
+  },
+  {
+    "input": "Up to what repair cost limit can I authorise immediate repairs on my private car without waiting for the insurer, and what conditions apply?",
+    "expected_output": "You may authorise repairs necessitated by damage for which the Company may be liable provided that: (a) the estimated cost of repair including replacements does not exceed Rs. 500/-, (b) the Company is furnished forthwith with a detailed estimate of the cost of repairs, and (c) you give the Company every assistance to verify that the repair is necessary and the charges are reasonable.",
+    "metrics": [
+      {
+        "name": "Contextual Recall",
+        "score": 1.0,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 1.00 because all information regarding repair authorization, cost limits, and assistance is fully supported by the 5th node in the retrieval context.",
+        "error": null
+      },
+      {
+        "name": "Contextual Precision",
+        "score": 0.2,
+        "threshold": 0.7,
+        "success": false,
+        "reason": "The score is 0.20 because the only relevant node is ranked fifth, while the first node, which states that 'This document talks about restoring the Motor Own Damage cover and odometer malfunctions, which is unrelated to repair cost limits.', the second node, which explains that 'This document discusses actual and reasonable costs and policy cancellation, but does not state the repair cost limit for immediate authorisation.', the third node, which notes that 'While it mentions conditions for authorising repairs, it states the limit as 'does not exceed Rs.150/-', which does not match the expected output limit of Rs. 500/-.', and the fourth node, which mentions that 'This document covers accident precautions and policy cancellation without mentioning repair authorization limits.', are incorrectly ranked higher despite being irrelevant.",
+        "error": null
+      }
+    ]
+  },
+  {
+    "input": "What is the maximum repair cost I can authorize on my own after an accident without prior insurer approval, and how much is covered for towing a disabled vehicle?",
+    "expected_output": "Under Section I, you may authorize repairs necessitated by covered damage without prior insurer approval provided that: (a) the estimated cost of repair including replacements does not exceed Rs. 500/-, (b) the Company is furnished forthwith with a detailed estimate of the repair costs, and (c) you give the Company every assistance to verify that the repair is necessary and the charges are reasonable. If the vehicle is disabled due to covered loss or damage, the Company bears the reasonable cost of protection, removal to the nearest repairer, and redelivery to the insured up to Rs. 1500/- in total for any one accident.",
+    "metrics": [
+      {
+        "name": "Contextual Recall",
+        "score": 1.0,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 1.00 because all information in the expected output is fully supported by the 1st node in retrieval context.",
+        "error": null
+      },
+      {
+        "name": "Contextual Precision",
+        "score": 1.0,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 1.00 because the first node correctly and directly answers the question by stating that 'the insured may authorise the repair... does not exceed Rs.500/-' and that the company will bear 'reasonable cost of protection and removal to the nearest repairer... not exceeding in all Rs. 1500/-', while all the irrelevant nodes discussing hotel accommodation, repatriation, towing for reward, personal accident cover, and IDV percentages are properly ranked lower.",
+        "error": null
+      }
+    ]
+  },
+  {
+    "input": "Can I transfer my No Claim Bonus earned on a company-owned car to my personal policy when the company transfers the car's ownership to me?",
+    "expected_output": "Yes, the percentage of NCB earned on a vehicle owned by an institution during the period it was allotted to and exclusively operated by an employee will be passed on to the employee upon transfer of vehicle ownership to their name, provided a suitable letter from the employer is submitted confirming that the vehicle was allotted to and exclusively operated by that employee during the period in which the NCB was earned.",
+    "metrics": [
+      {
+        "name": "Contextual Recall",
+        "score": 1.0,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 1.00 because the entire expected output is fully supported by the 4th node in the retrieval context, which accurately confirms the policy regarding the transfer of NCB percentages to employees.",
+        "error": null
+      },
+      {
+        "name": "Contextual Precision",
+        "score": 0.25,
+        "threshold": 0.7,
+        "success": false,
+        "reason": "The score is 0.25 because the only relevant node is ranked fourth instead of first. The first node (rank 1), which 'discusses transfer of policy for legal heirs and general No Claim Bonus duration rules, which are not relevant to transferring NCB from a company-owned car to an employee', the second node (rank 2), which 'focuses on legal heirs obtaining policy transfers after a death and general NCB tenure rules, failing to address company-owned vehicles', the third node (rank 3), which 'does not cover the transfer from a company/institution to an employee', and the fifth node (rank 5), which 'discusses policy transfers for legal heirs and own damage premium computations, lacking any relevance to company-owned vehicle NCB transfers', are all irrelevant and should be ranked lower than the fourth node (rank 4), which 'directly answers the prompt by stating that 'The percentage of NCB earned on a vehicle owned by an institution during the period when it was allotted to and exclusively operated by an employee should be passed on to the employee if the ownership of the vehicle is transferred in the name of the employee.''.",
+        "error": null
+      }
+    ]
+  },
+  {
+    "input": "Under which loss scenarios does the No Claim Bonus Protection add-on allow a commercial vehicle owner to retain their NCB, and how many claims are permitted?",
+    "expected_output": "Under the No Claim Bonus Protection add-on, the insured retains their applicable No Claim Bonus despite a partial loss or damage claim under Section 1 in three specific scenarios: (a) loss or accidental damage solely to the windshield glass caused by an external object, (b) loss or damage to a parked vehicle caused by accidental external means, and (c) loss or damage to a parked vehicle caused by flood, earthquake, or Act of God (AOG) perils. This benefit applies only to covered partial losses and is limited to a maximum of 3 occurrences during the policy period.",
+    "metrics": [
+      {
+        "name": "Contextual Recall",
+        "score": 1.0,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 1.00 because all sentences in the expected output are fully supported by the 4th node in the retrieval context, ensuring a comprehensive match!",
+        "error": null
+      },
+      {
+        "name": "Contextual Precision",
+        "score": 0.25,
+        "threshold": 0.7,
+        "success": false,
+        "reason": "The score is 0.25 because the only relevant node is ranked fourth, failing to prioritize it above the irrelevant nodes. Specifically, the first node was deemed irrelevant because 'This document discusses claims process and general NCB rules like renewal within 90 days, which is not relevant to the specific No Claim Bonus Protection add-on loss scenarios.', the second node because 'This document covers the percentage computation of NCB and vehicle layup, which does not contain the add-on loss scenarios or claim limits requested.', the third node because 'This text discusses the transfer of NCB entitlement upon transfer of interest or death, which is unrelated to the specific add-on protection scenarios.', and the fifth node because 'Although it mentions '5. NO CLAIM BONUS PROTECTION', it cuts off before providing the specific loss scenarios or the claim count limit that is needed for the answer.' In contrast, the fourth node correctly 'It directly provides the exact loss scenarios and the limit of 3 occurrences under the heading '1. NO CLAIM BONUS PROTECTION', stating that NCB is allowed to be retained for 'a) Loss/Accidental damage to only Windshield Glass by External Object b) Loss/Damage to Parked Vehicle due to accidental external means c) Loss/Damage to a Parked Vehicle due to flood/earthquake/AOG perils'.' Therefore, all irrelevant nodes should have been ranked lower than this fourth relevant node.",
+        "error": null
+      }
+    ]
+  },
+  {
+    "input": "Which electronic items and valuables are covered or excluded under the Loss of Personal Belongings add-on, and how are electronics depreciated?",
+    "expected_output": "Under the Loss of Personal Belongings add-on, only Mobile Phones, Tablets, and Laptops (not older than 10 years) are covered among electronic items; all other electronic items, as well as Valuables (such as money, debit/credit cards, jewellery, watches, glasses, and travel tickets), are excluded. For covered electronic items, depreciation is 40% for items up to 6 months old, 50% for items above 6 months to 1 year old, and 75% for items above 1 year old. A claim is admissible only if there is an admissible Own Damage claim under the policy and it is intimated within 30 days of loss.",
+    "metrics": [
+      {
+        "name": "Contextual Recall",
+        "score": 1.0,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 1.00 because all information regarding electronic item coverage, depreciation rates, and claim conditions in the expected output is fully supported by the node(s) in retrieval context.",
+        "error": null
+      },
+      {
+        "name": "Contextual Precision",
+        "score": 1.0,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 1.00 because all the relevant nodes were successfully ranked higher than the irrelevant node, with the first node correctly providing information about the 'PERSONAL BELONGINGS COVER' including electronics like 'Laptop, mobile phones etc.' and sums insured, the second node noting that a 'Claim under this section is admissible only if there is a valid and admissible claim under Own Damage section of the Policy', the third node explicitly stating exclusions and inclusions such as 'Electronic Items other than Mobile Phones, Tablets and Laptops' and 'Mobile Phones, Tablets and Laptops older than 10 years', and the fourth node providing the depreciation schedule: 'Age of Item % of Depreciation Up to 6 months 40% Above 6 months to 1 Year 50% Above 1 Year 75%', thus ensuring the fifth node which discusses general repairer conditions and specific exclusions related to spare parts and total loss, which are not relevant to personal belongings depreciation or electronic coverage details was correctly pushed to the bottom.",
+        "error": null
+      }
+    ]
+  },
+  {
+    "input": "If I choose a voluntary deductible of Rs. 3000, how much discount will I receive, and will it replace the compulsory deductible?",
+    "expected_output": "Choosing a voluntary deductible of Rs. 3,000 provides a 25% discount on the two-wheeler's own damage premium. However, the voluntary deductible applies over and above the compulsory deductible under the main motor insurance policy; it does not replace it.",
+    "metrics": [
+      {
+        "name": "Contextual Recall",
+        "score": 0.5,
+        "threshold": 0.7,
+        "success": false,
+        "reason": "The score is 0.50 because the 3rd node in the retrieval context successfully supports the second sentence regarding the voluntary deductible applying over and above the compulsory deductible, but fails to support the first sentence's claim that a voluntary deductible of Rs. 3,000 provides a 25% discount.",
+        "error": null
+      },
+      {
+        "name": "Contextual Precision",
+        "score": 0.3333333333333333,
+        "threshold": 0.7,
+        "success": false,
+        "reason": "The score is 0.33 because the only relevant node is ranked third, while the first node, which 'discusses voluntary deductibles and discounts for three-wheelers and four-wheelers, which is not applicable to a two-wheeler with a Rs. 3000 deductible.', and the second node, which 'text provides voluntary deductible discounts for amounts like Rs. 500 and Rs. 750, which does not match the Rs. 3000 query.', are ranked higher.",
+        "error": null
+      }
+    ]
+  },
+  {
+    "input": "Are my two-wheeler's tyres and accessories covered if they are damaged or stolen on their own?",
+    "expected_output": "Damage to tyres and tubes is excluded unless the insured vehicle is damaged at the same time, in which case the Company's liability is limited to 50% of the replacement cost. For accessories, loss or damage caused by covered perils (such as fire, riot, earthquake, flood, or accidental external means) while fitted on the vehicle is covered subject to applicable part-wise depreciation; however, loss of or damage to accessories by burglary, housebreaking, or theft is excluded unless the vehicle is stolen at the same time, unless separately covered under Endorsement IMT. 33 for specifically declared accessories.",
+    "metrics": [
+      {
+        "name": "Contextual Recall",
+        "score": 0.5,
+        "threshold": 0.7,
+        "success": false,
+        "reason": "The score is 0.50 because sentence 1 is supported by the 4th node in the retrieval context, but sentences regarding accessories, depreciation, and Endorsement IMT. 33 are not supported by any node in retrieval context.",
+        "error": null
+      },
+      {
+        "name": "Contextual Precision",
+        "score": 0.25,
+        "threshold": 0.7,
+        "success": false,
+        "reason": "The score is 0.25 because the only relevant node is ranked fourth, while irrelevant nodes are ranked higher. Specifically, the first node was deemed irrelevant because 'This context discusses general metadata and commercial vehicle exclusions under IMT. 21, which does not directly answer the specific conditions for two-wheeler tyres and accessories.', the second node because 'This context relates to return to invoice values and manufacturer warranties, which is irrelevant to the damage or theft of tyres and accessories on their own.', the third node because 'This context mentions zero depreciation coverage exclusions for tyres and batteries, but does not provide the specific rules regarding whether tyres and accessories are covered when damaged or stolen on their own.', and the fifth node because 'This context talks about cash allowances and non built-in accessories not mentioned in the policy, which is unrelated to the standalone damage or theft of tyres and accessories.' These irrelevant nodes should have been ranked lower than the fourth node, which successfully provides the answer as 'This context directly answers the question by stating 'damage to Tyres and Tubes unless the vehicle insured is damaged at the same time' and 'loss of or damage to accessories by burglary, housebreaking or theft unless the vehicle is stolen at the same time'.",
+        "error": null
+      }
+    ]
+  },
+  {
+    "input": "What happens to a Two Wheeler Package Policy upon the death of the sole insured, what documents must legal heirs submit to transfer or replace it, and how are total versus partial losses settled under Condition 3?",
+    "expected_output": "Under Condition 8, if the sole insured dies, the policy does not immediately lapse; instead, it remains valid for three months from the date of death or until the policy's expiry date, whichever is earlier. Within that period, legal heirs to whom custody and use of the two-wheeler passes may apply to transfer the policy to their names or obtain a new policy by submitting: (a) the insured's Death Certificate, (b) proof of title to the vehicle, and (c) the Original Policy. Under Condition 3, the Company may at its option repair, reinstate, replace, or pay in cash, with liability capped at: (a) the vehicle's IDV (including accessories) less wreck value for Total Loss or Constructive Total Loss, and (b) actual and reasonable repair and/or replacement costs subject to specified depreciation limits for partial losses.",
+    "metrics": [
+      {
+        "name": "Contextual Recall",
+        "score": 0.5,
+        "threshold": 0.7,
+        "success": false,
+        "reason": "The score is 0.50 because sentences related to Condition 8 are successfully supported by the 1st and 2nd nodes in retrieval context, while the sentence regarding Condition 3 and repair/replacement costs lacks any supporting information in the provided nodes.",
+        "error": null
+      },
+      {
+        "name": "Contextual Precision",
+        "score": 1.0,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 1.00 because the first and second nodes in the retrieval contexts are correctly ranked at the top, effectively explaining that 'In the event of the death of the sole insured, this policy will not immediately lapse but will remain valid for a period of three months' and detailing the required documents: 'a. Death certificate', 'b Proof of title', 'c. Original Policy'. Meanwhile, the irrelevant nodes are appropriately placed at the bottom since they only discuss unrelated topics like 'No Claim Bonus' rules, manufacturer's warranty, and 'RETURN TO INVOICE' endorsements.",
+        "error": null
+      }
+    ]
+  },
+  {
+    "input": "If I employ a Soldier, Sailor, or Airman to drive my car, what protection does Endorsement IMT.32 provide and what does it cost?",
+    "expected_output": "For a flat additional premium of Rs. 100/- (irrespective of the insurance period not exceeding 12 months; extensions beyond 12 months require further additional premium), Endorsement IMT.32 extends the policy to relieve the insured of their liability to indemnify the Ministry of Defence under the respective regulations if any Soldier, Sailor, or Airman employed by the insured to drive the vehicle is injured or killed while so employed.",
+    "metrics": [
+      {
+        "name": "Contextual Recall",
+        "score": 1.0,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 1.00 because all information in the expected output is fully supported by the 1st node in the retrieval context, making this a stellar retrieval!",
+        "error": null
+      },
+      {
+        "name": "Contextual Precision",
+        "score": 1.0,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 1.00 because all the relevant nodes are perfectly ranked at the top, providing the exact protection details and cost for Endorsement IMT.32 without any irrelevant nodes getting in the way!",
+        "error": null
+      }
+    ]
+  },
+  {
+    "input": "How do endorsements IMT. 28, IMT. 29, IMT. 31, IMT. 32, and IMT. 33 cover paid drivers, non-driver employees, reliability trials/rallies, military drivers, and standalone theft of two-wheeler accessories?",
+    "expected_output": "Under IMT. 28, an additional premium of Rs. 50/- covers legal liability under the Employee Compensation Act, 2010, Fatal Accidents Act, 1855, or Common Law for personal injury to a paid driver (with the wage/name record-keeping clause deleted for private motorised two-wheelers not used for hire or reward, and no premium refund on insured-requested cancellation). Under IMT. 29, an additional premium of Rs. 50/- per employee covers Common Law and Fatal Accidents Act, 1855 liability for non-driver employees traveling in or driving a private two-wheeler (subject to rateable repayment if carrying more than the insured number of employees including the driver). Under IMT. 31, additional premium extends coverage to a specified reliability trial or rally (excluding organised racing, pacemaking, or speed testing), but excludes death or bodily injury to occupants during the event and imposes an increased Section I event deductible. Under IMT. 32, a flat Rs. 100/- additional premium (up to 12 months) relieves the insured of liability to indemnify the Ministry of Defence if a Soldier, Sailor, or Airman employed as driver is injured or killed. Finally, IMT. 33 (applicable to Motorised Two Wheeler Policies only) covers specifically declared accessories against burglary, housebreaking, or theft for an additional premium.",
+    "metrics": [
+      {
+        "name": "Contextual Recall",
+        "score": 0.2,
+        "threshold": 0.7,
+        "success": false,
+        "reason": "The score is 0.20 because only the information about IMT. 31 is successfully attributed to the 1st and 5th nodes in the retrieval context, while the details regarding IMT. 28, IMT. 29, IMT. 32, and IMT. 33 are missing from the retrieved text.",
+        "error": null
+      },
+      {
+        "name": "Contextual Precision",
+        "score": 0.7,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 0.70 because while the first node correctly provides information regarding 'IMT.31. RELIABILITY TRIALS AND RALLIES', detailing that the indemnity is extended while the vehicle is engaged in trials or rallies and excludes 'organised racing, pace making, or speed testing', and the fifth node also mentions 'IMT.31. RELIABILITY TRIALS AND RALLIES (Private Cars and Motorised Two Wheelers Only)', reinforcing the details about reliability trials and rallies, the second, third, and fourth nodes are irrelevant as they discuss hiring the vehicle and theft/conversion by the hirer under Endt. IMT 43, 'IMT.34. USE OF COMMERCIAL TYPE VEHICLES FOR BOTH COMMERCIAL AND PRIVATE PURPOSES', and 'IMT.43. Theft and conversion Risk' and 'IMT.44. Indemnity to Hirer', which are not among the specified IMT numbers in the prompt. These irrelevant nodes are ranked above the fifth node, lowering the precision score.",
+        "error": null
+      }
+    ]
+  },
+  {
+    "input": "Does the third-party liability section cover injuries or property damage caused while loading or unloading the insured vehicle?",
+    "expected_output": "Yes. Subject to the limits of liability specified in the policy schedule, the insurer indemnifies the insured against legally payable sums, including claimant's costs and expenses, for death or bodily injury to any person and damage to property caused by or arising out of the use of the insured vehicle. This expressly includes liability arising during loading and unloading. The indemnity remains subject to the section's exclusions and limitations.",
+    "metrics": [
+      {
+        "name": "Contextual Recall",
+        "score": 1.0,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 1.00 because all sentences in the expected output are fully supported by the 1st, 2nd, and 3rd nodes in retrieval context, making the contextual recall stellar!",
+        "error": null
+      },
+      {
+        "name": "Contextual Precision",
+        "score": 0.95,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 0.95 because the first, second, third, and fifth nodes in the retrieval contexts are correctly ranked higher since they contain information that \"It directly supports the expected output by stating that the company will indemnify for death or bodily injury and property damage 'caused by or arising out of the use (including the loading and/or unloading) of the vehicle.'\", \"It is a duplicate of the first context and similarly provides the exact text confirming coverage for 'loading and/or unloading'.\", \"It reinforces the coverage details by mentioning liability to pay in respect of 'death of or bodily injury... (including the loading and/or unloading) of the vehicle'.\", and \"It provides relevant supplementary information regarding limitations on loading and unloading, specifically mentioning 'the brining of the load to the vehicle for loading thereon or the taking away of the load from the vehicle after unloading there from.'\" respectively. However, the score is not 1 because the fourth node in the retrieval contexts is ranked above the fifth node while it should be ranked lower because \"It discusses carrying goods not belonging to the insured and theft/conversion risks (IMT. 43), which are not relevant to answering the specific question about loading and unloading liability.\"",
+        "error": null
+      }
+    ]
+  },
+  {
+    "input": "Under the Engine Protect add-on, when is damage to the engine or gearbox covered following accidental undercarriage damage?",
+    "expected_output": "When accidental external means cause damage to the vehicle's undercarriage, the Engine Protect add-on covers consequential engine, engine-part, gearbox, gearbox-part, transmission or differential assembly damage only when there is evidence that the undercarriage damage caused oil leakage, which then resulted in damage to the covered components. The cover also pays for lubricating oil or coolant lost due to leakage. Normal wear and tear and claims covered by another insurance policy or manufacturer's warranty are excluded.",
+    "metrics": [
+      {
+        "name": "Contextual Recall",
+        "score": 1.0,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 1.00 because all the sentences in the expected output are fully supported by the information found in node(s) in retrieval context 1, 2, and 4.",
+        "error": null
+      },
+      {
+        "name": "Contextual Precision",
+        "score": 1.0,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 1.00 because all relevant nodes containing the required conditions for accidental undercarriage damage leading to oil leakage are perfectly ranked at the top, specifically the first node stating 'It directly states that indemnification would be made 'only when there is evidence of such damage leading to oil leakage and resulting in damage to Engine and Engine Parts'', followed by the second and third nodes. Fantastic job getting the ranking just right!",
+        "error": null
+      }
+    ]
+  },
+  {
+    "input": "What restrictions apply to goods carrying vehicles confined to sites under IMT. 14, and how does Personal Accident cover work for unnamed hirers and pillion passengers on two-wheelers under IMT. 18?",
+    "expected_output": "Under Endorsement IMT. 14 (applicable to Goods Carrying Vehicles), the insurer is not liable while the vehicle is used anywhere outside a site to which the public has no general right of access, provided the vehicle is not required to be registered under the Motor Vehicles Act, 1988. Under Endorsement IMT. 18 (for motorised two-wheelers with or without a sidecar), paying an additional premium provides Personal Accident compensation (100% of Capital Sum Insured for death, loss of two limbs/sight of two eyes/one limb and one eye, or permanent total disablement; 50% for loss of one limb or sight of one eye) to an unnamed hirer/driver and/or unnamed pillion/sidecar passenger for violent, accidental, external, and visible injuries resulting within three calendar months, subject to the insured's approval, exclusions for intentional self-injury or intoxication, and the vehicle not carrying more than the specified maximum number of persons/passengers.",
+    "metrics": [
+      {
+        "name": "Contextual Recall",
+        "score": 1.0,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 1.00 because all information in the expected output is fully supported by the 1st, 2nd, and 5th nodes in retrieval context.",
+        "error": null
+      },
+      {
+        "name": "Contextual Precision",
+        "score": 0.8875,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 0.89 because the first, second, fourth, and fifth nodes are correctly identified as relevant, providing information for IMT.14 and IMT.18. However, the score is not higher because the third node, which 'discusses IMT.13 and IMT.15, which are not relevant to IMT.14 for goods carrying vehicles or IMT.18 for unnamed hirers', is incorrectly ranked above the fifth node.",
+        "error": null
+      }
+    ]
+  },
+  {
+    "input": "How is the Insured's Declared Value (IDV) determined for vehicles older than 5 years or obsolete models, and when is a vehicle treated as a Constructive Total Loss?",
+    "expected_output": "While vehicles up to 5 years old follow a fixed depreciation schedule ranging from 5% to 50% on the manufacturer's listed selling price, the IDV of vehicles beyond 5 years of age and obsolete models (models discontinued by the manufacturer) is determined on the basis of an understanding between the insurer and the insured. IDV is treated as the Market Value throughout the policy period without further depreciation for Total Loss (TL) or Constructive Total Loss (CTL) claims, and the vehicle is treated as a CTL if the aggregate cost of retrieval and/or repair exceeds 75% of its IDV.",
+    "metrics": [
+      {
+        "name": "Contextual Recall",
+        "score": 1.0,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 1.00 because all information in the expected output is fully supported by the node(s) in retrieval context.",
+        "error": null
+      },
+      {
+        "name": "Contextual Precision",
+        "score": 1.0,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 1.00 because all retrieved nodes are relevant and properly ranked, with the first node usefully explaining that 'IDV of vehicles beyond 5 years of age and of obsolete models... is to be determined on the basis of an understanding between the insurer and the insured.' and subsequent nodes effectively detailing market values, depreciation, and CTL thresholds.",
+        "error": null
+      }
+    ]
+  },
+  {
+    "input": "What happens to my policy and No Claim Bonus if the sole insured person passes away?",
+    "expected_output": "Upon the death of the sole insured, the policy remains valid for three months from the date of death or until the policy's expiry, whichever is earlier. During this period, the legal heir(s) to whom custody and use of the vehicle pass may apply to transfer the policy or obtain a new one by submitting the Death Certificate, proof of title to the vehicle, and the original policy. If the insured was an individual and custody and use pass to their spouse, children, and/or parents, the original insured's NCB entitlement also transfers to them.",
+    "metrics": [
+      {
+        "name": "Contextual Recall",
+        "score": 0.6666666666666666,
+        "threshold": 0.7,
+        "success": false,
+        "reason": "The score is 0.67 because sentences 1 and 2 of the expected output are successfully attributed to node(s) in retrieval context 2, while sentence 3 regarding the transfer of the NCB entitlement cannot be found in any of the provided retrieval contexts.",
+        "error": null
+      },
+      {
+        "name": "Contextual Precision",
+        "score": 1.0,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 1.00 because all the nodes perfectly address what happens to the policy and No Claim Bonus when the sole insured passes away, starting from the first node which details 'Death Certificate in respect of the insured', 'Proof of title to the vehicle', and 'Original Policy', down to the fifth node which discusses policy validity and 'No Claim Bonus during Policy tenure'.",
+        "error": null
+      }
+    ]
+  },
+  {
+    "input": "How is depreciation calculated on painting charges when repairing an accident-damaged vehicle?",
+    "expected_output": "Depreciation on painting is 50%, but it applies only to the material cost of the total painting charges. If the bill contains consolidated painting charges without separately identifying the material cost, the material component is considered to be 25% of the total painting charges for calculating depreciation.",
+    "metrics": [
+      {
+        "name": "Contextual Recall",
+        "score": 0.5,
+        "threshold": 0.7,
+        "success": false,
+        "reason": "The score is 0.50 because sentence 2 is supported by information in the 5th node in the retrieval context regarding the 25% material component, but sentence 1 lacks attribution as the retrieval context does not mention the 50% depreciation rate.",
+        "error": null
+      },
+      {
+        "name": "Contextual Precision",
+        "score": 0.2,
+        "threshold": 0.7,
+        "success": false,
+        "reason": "The score is 0.20 because the only relevant node is ranked fifth, while the first, second, third, and fourth nodes are irrelevant. The fifth node in the retrieval contexts provides the direct answer, stating that 'material component shall be considered as 25% of total painting charges for the purpose of applying the depreciation.' However, the first node in the retrieval contexts only mentions 'total painting charges for the purpose of applying the depreciation' but does not provide the specific rates or calculation rules needed for the expected output. The second node in the retrieval contexts mentions exclusions like 'consequential loss, depreciation, wear and tear' which are not relevant to calculating depreciation on painting charges. The third node in the retrieval contexts only discusses general policy exclusions and does not contain details about painting charges. Finally, the fourth node in the retrieval contexts briefly mentions 'Depreciation as per schedule provided in Section 1' but lacks the specific painting and material cost details. Therefore, the irrelevant nodes should have been ranked lower than the relevant node.",
+        "error": null
+      }
+    ]
+  },
+  {
+    "input": "What depreciation rates apply when replacing rubber or plastic parts, fibre-glass components and glass parts after an accident?",
+    "expected_output": "The applicable depreciation rates are 50% for rubber, nylon and plastic parts, tyres, tubes, batteries and airbags; 30% for fibre-glass components; and Nil depreciation for all parts made of glass.",
+    "metrics": [
+      {
+        "name": "Contextual Recall",
+        "score": 1.0,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 1.00 because all parts of the expected output are fully supported by the information provided in the 1st, 2nd, 3rd, and 4th nodes in the retrieval context, ensuring complete and accurate recall.",
+        "error": null
+      },
+      {
+        "name": "Contextual Precision",
+        "score": 1.0,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 1.00 because all the nodes in the retrieval contexts are relevant and successfully ranked at the top, providing the exact depreciation rates for rubber, plastic, fibre-glass, and glass parts.",
+        "error": null
+      }
+    ]
+  },
+  {
+    "input": "What premium discount is available if a two-wheeler is specially modified for a person with disabilities?",
+    "expected_output": "Under Endorsement IMT.12, a discount of 50% on the Own Damage premium is allowed if the insured vehicle is specially designed or modified for use by blind, handicapped, and mentally challenged persons, provided a suitable endorsement to this effect has been incorporated in the Registration Book by the Registering Authority.",
+    "metrics": [
+      {
+        "name": "Contextual Recall",
+        "score": 1.0,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 1.00 because all sentences in the expected output are fully supported by the 1st, 2nd, 3rd, 4th, and 5th nodes in retrieval context, making the retrieval perfectly accurate!",
+        "error": null
+      },
+      {
+        "name": "Contextual Precision",
+        "score": 0.8875,
+        "threshold": 0.7,
+        "success": true,
+        "reason": "The score is 0.89 because the relevant nodes containing 'IMT.12. DISCOUNT FOR SPECIALY DESIGNED/MODIFIED VEHICLES FOR THE BLIND, HANDICAPPED AND MENTALLY CHALLENGED PERSONS' and a 'discount of 50% on the Own Damage premium' were mostly ranked at the top (first, second, fourth, and fifth nodes). However, the score is not higher because an irrelevant node discussing 'anti-theft devices and is not the primary source used for the specific IMT.12 discount details' was incorrectly ranked higher than the fourth and fifth nodes at the third position.",
+        "error": null
+      }
+    ]
+  }
+]
