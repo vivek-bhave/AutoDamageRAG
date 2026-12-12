@@ -1,66 +1,25 @@
-cost-aware-rag/
-│
-├── app.py
-├── main.py
-├── pyproject.toml
-├── .env
-├── .gitignore
-├── README.md
-│
-├── configs/
-│   ├── default.yaml
-│   └── experiments.yaml
-│
+AutoDamageRAG/
 ├── data/
-│   ├── documents/
-│   └── evaluation/
-│       └── test_dataset.json
-│
+├── images/
 ├── src/
 │   ├── __init__.py
-│   │
-│   ├── rag/
-│   │   ├── __init__.py
-│   │   ├── ingestion.py
-│   │   ├── chunking.py
-│   │   ├── embeddings.py
-│   │   ├── vector_store.py
-│   │   ├── retriever.py
-│   │   ├── reranker.py
-│   │   ├── generator.py
-│   │   └── pipeline.py
-│   │
-│   └── experiments/
+│   └── rag/
 │       ├── __init__.py
-│       ├── run_experiment.py
-│       ├── experiment_config.py
-│       ├── dependency_manager.py
-│       └── tracking.py
-│
+│       ├── retriever.py                       # Baseline retriever
+│       ├── hybrid_rerank_retriever.py         # Hybrid + rerank
+│       ├── contextual_retriever_850_120.py    # Active best retriever (or merge into contextual_retriever.py)
+│       └── generator.py                       # Answer generator
 ├── evals/
 │   ├── __init__.py
-│   ├── eval_retriever.py
-│   ├── eval_generator.py
-│   ├── eval_rag_pipeline.py
-│   ├── eval_application.py
-│   ├── eval_cost.py
-│   ├── eval_latency.py
-│   └── compare.py
-│
-├── goldens/
-│   ├── retriever_goldens.json
-│   ├── generator_goldens.json
-│   └── rag_goldens.json
-│
-├── vector_db/
-│
-├── results/
-│   ├── experiment_results.csv
-│   └── plots/
-│
-├── mlruns/
-│
-└── tests/
-    ├── test_retriever.py
-    ├── test_generator.py
-    └── test_pipeline.py
+│   ├── make_dev_35.py                         # Dataset builder
+│   ├── eval_baseline.py
+│   ├── eval_hybrid_rerank.py
+│   ├── eval_contextual_hybrid_rerank_850_120.py
+│   ├── eval_generator_retrieve.py             # Generates retrieval + answer cache
+│   ├── generate_generator_answers.py
+│   ├── evaluate_retrival_triad.py             # Active DeepEval triad script
+│   └── results/                               # Keep only final benchmark JSONs
+├── .env.example
+├── .gitignore
+├── ReadME.md
+└── requirements.txt

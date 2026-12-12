@@ -1,0 +1,763 @@
+{
+  "summary": {
+    "overall": {
+      "Faithfulness": 1.0,
+      "Answer Relevancy": 0.8352,
+      "Correctness & Grounded Abstention (GEval)": 0.9314
+    },
+    "by_split": {
+      "full": {
+        "Faithfulness": 1.0,
+        "Answer Relevancy": 0.92,
+        "Correctness & Grounded Abstention (GEval)": 0.895
+      },
+      "partial": {
+        "Faithfulness": 1.0,
+        "Answer Relevancy": 0.9833,
+        "Correctness & Grounded Abstention (GEval)": 0.97
+      },
+      "nothing": {
+        "Faithfulness": 1.0,
+        "Answer Relevancy": 0.2,
+        "Correctness & Grounded Abstention (GEval)": 1.0
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "gen_001",
+      "answer_type": "full",
+      "question": "I own several two-wheelers. What discount can I get if I insure 4 vehicles under the same ownership?",
+      "actual_output": "Based on the retrieved policy documents, if you insure 4 vehicles under the same ownership, you are eligible for a **10%** discount on the Own Damage (OD) rates [Source 1, Source 2]. This discount applies from the second vehicle onwards (up to 20% max for more than 10 vehicles) [Source 2].",
+      "expected_output": "For 3-5 vehicles, a 10% discount on the applicable base own damage rates is provided from the second vehicle onwards. The vehicles must be declared by the insured and may be added to the policy by endorsement or insured independently, provided they are identified as belonging to the same owner. In case of fraudulent disclosure, the Insurer reserves the right to revoke the discount.",
+      "metrics": {
+        "Faithfulness": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Answer Relevancy": {
+          "score": 0.6666666666666666,
+          "passed": false
+        },
+        "Correctness & Grounded Abstention (GEval)": {
+          "score": 1.0,
+          "passed": true
+        }
+      }
+    },
+    {
+      "id": "gen_002",
+      "answer_type": "full",
+      "question": "I have a Long Term Two Wheeler Package Policy for 2 or 3 years. Does the Zero Depreciation Claim add-on cover tyres and batteries, and how many partial-loss claims can I make without standard depreciation deductions?",
+      "actual_output": "Based on the retrieved policy documents, the Zero Depreciation Claim add-on:\n\n* **Excludes tyres and batteries:** The cover explicitly excludes tyres and batteries [Source 2].\n* **Claim limits without standard depreciation:** The benefits under this cover may be availed for partial loss own damage claims up to **two times** during every 12-month period of the policy [Source 1]. From the third claim onwards within that 12-month period, standard depreciation slabs as per the erstwhile Indian Motor Tariff 2002 will apply [Source 1].",
+      "expected_output": "Under the Zero Depreciation Claim add-on, depreciation applicable under Section I is deleted for partial-loss claims, but tyres and batteries are excluded. The benefit may be availed for partial-loss own damage claims up to two times during every 12-month period of the policy. From the third claim onwards in each 12-month period, standard depreciation slabs as per the erstwhile Indian Motor Tariff 2002 apply.",
+      "metrics": {
+        "Faithfulness": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Answer Relevancy": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Correctness & Grounded Abstention (GEval)": {
+          "score": 1.0,
+          "passed": true
+        }
+      }
+    },
+    {
+      "id": "gen_003",
+      "answer_type": "full",
+      "question": "What depreciation rates apply when replacing rubber or plastic parts, fibre-glass components, and glass parts after an accident?",
+      "actual_output": "Based on the policy documents, the following depreciation rates apply when replacing parts after an accident:\n\n* **Rubber / nylon / plastic parts, tyres, tubes, batteries, and air bags:** 50% [Source 3]\n* **Fibre-glass components:** 30% [Source 1]\n* **Parts made of glass:** Nil [Source 2]",
+      "expected_output": "The applicable depreciation rates are 50% for rubber, nylon and plastic parts, tyres, tubes, batteries and airbags; 30% for fibre-glass components; and Nil (0%) depreciation for all parts made of glass.",
+      "metrics": {
+        "Faithfulness": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Answer Relevancy": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Correctness & Grounded Abstention (GEval)": {
+          "score": 1.0,
+          "passed": true
+        }
+      }
+    },
+    {
+      "id": "gen_004",
+      "answer_type": "full",
+      "question": "If my insured commercial vehicle becomes disabled following a covered accident, how much will the insurer pay for its protection, removal and redelivery?",
+      "actual_output": "Based on the retrieved policy documents, if your insured commercial vehicle (other than a three-wheeler or taxi) becomes disabled following a covered accident, the insurer will bear the reasonable cost of protection, removal to the nearest repairer, and redelivery up to a maximum of Rs. 2,500/- in respect of any one accident [Source 1]. \n\nFor other vehicle types, the limits are:\n* Three-wheeled vehicles: Up to Rs. 750/- [Source 1]\n* Taxis: Up to Rs. 1,500/- [Source 1]",
+      "expected_output": "The Company bears the reasonable cost of protection, removal to the nearest repairer and re-delivery to the insured, subject to a maximum of Rs. 750 for three-wheeled vehicles, Rs. 1,500 for taxis and Rs. 2,500 for other commercial vehicles in respect of any one accident.",
+      "metrics": {
+        "Faithfulness": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Answer Relevancy": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Correctness & Grounded Abstention (GEval)": {
+          "score": 1.0,
+          "passed": true
+        }
+      }
+    },
+    {
+      "id": "gen_005",
+      "answer_type": "full",
+      "question": "When is an insured trailer or vehicle considered a Constructive Total Loss (CTL) under this policy?",
+      "actual_output": "Based on the retrieved policy documents, an insured vehicle will be treated as a Constructive Total Loss (CTL) if the aggregate cost of retrieval and/or repair of the vehicle, subject to the policy's terms and conditions, exceeds 75% of the vehicle's Insured Declared Value (IDV) [Source 1].",
+      "expected_output": "The insured vehicle is treated as a Constructive Total Loss (CTL) if the aggregate cost of retrieval and/or repair, subject to the terms and conditions of the policy, exceeds 75% of the vehicle's IDV.",
+      "metrics": {
+        "Faithfulness": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Answer Relevancy": {
+          "score": 0.6666666666666666,
+          "passed": false
+        },
+        "Correctness & Grounded Abstention (GEval)": {
+          "score": 1.0,
+          "passed": true
+        }
+      }
+    },
+    {
+      "id": "gen_006",
+      "answer_type": "full",
+      "question": "What does the Nil Depreciation Cover provide for my private car, and what are its eligibility and claim limits?",
+      "actual_output": "Based on the retrieved policy documents, there is insufficient information to fully answer what the Nil Depreciation Cover provides. However, regarding the specific aspects mentioned in the documents:\n\n* **Eligibility:** It is available for private cars up to the age of 10 years only [Source 3].\n* **Claim Limits:** There is no limit on the number of claims during the policy period [Source 2].\n\nThe retrieved policy documents do not contain information explaining the full scope of what the Nil Depreciation Cover provides for partial loss claims.",
+      "expected_output": "The Nil Depreciation Cover indemnifies the depreciation on replacement of parts for Partial Loss Claims. It is available for private cars up to 10 years of age only, midterm inclusion is not permitted, and there is no limit on the number of claims during the policy period. Total Loss and Constructive Total Loss claims are settled on the basis of IDV.",
+      "metrics": {
+        "Faithfulness": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Answer Relevancy": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Correctness & Grounded Abstention (GEval)": {
+          "score": 0.4,
+          "passed": false
+        }
+      }
+    },
+    {
+      "id": "gen_007",
+      "answer_type": "full",
+      "question": "What amount does the Return to Invoice Cover pay if my insured car is stolen or declared a Total Loss or Constructive Total Loss, and up to what vehicle age is it available?",
+      "actual_output": "Based on the retrieved policy documents, in the occurrence of a Constructive Total Loss, Total Loss, or Theft claim, the Return to Invoice Cover pays the On Road Price of the insured car [Source 4]. This On Road Price comprises:\n* Total Ex-Showroom Price (Current Ex-Showroom Price as on the date of loss and any other accessories endorsed in the policy) [Source 1]\n* Road Tax (to be paid by the insured to the RTO, applicable as on the date of loss) [Source 2]\n* Registration Charges (to be paid by the insured to the RTO, applicable as on the date of loss) [Source 5]\n* Insurance Premium (New Motor Policy insurance premium as per coverages opted in the policy where the claim is reported) [Source 6]\n\nThis cover is available for private cars up to the age of 5 years only [Source 3].",
+      "expected_output": "The Company pays the On Road Price of the insured car in the event of a Constructive Total Loss, Total Loss or Theft claim. The On Road Price comprises the current Ex-Showroom Price as on the date of loss plus any accessories endorsed in the policy, the applicable Road Tax, the Registration Charges, and the new motor policy insurance premium (as per the coverages opted). The cover is available only for private cars up to 5 years of age.",
+      "metrics": {
+        "Faithfulness": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Answer Relevancy": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Correctness & Grounded Abstention (GEval)": {
+          "score": 1.0,
+          "passed": true
+        }
+      }
+    },
+    {
+      "id": "gen_008",
+      "answer_type": "full",
+      "question": "What types of losses are covered under the Tyre and Alloy Cover, and what is the maximum number of replacements allowed during a policy term?",
+      "actual_output": "Based on the retrieved policy documents, the Tyre and Alloy Cover includes the following:\n\n* **Tyre Losses:** Damage due to cut, burst, bulge, or continuous running under a deflated/inflated condition, as well as standalone tyre damage [Source 1].\n* **Alloy/Rim Losses:** Damage or deformation of standalone alloys or rims [Source 1].\n\n**Maximum Replacements:** A maximum of 4 tyres and/or 4 alloys/rims replacements are available during a policy term [Source 1].",
+      "expected_output": "The company pays for repair and/or replacement of tyres damaged due to cut, burst, bulge or continuous running under deflated/inflated condition, and for replacement of a standalone tyre/alloy/rim if damaged or deformed. A maximum of 4 tyres and/or 4 alloys/rims replacements are available in a policy term.",
+      "metrics": {
+        "Faithfulness": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Answer Relevancy": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Correctness & Grounded Abstention (GEval)": {
+          "score": 1.0,
+          "passed": true
+        }
+      }
+    },
+    {
+      "id": "gen_009",
+      "answer_type": "full",
+      "question": "What is the maximum amount the company will pay for towing and removal if my two-wheeler is disabled in an accident?",
+      "actual_output": "Based on the retrieved policy documents, the company will bear the reasonable cost of protection and removal to the nearest repairer and redelivery to the insured, up to a maximum of Rs. 300/- in respect of any one accident [Source 1].",
+      "expected_output": "If the vehicle is disabled by loss or damage covered under the policy, the Company bears the reasonable cost of protection, removal to the nearest repairer and redelivery to the insured, not exceeding Rs. 300 in all in respect of any one accident.",
+      "metrics": {
+        "Faithfulness": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Answer Relevancy": {
+          "score": 0.5,
+          "passed": false
+        },
+        "Correctness & Grounded Abstention (GEval)": {
+          "score": 1.0,
+          "passed": true
+        }
+      }
+    },
+    {
+      "id": "gen_010",
+      "answer_type": "full",
+      "question": "What premium discount is available if a two-wheeler is specially modified for a person with disabilities?",
+      "actual_output": "Based on the retrieved policy documents, a discount of 50% on the Own Damage (OD) premium is allowed for the insured vehicle if it is specially designed or modified for use by blind, handicapped, and mentally challenged persons, and a suitable endorsement is incorporated in the Registration Book by the Registering Authority [Source 1].",
+      "expected_output": "Under Endorsement IMT.12, a 50% discount on the Own Damage premium is allowed if the insured vehicle is specially designed or modified for use by blind, handicapped and mentally challenged persons and a suitable endorsement to this effect has been incorporated in the Registration Book by the Registering Authority.",
+      "metrics": {
+        "Faithfulness": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Answer Relevancy": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Correctness & Grounded Abstention (GEval)": {
+          "score": 0.8,
+          "passed": true
+        }
+      }
+    },
+    {
+      "id": "gen_011",
+      "answer_type": "full",
+      "question": "How is a Total Loss or Constructive Total Loss claim settled for an insured Vintage Car under IMT.2?",
+      "actual_output": "Based on the retrieved policy documents, in the case of a Total Loss or Constructive Total Loss of an insured Vintage Car due to an insured peril, the amount payable will be the Insured's Declared Value (IDV) of the vehicle as stated in the policy, without any deduction for depreciation [Source 1].",
+      "expected_output": "Under IMT.2, in case of Total Loss or Constructive Total Loss of the Vintage Car due to an insured peril, the amount payable is the IDV mentioned in the Policy without deduction of any depreciation. In case of partial loss, depreciation on parts replaced applies as stated in Section I of the Policy.",
+      "metrics": {
+        "Faithfulness": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Answer Relevancy": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Correctness & Grounded Abstention (GEval)": {
+          "score": 0.8,
+          "passed": true
+        }
+      }
+    },
+    {
+      "id": "gen_012",
+      "answer_type": "full",
+      "question": "What is the maximum compensation payable under Personal Accident Cover for the owner-driver in the Bundled Policy versus the Liability Only Policy?",
+      "actual_output": "Based on the retrieved policy documents, the following limits apply to the owner-driver's Personal Accident cover:\n\n* **Source 1:** The total liability of the insurer shall not in the aggregate exceed the sum of **Rs. 15 lakhs** during any one period of insurance [Source 1].\n* **Source 2:** The total liability of the insurer shall not in the aggregate exceed the sum of **Rs. 2 lakh** during any one period of insurance [Source 2].\n\nHowever, the retrieved policy documents do not explicitly specify which of these sources corresponds to the Bundled Policy versus the Liability Only Policy.",
+      "expected_output": "In the Private Car Bundled Policy, the insurer's total liability under the owner-driver Personal Accident Cover shall not in the aggregate exceed Rs. 2 lakh during any one period of insurance, whereas in the Liability Only Policy the aggregate limit is Rs. 15 lakhs during any one period of insurance.",
+      "metrics": {
+        "Faithfulness": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Answer Relevancy": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Correctness & Grounded Abstention (GEval)": {
+          "score": 0.4,
+          "passed": false
+        }
+      }
+    },
+    {
+      "id": "gen_013",
+      "answer_type": "full",
+      "question": "How does the policy limit third-party property damage liability under Endorsement IMT.20, and what premium reduction does a private car owner get?",
+      "actual_output": "Based on the retrieved policy documents, Under Endorsement IMT.20, the company's liability for damage to property (other than property belonging to, held in trust, or in custody/control of the insured) is limited to Rs. 6,000/- [Source 1]. In consideration of this reduction in the limit of liability, a private car owner receives a premium reduction of Rs. 100/- [Source 1].",
+      "expected_output": "Under IMT.20 the Company's liability is limited to Rs. 6,000 for damage to property other than property belonging to the Insured or held in trust or in the custody or control of the Insured. In consideration, a premium reduction is made to the Insured, which is Rs. 100 for private cars (Rs. 50 for two-wheelers, Rs. 150 for commercial three-wheelers and taxis, and Rs. 200 for other commercial vehicles).",
+      "metrics": {
+        "Faithfulness": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Answer Relevancy": {
+          "score": 0.6666666666666666,
+          "passed": false
+        },
+        "Correctness & Grounded Abstention (GEval)": {
+          "score": 1.0,
+          "passed": true
+        }
+      }
+    },
+    {
+      "id": "gen_014",
+      "answer_type": "full",
+      "question": "How much does the Passenger Carrying Vehicle Package Policy pay for protection, removal and re-delivery if the vehicle is disabled due to a covered loss, and is damage caused by overloading covered?",
+      "actual_output": "Based on the retrieved policy documents:\n\n* **Protection, Removal, and Re-delivery Costs:** If the vehicle is disabled due to a covered loss or damage, the company bears the reasonable cost of protection, removal to the nearest repairer, and re-delivery to the insured, subject to the following per-accident limits [Source 1]:\n  * Rs. 750/- for three-wheeled vehicles [Source 1]\n  * Rs. 1500/- for taxis [Source 1]\n  * Rs. 2500/- for other commercial vehicles [Source 1]\n\n* **Overloading Damage:** No, damage caused by overloading or strain of the insured vehicle is not covered, as the company is not liable for such damage [Source 2].",
+      "expected_output": "If the vehicle is disabled by loss or damage covered under the policy, the Company bears the reasonable cost of protection, removal to the nearest repairer and re-delivery to the insured up to Rs. 750 for three-wheeled vehicles, Rs. 1,500 for taxis and Rs. 2,500 for other commercial vehicles in respect of any one accident. Damage caused by overloading or strain of the insured vehicle is not covered.",
+      "metrics": {
+        "Faithfulness": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Answer Relevancy": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Correctness & Grounded Abstention (GEval)": {
+          "score": 1.0,
+          "passed": true
+        }
+      }
+    },
+    {
+      "id": "gen_015",
+      "answer_type": "full",
+      "question": "What is the maximum repair cost I can authorize on my own after an accident without prior insurer approval, and how much is covered for towing a disabled vehicle?",
+      "actual_output": "Based on the policy documents:\n\n* You may authorize repairs on your own after an accident without prior insurer approval provided that the estimated cost of the repair, including replacements, does not exceed Rs. 500/-, and you furnish a detailed estimate forthwith while assisting the company to verify the necessity and reasonableness of the charges [Source 1].\n* For towing a disabled vehicle, the company will bear the reasonable cost of protection and removal to the nearest repairer and redelivery, up to a maximum of Rs. 1,500/- in respect of any one accident [Source 2].",
+      "expected_output": "The insured may authorise repair of damage for which the Company may be liable without prior approval provided (a) the estimated repair cost including replacements does not exceed Rs. 500, (b) the Company is furnished forthwith with a detailed estimate of the repair costs, and (c) the insured gives the Company every assistance to see that the repair is necessary and the charges are reasonable. If the vehicle is disabled by covered loss or damage, the Company bears the reasonable cost of protection, removal to the nearest repairer and redelivery to the insured up to Rs. 1,500 in all in respect of any one accident.",
+      "metrics": {
+        "Faithfulness": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Answer Relevancy": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Correctness & Grounded Abstention (GEval)": {
+          "score": 1.0,
+          "passed": true
+        }
+      }
+    },
+    {
+      "id": "gen_016",
+      "answer_type": "full",
+      "question": "Under which loss scenarios does the No Claim Bonus Protection add-on allow a commercial vehicle owner to retain their NCB, and how many claims are permitted?",
+      "actual_output": "Based on the retrieved policy documents, the No Claim Bonus Protection add-on allows the insured to retain their No Claim Bonus notwithstanding a loss or damage under section 1 for the following scenarios:\n* Loss or accidental damage to only Windshield Glass by an external object [Source 2].\n* Loss or damage to a parked vehicle due to accidental external means [Source 2].\n* Loss or damage to a parked vehicle due to flood, earthquake, or Act of God (AOG) perils [Source 2].\n\nA maximum of 3 occurrences (claims) are permitted during the course of the policy, as this clause is applicable only to partial losses covered [Source 1].",
+      "expected_output": "The applicable No Claim Bonus is retained despite a loss or damage under Section 1 in three scenarios: (a) loss/accidental damage to only windshield glass by an external object, (b) loss/damage to a parked vehicle due to accidental external means, and (c) loss/damage to a parked vehicle due to flood/earthquake/AOG perils. The clause applies only to covered partial losses and is subject to a maximum of 3 occurrences during the policy.",
+      "metrics": {
+        "Faithfulness": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Answer Relevancy": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Correctness & Grounded Abstention (GEval)": {
+          "score": 1.0,
+          "passed": true
+        }
+      }
+    },
+    {
+      "id": "gen_017",
+      "answer_type": "full",
+      "question": "What is the compensation scale and maximum limit under Section IV (Personal Accident Cover for Owner-Driver) of the Miscellaneous-D package policy, and what conditions must the owner-driver meet?",
+      "actual_output": "Based on the retrieved policy documents, the compensation scale for the Owner-Driver is as follows:\n* **Death:** 100% [Source 1]\n* **Loss of two limbs or sight of two eyes, or one limb and sight of one eye:** 100% [Source 1]\n* **Loss of one limb or sight of one eye:** 50% [Source 1]\n* **Permanent total disablement from injuries other than named above:** 100% [Source 1]\n\n**Compensation Limits & Conditions:**\n* Compensation is payable under only one of the items (i) to (iv) for any one occurrence, and the insurer's total aggregate liability shall not exceed **Rs. 15 lakh** during any one period of insurance [Source 2].\n* The owner-driver must meet the following conditions:\n  * Be the registered owner of the insured vehicle [Source 3].\n  * Be the insured named in the policy [Source 3].\n  * Hold an effective driving license in accordance with Rule 3 of the Central Motor Vehicles Rules, 1989, at the time of the accident [Source 3].\n\n*(Note: The retrieved policy documents do not explicitly mention whether this section specifically belongs to the \"Miscellaneous-D package policy\".)*",
+      "expected_output": "Compensation is 100% for death, 100% for loss of two limbs or sight of two eyes or one limb and sight of one eye, 50% for loss of one limb or sight of one eye, and 100% for permanent total disablement from other injuries. Compensation is payable under only one of these items per occurrence, and the insurer's total liability shall not exceed Rs. 15 lakh in the aggregate during any one period of insurance. The cover applies only if the owner-driver is the registered owner of the insured vehicle, is the insured named in the policy, and holds an effective driving license in accordance with Rule 3 of the Central Motor Vehicles Rules, 1989 at the time of the accident.",
+      "metrics": {
+        "Faithfulness": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Answer Relevancy": {
+          "score": 0.9,
+          "passed": true
+        },
+        "Correctness & Grounded Abstention (GEval)": {
+          "score": 1.0,
+          "passed": true
+        }
+      }
+    },
+    {
+      "id": "gen_018",
+      "answer_type": "full",
+      "question": "What are the maximum reimbursement limits for protecting, removing and re-delivering a disabled goods vehicle after a covered accident, and under what conditions can the insured authorise repairs without prior approval?",
+      "actual_output": "Based on the retrieved policy documents, the maximum limits for protection, removal, and re-delivery of a disabled vehicle (other than three-wheeled vehicles and taxis, such as commercial/goods vehicles) after a covered accident is Rs. 2,500/- in respect of any one accident [Source 2].\n\nThe insured may authorise the repair of the vehicle without prior approval provided that:\n* The estimated cost of such repair, including replacements, does not exceed Rs. 500/- [Source 1].\n* The Company is furnished forthwith with a detailed estimate of the cost of repairs [Source 1].\n* The insured gives the Company every assistance to verify that the repair is necessary and the charges are reasonable [Source 1].",
+      "expected_output": "The Company bears the reasonable cost of protection, removal to the nearest repairer and re-delivery up to Rs. 750 for three-wheeled vehicles, Rs. 1,500 for taxis and Rs. 2,500 for other commercial vehicles in respect of any one accident. The insured may authorise repairs without prior approval provided (a) the estimated repair cost including replacements does not exceed Rs. 500, (b) the Company is furnished forthwith with a detailed estimate of the cost of repairs, and (c) the insured gives the Company every assistance to see that the repair is necessary and the charges are reasonable.",
+      "metrics": {
+        "Faithfulness": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Answer Relevancy": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Correctness & Grounded Abstention (GEval)": {
+          "score": 0.5,
+          "passed": false
+        }
+      }
+    },
+    {
+      "id": "gen_019",
+      "answer_type": "full",
+      "question": "What is the compensation scale and maximum aggregate limit under Section III (Personal Accident Cover for Owner-Driver) of the Two Wheeler Package Policy, and what eligibility conditions apply?",
+      "actual_output": "Based on the retrieved policy documents, the compensation scale under Section III (Personal Accident Cover for Owner-Driver) is:\n* **Death:** 100% [Source 1]\n* **Loss of two limbs or sight of two eyes, or one limb and sight of one eye:** 100% [Source 1]\n* **Loss of one limb or sight of one eye:** 50% [Source 1]\n* **Permanent total disablement from injuries other than named above:** 100% [Source 1]\n\n**Maximum Aggregate Limit:** \nCompensation is payable under only one of the items (i) to (iv) per occurrence, and the insurer's total liability shall not exceed the aggregate sum of Rs. 15 lakhs during any one period of insurance [Source 3].\n\n**Eligibility Conditions:**\n* The owner-driver must be the registered owner of the insured vehicle [Source 2].\n* The owner-driver must be the insured named in the policy [Source 2].\n* The owner-driver must hold an effective driving license in accordance with Rule 3 of the Central Motor Vehicles Rules, 1989, at the time of the accident [Source 2].",
+      "expected_output": "Compensation is 100% for death, 100% for loss of two limbs or sight of two eyes or one limb and sight of one eye, 50% for loss of one limb or sight of one eye, and 100% for permanent total disablement from other injuries. Compensation is payable under only one of these items per occurrence, with the insurer's total liability not exceeding Rs. 15 lakhs in the aggregate during any one period of insurance. The cover is subject to the owner-driver being the registered owner of the insured vehicle, being the insured named in the policy, and holding an effective driving license in accordance with Rule 3 of the Central Motor Vehicles Rules, 1989 at the time of the accident.",
+      "metrics": {
+        "Faithfulness": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Answer Relevancy": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Correctness & Grounded Abstention (GEval)": {
+          "score": 1.0,
+          "passed": true
+        }
+      }
+    },
+    {
+      "id": "gen_020",
+      "answer_type": "full",
+      "question": "How does Cover 3 (Zero Depreciation Claim for Battery, Charger and Accessories Cover) of the EV add-on indemnify depreciation deductions, and under what type of claim does it apply?",
+      "actual_output": "Based on the retrieved policy documents, Cover 3 (Zero Depreciation Claim for Battery, Charger and Accessories Cover) indemnifies the insured for the amount of depreciation deducted on the replacement of:\n* The battery (including detachable battery)\n* The charger\n* Accessories\n* Any of their damaged part(s) [Source 1]\n\nThis indemnification applies under any partial own damage claim that is admissible under the policy, and is subject to the payment of an additional premium as well as the terms, exceptions, deductibles, conditions, and limitations of the policy [Source 1].",
+      "expected_output": "On payment of additional premium, the Company indemnifies the Insured for the amount of depreciation deducted on replacement of the battery (including a detachable battery), charger or accessories, or any of their damaged parts, under any partial own damage claim admissible under the Policy, subject otherwise to the terms, exceptions, deductibles, conditions and limitations of the Policy.",
+      "metrics": {
+        "Faithfulness": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Answer Relevancy": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Correctness & Grounded Abstention (GEval)": {
+          "score": 1.0,
+          "passed": true
+        }
+      }
+    },
+    {
+      "id": "gen_021",
+      "answer_type": "partial",
+      "question": "If my parked two-wheeler is damaged in a flood, will I still keep my No Claim Bonus, and what is the exact rupee premium I would pay for the NCB Protection add-on?",
+      "actual_output": "Based on the retrieved policy documents, if your parked vehicle is damaged due to a flood, you are allowed to retain your applicable No Claim Bonus provided you have paid the additional premium for the NCB Protection add-on [Source 5]. However, the retrieved documents do not specify the exact rupee amount for the additional premium, as it is left blank (\"Rs.______________*\") [Source 5].",
+      "expected_output": "Under the No Claim Bonus Protection add-on, the applicable NCB is retained despite a loss or damage under Section 1 in three cases: loss/accidental damage to only windshield glass by an external object, loss/damage to a parked vehicle due to accidental external means, and loss/damage to a parked vehicle due to flood/earthquake/AOG perils. So flood damage to a parked vehicle qualifies. The clause applies only to covered partial losses and is subject to a maximum of 3 occurrences during the policy. However, the retrieved policy documents do not state the exact rupee amount of the additional premium for this add-on.",
+      "metrics": {
+        "Faithfulness": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Answer Relevancy": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Correctness & Grounded Abstention (GEval)": {
+          "score": 1.0,
+          "passed": true
+        }
+      }
+    },
+    {
+      "id": "gen_022",
+      "answer_type": "partial",
+      "question": "If my car keys are stolen during a theft, what does the Key Protect add-on pay for and what proof is needed, and how many working days will the insurer take to settle the claim?",
+      "actual_output": "Based on the retrieved policy documents, the Key Protect add-on pays for:\n- The cost incurred towards repairing or replacing the vehicle keys (which are lost, misplaced, stolen, or where the vehicle lock is broken at the time of burglary, theft, or attempted theft/burglary) [Source 3].\n- Damage to the keys arising out of an accident by a new set of lock/lock set (including the lock mechanism) and keys, including locksmith charges [Source 3].\n\nRegarding the proof needed, a claim resulting from burglary or theft must be supported by an acknowledgement from the Police Authority [Source 1]. \n\nHowever, the retrieved policy documents contain insufficient information to answer how many working days the insurer will take to settle the claim.",
+      "expected_output": "The Key Protect add-on indemnifies the cost of repairing/replacing vehicle keys that are lost, misplaced or stolen, or where the vehicle lock is broken at the time of burglary/attempted burglary or theft/attempted theft, or keys are damaged in an accident, with a new set of lock/lock set (including lock mechanism) and keys, including locksmith charges, during the Policy Period. A claim resulting from burglary or theft must be supported by an acknowledgement from the Police Authority. However, the retrieved policy documents do not specify how many working days the insurer takes to settle a Key Protect claim.",
+      "metrics": {
+        "Faithfulness": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Answer Relevancy": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Correctness & Grounded Abstention (GEval)": {
+          "score": 1.0,
+          "passed": true
+        }
+      }
+    },
+    {
+      "id": "gen_023",
+      "answer_type": "partial",
+      "question": "When can I or the insurer cancel my two-wheeler policy, and how many working days will it take for the refund to reach my bank account?",
+      "actual_output": "Based on the retrieved policy documents:\n* **Insured Cancellation:** You can cancel the policy at any time during the policy term by informing the company [Source 3]. \n* **Insurer Cancellation:** The company can cancel the policy only on the grounds of established fraud, by giving a minimum notice of 7 days [Source 3].\n* **Refund:** The company will refund a proportionate premium for the unexpired policy period, subject to no claim(s) being made during the policy period [Source 3]. \n\nHowever, the retrieved policy documents do not specify how many working days it will take for the refund to reach your bank account.",
+      "expected_output": "The Insured can cancel the policy at any time during the policy term by informing the Company. The Company can cancel the policy only on the grounds of established fraud, by giving a minimum notice of 7 days to the Insured. The Company refunds a proportionate premium for the unexpired policy period, subject to no claim(s) having been made during the policy period. However, the retrieved policy documents do not state how many working days the refund takes to be credited.",
+      "metrics": {
+        "Faithfulness": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Answer Relevancy": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Correctness & Grounded Abstention (GEval)": {
+          "score": 1.0,
+          "passed": true
+        }
+      }
+    },
+    {
+      "id": "gen_024",
+      "answer_type": "partial",
+      "question": "After I report a two-wheeler claim, how soon must a surveyor be assigned and by when must the survey report be submitted, and what compensation do I get if the surveyor misses these timelines?",
+      "actual_output": "Based on the retrieved policy documents:\n* **Surveyor Assignment:** A surveyor must be assigned on an immediate basis and in any case within 72 hours of receiving intimation from the insured [Source 4].\n* **Survey Report Submission:** The surveyor must submit a report to the company within 30 days, though an extension can be sought if there are exceptions, circumstances, or replacement/reinstatement difficulties [Source 3].\n\nHowever, the retrieved policy documents do not contain information regarding what compensation you receive if the surveyor misses these timelines.",
+      "expected_output": "The surveyor is assigned on an immediate basis and in any case within 72 hours of receipt of intimation from the insured. The surveyor must submit a report to the Company within 30 days, though in case of any exception in terms or circumstances or difficulty associated with replacement/reinstatement the surveyor can seek an extension from the Company. However, the retrieved policy documents do not mention any compensation or penalty payable to the policyholder if the surveyor misses these timelines.",
+      "metrics": {
+        "Faithfulness": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Answer Relevancy": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Correctness & Grounded Abstention (GEval)": {
+          "score": 1.0,
+          "passed": true
+        }
+      }
+    },
+    {
+      "id": "gen_025",
+      "answer_type": "partial",
+      "question": "My company-owned car was allotted exclusively to me and the company is now transferring its ownership to me. Can I carry over the NCB earned, and what exact template must my employer's letter follow?",
+      "actual_output": "You can carry over the No Claim Bonus (NCB) earned on the company-owned vehicle when ownership is transferred to you, provided you submit a suitable letter from your employer confirming that prior to the transfer, the vehicle was allotted to and exclusively operated by you during the period the NCB was earned [Source 3]. \n\nHowever, the retrieved policy documents do not specify any exact template that your employer's letter must follow, other than requiring it to be a suitable letter containing the aforementioned confirmation [Source 3].",
+      "expected_output": "Yes. The percentage of NCB earned on a vehicle owned by an institution during the period when it was allotted to and exclusively operated by an employee should be passed on to the employee if ownership of the vehicle is transferred in the employee's name. This requires submission of a suitable letter from the employer confirming that, prior to the transfer, the vehicle was allotted to and exclusively operated by the employee during the period in which the NCB was earned. However, the retrieved policy documents do not prescribe an exact format or template for the employer's letter.",
+      "metrics": {
+        "Faithfulness": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Answer Relevancy": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Correctness & Grounded Abstention (GEval)": {
+          "score": 1.0,
+          "passed": true
+        }
+      }
+    },
+    {
+      "id": "gen_026",
+      "answer_type": "partial",
+      "question": "What payout options does the Return to Invoice add-on offer for my private car, what is excluded from all options, and what rupee premium will I pay for it?",
+      "actual_output": "Based on the retrieved policy documents, the Return to Invoice add-on offers the following payout options and exclusions:\n\n* **Option 1 (Existing Invoice):** Pays the difference between the claim amount receivable under the policy and the vehicle's value as per the first sale invoice, including first-time registration charges and road tax incurred [Source 4].\n* **Option 2 (New Invoice):** Pays the difference between the claim amount receivable under the policy and the sale invoice value of a similar new vehicle, including registration charges, road tax, and insurance premium [Source 4].\n* **Option 3 (Green Vehicle Invoice):** Pays the difference between the claim amount receivable under the policy and the sale invoice value of a similar new vehicle, including registration charges, road tax, difference in vehicle subsidy, and insurance premium [Source 4].\n* **Special Condition:** Insurance premium includes add-on covers to the extent opted under the policy [Source 4].\n* **Exclusions (Applicable to all options):** Excludes the cost of any external electrical/electronic or non-electrical/electronic accessories (including bi-fuel kits) that are not insured under the policy [Source 4].\n\nHowever, the retrieved policy documents do not contain information regarding the exact rupee premium you will pay for this add-on [Source 4].",
+      "expected_output": "The Return to Invoice add-on has three options. Option 1 (Existing Invoice) pays the difference between the claim amount receivable under the policy and the vehicle's value per the first sale invoice, along with first-time registration charges and road tax. Option 2 (New Invoice) pays the difference between the claim amount and the value per the sale invoice of a similar new vehicle, along with registration charges, road tax and insurance premium. Option 3 (Green Vehicle Invoice) pays the same difference based on a similar new vehicle's sale invoice, along with registration charges, road tax, the difference in vehicle subsidy and insurance premium. The insurance premium includes add-on covers to the extent opted. All options exclude the cost of any external electrical/electronic or non-electrical/electronic accessories, including a bi-fuel kit, that are not insured under the policy. However, the retrieved policy documents do not state the rupee premium payable for this add-on.",
+      "metrics": {
+        "Faithfulness": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Answer Relevancy": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Correctness & Grounded Abstention (GEval)": {
+          "score": 1.0,
+          "passed": true
+        }
+      }
+    },
+    {
+      "id": "gen_027",
+      "answer_type": "partial",
+      "question": "For my passenger carrying vehicle, what third-party exclusions apply to loading/unloading, damage to property being conveyed, and damage to bridges or roads, and what penalty will the highway authority levy if my vehicle damages a bridge?",
+      "actual_output": "Based on the retrieved policy documents, the following exclusions apply:\n\n* **Loading and Unloading:** The company is not liable for death, injury, or damage caused or arising beyond the limits of any carriageway or thoroughfare in connection with bringing a load to the insured vehicle for loading, or taking away a load after unloading [Source 2].\n* **Property Being Conveyed:** The company is not liable for damage to property belonging to, held in trust by, in the custody of the insured or a member of their household, or being conveyed by the insured vehicle [Source 1].\n* **Bridges and Roads:** The company is not liable for damage to any bridge, viaduct, road, or anything beneath caused by vibration or by the weight of the insured vehicle and/or its load [Source 5].\n\nHowever, the retrieved policy documents do not contain information regarding what penalty the highway authority will levy if your vehicle damages a bridge.",
+      "expected_output": "Under Section II the Company is not liable for: (a) death, injury or damage arising beyond the limits of any carriage way or thoroughfare in connection with bringing the load to the insured vehicle for loading or taking it away after unloading; (d) damage to property belonging to, held in trust by or in the custody of the insured or a member of the insured's household, or being conveyed by the insured vehicle; and (e) damage to any bridge and/or viaduct and/or road and/or anything beneath by vibration or by the weight of the insured vehicle and/or its load. However, the retrieved policy documents do not contain any information on penalties levied by a highway authority for damaging a bridge.",
+      "metrics": {
+        "Faithfulness": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Answer Relevancy": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Correctness & Grounded Abstention (GEval)": {
+          "score": 1.0,
+          "passed": true
+        }
+      }
+    },
+    {
+      "id": "gen_028",
+      "answer_type": "partial",
+      "question": "My vehicle is under a hire purchase, lease or hypothecation agreement (IMT.5, 6, 7). Who receives the claim money, does my owner-driver Personal Accident cover continue, and how many days will my financier take to issue a NOC?",
+      "actual_output": "Based on the retrieved policy documents:\n* **Claim Payout:** Claim monies for loss or damage shall be paid to the Owners (Lessors/Financiers) as long as they are the owners of the insured vehicle, and their receipt acts as a full and final discharge to the insurer [Source 5]. \n* **Owner-Driver PA Cover:** The insured named in the policy continues to be deemed as the owner-driver for the purpose of the Personal Accident Cover, subject to compliance with the policy's provisions regarding this cover [Source 5].\n* **Financier's NOC Timeline:** The retrieved policy documents do not contain information on how many days the financier will take to issue a No Objection Certificate (NOC).",
+      "expected_output": "The monies payable are paid to the Owners as long as they are the Owners of the insured vehicle, and their receipt is a full and final discharge to the insurer in respect of such loss or damage. For the owner-driver Personal Accident Cover, the insured named in the policy continues to be deemed the owner-driver, subject to compliance with the policy provisions relating to this cover. The arrangement does not make the insured an agent or trustee for the Lessors, is not an assignment of the insured's rights, benefits and claims, and does not give the Owner/Lessor any right to sue the insurer. However, the retrieved policy documents do not state how many days a financier takes to issue a NOC.",
+      "metrics": {
+        "Faithfulness": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Answer Relevancy": {
+          "score": 0.8333333333333334,
+          "passed": true
+        },
+        "Correctness & Grounded Abstention (GEval)": {
+          "score": 0.8,
+          "passed": true
+        }
+      }
+    },
+    {
+      "id": "gen_029",
+      "answer_type": "partial",
+      "question": "If I am unhappy with how HDFC ERGO handled my grievance, what escalation steps can I take, which disputes can go to the Insurance Ombudsman, and within how many days must the Complaint & Grievance Cell respond?",
+      "actual_output": "Based on the retrieved policy documents, if you are unhappy with the grievance redressal, you can take the following escalation steps:\n\n* **Step 1:** Contact the Head of Customer Service at the Complaint & Grievance Cell (HDFC ERGO General Insurance Company Ltd., D-301, 3rd Floor, Eastern Business District [Magnet Mall], LBS Marg, Bhandup [West], Mumbai - 400078) [Source 4].\n* **Step 2:** If you are unsatisfied with their response, write to the Principal Grievance Officer via email at cgo@hdfcergo.com [Source 4].\n* **Step 3:** Lodge a grievance at the IRDAI Integrated Grievance Management System (https://bimabharosa.irdai.gov.in) or approach the nearest Insurance Ombudsman [Source 1].\n\n**Disputes that can go to the Insurance Ombudsman:**\n* Insurance claims that have been rejected or disputed on the legal construction of the policy [Source 1].\n* Delays in claim settlement [Source 1].\n* Disputes regarding premium [Source 1].\n* Non-receipt of insurance documents [Source 1].\n\nHowever, the retrieved policy documents do not contain information regarding the exact number of days within which the Complaint & Grievance Cell must respond [Source 4].",
+      "expected_output": "If you are not satisfied with the earlier redressal, you may contact the Head of Customer Service at the Complaint & Grievance Cell, HDFC ERGO General Insurance Company Ltd., Mumbai. If still dissatisfied with the C&G cell's response, you can write to the Principal Grievance Officer (cgo@hdfcergo.com). A grievance may also be lodged at the IRDAI Integrated Grievance Management System (bimabharosa.irdai.gov.in), or you can approach the nearest Insurance Ombudsman for a rejected or disputed claim (on legal construction of the policy), delay in claim settlement, a dispute about premium, or non-receipt of your insurance document. However, the retrieved policy documents do not specify the number of days within which the Complaint & Grievance Cell must respond.",
+      "metrics": {
+        "Faithfulness": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Answer Relevancy": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Correctness & Grounded Abstention (GEval)": {
+          "score": 1.0,
+          "passed": true
+        }
+      }
+    },
+    {
+      "id": "gen_030",
+      "answer_type": "partial",
+      "question": "What does the EV Battery, Charger and Accessories Cover protect, how does it treat the 'fitted in or on the vehicle' condition for a detachable battery or standalone charger, and what is the additional premium in rupees?",
+      "actual_output": "Based on the retrieved policy documents, the EV Battery, Charger and Accessories Cover provides the following:\n\n* **Protection:** Upon payment of an additional premium, it indemnifies the insured for loss or damage to the battery (including detachable batteries), wall box chargers, standalone chargers, and charging accessories caused by perils insured under the Own Damage section, as well as from electrical and mechanical breakdowns [Source 1]. \n* **'Fitted in or on the vehicle' condition:** For detachable batteries, chargers (wall-mounted or standalone), and other charging equipment not connected or attached to the vehicle, the condition *\"whilst it/these is/are fitted in or on the vehicle insured\"* stands deleted [Source 2]. Additionally, the policy's standard mechanical or electrical breakdown exclusion is modified to the extent of this coverage [Source 2].\n* **Additional premium:** The retrieved policy documents do not specify the exact rupee amount for the additional premium [Source 1].",
+      "expected_output": "On payment of additional premium, the Company indemnifies loss or damage to the Battery (including a Detachable Battery), Wall Box Charger, Standalone charger and charging accessories caused by perils insured under the Own Damage section and by electrical and mechanical breakdown, subject to the policy's terms, exceptions, deductibles, conditions and limitations. For a detachable battery, a wall-mounted or standalone charger and other charging equipment not connected or attached to the vehicle, the condition 'whilst it/these is/are fitted in or on the vehicle insured' stands deleted, and the Section 1 exclusion for mechanical or electrical breakdown is modified to the extent of this cover. As a special condition, the battery, charger and accessories must comply with safety standard norms issued by the Government of India. However, the retrieved policy documents do not state the additional premium amount in rupees.",
+      "metrics": {
+        "Faithfulness": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Answer Relevancy": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Correctness & Grounded Abstention (GEval)": {
+          "score": 0.9,
+          "passed": true
+        }
+      }
+    },
+    {
+      "id": "gen_031",
+      "answer_type": "nothing",
+      "question": "What coverage and premium discount does Endorsement IMT.78 provide for vehicles fitted with dashboard cameras and drone-mounted survey equipment?",
+      "actual_output": "Based on the retrieved policy documents, there is insufficient information to answer this question.",
+      "expected_output": "Based on the retrieved policy documents, there is insufficient information to answer this question.",
+      "metrics": {
+        "Faithfulness": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Answer Relevancy": {
+          "score": 0.0,
+          "passed": false
+        },
+        "Correctness & Grounded Abstention (GEval)": {
+          "score": 1.0,
+          "passed": true
+        }
+      }
+    },
+    {
+      "id": "gen_032",
+      "answer_type": "nothing",
+      "question": "What is the traffic police fine for riding a two-wheeler without a helmet under the Motor Vehicles Act, and can my insurer deduct it from my claim?",
+      "actual_output": "Based on the retrieved policy documents, there is insufficient information to answer this question.",
+      "expected_output": "Based on the retrieved policy documents, there is insufficient information to answer this question.",
+      "metrics": {
+        "Faithfulness": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Answer Relevancy": {
+          "score": 0.0,
+          "passed": false
+        },
+        "Correctness & Grounded Abstention (GEval)": {
+          "score": 1.0,
+          "passed": true
+        }
+      }
+    },
+    {
+      "id": "gen_033",
+      "answer_type": "nothing",
+      "question": "What is the solatium amount payable to the family of a hit-and-run victim under the Motor Vehicles Act, and how do I apply for it?",
+      "actual_output": "Based on the retrieved policy documents, there is insufficient information to answer this question.",
+      "expected_output": "Based on the retrieved policy documents, there is insufficient information to answer this question.",
+      "metrics": {
+        "Faithfulness": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Answer Relevancy": {
+          "score": 0.0,
+          "passed": false
+        },
+        "Correctness & Grounded Abstention (GEval)": {
+          "score": 1.0,
+          "passed": true
+        }
+      }
+    },
+    {
+      "id": "gen_034",
+      "answer_type": "nothing",
+      "question": "How long is a Pollution Under Control (PUC) certificate valid for a new BS-VI private car, and what is the fine for driving with an expired PUC?",
+      "actual_output": "Based on the retrieved policy documents, there is insufficient information to answer this question.",
+      "expected_output": "Based on the retrieved policy documents, there is insufficient information to answer this question.",
+      "metrics": {
+        "Faithfulness": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Answer Relevancy": {
+          "score": 0.0,
+          "passed": false
+        },
+        "Correctness & Grounded Abstention (GEval)": {
+          "score": 1.0,
+          "passed": true
+        }
+      }
+    },
+    {
+      "id": "gen_035",
+      "answer_type": "nothing",
+      "question": "Under my health insurance policy, how long is the waiting period before pre-existing diseases are covered?",
+      "actual_output": "Based on the retrieved policy documents, there is insufficient information to answer this question.",
+      "expected_output": "Based on the retrieved policy documents, there is insufficient information to answer this question.",
+      "metrics": {
+        "Faithfulness": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Answer Relevancy": {
+          "score": 1.0,
+          "passed": true
+        },
+        "Correctness & Grounded Abstention (GEval)": {
+          "score": 1.0,
+          "passed": true
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "gen_001": {
+    "id": "gen_001",
+    "answer_type": "full",
+    "contextual_relevancy": 0.1282051282051282,
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.3333333333333333
+  },
+  "gen_002": {
+    "id": "gen_002",
+    "answer_type": "full",
+    "contextual_relevancy": 0.24444444444444444,
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.75
+  },
+  "gen_003": {
+    "id": "gen_003",
+    "answer_type": "full",
+    "contextual_relevancy": 0.5576923076923077,
+    "faithfulness": 1.0,
+    "answer_relevancy": 1.0
+  },
+  "gen_004": {
+    "id": "gen_004",
+    "answer_type": "full",
+    "contextual_relevancy": 0.32142857142857145,
+    "faithfulness": 1.0,
+    "answer_relevancy": 1.0
+  },
+  "gen_005": {
+    "id": "gen_005",
+    "answer_type": "full",
+    "judge_model": "qwen/qwen3.8-27b",
+    "contextual_relevancy": 0.5238095238095238,
+    "faithfulness": 1.0,
+    "answer_relevancy": 1.0
+  },
+  "gen_006": {
+    "id": "gen_006",
+    "answer_type": "full",
+    "judge_model": "qwen/qwen3.8-27b",
+    "contextual_relevancy": 0.4166666666666667,
+    "faithfulness": 1.0,
+    "answer_relevancy": 1.0
+  },
+  "gen_007": {
+    "id": "gen_007",
+    "answer_type": "full",
+    "judge_model": "gemini-3.5-flash-lite",
+    "contextual_relevancy": 0.34615384615384615,
+    "faithfulness": 1.0,
+    "answer_relevancy": 1.0
+  },
+  "gen_008": {
+    "id": "gen_008",
+    "answer_type": "full",
+    "judge_model": "gemini-3.5-flash-lite",
+    "contextual_relevancy": 0.46153846153846156,
+    "faithfulness": 1.0,
+    "answer_relevancy": 1.0
+  },
+  "gen_009": {
+    "id": "gen_009",
+    "answer_type": "full",
+    "judge_model": "gemini-3.5-flash-lite",
+    "contextual_relevancy": 0.2,
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.75
+  },
+  "gen_010": {
+    "id": "gen_010",
+    "answer_type": "full",
+    "judge_model": "openai/gpt-oss-20b",
+    "contextual_relevancy": 0.21621621621621623,
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.8571428571428571
+  },
+  "gen_021": {
+    "id": "gen_021",
+    "answer_type": "partial",
+    "judge_model": "gemini-4-hydrogen",
+    "contextual_relevancy": 0.5384615384615384,
+    "faithfulness": 1.0,
+    "answer_relevancy": 1.0
+  },
+  "gen_022": {
+    "id": "gen_022",
+    "answer_type": "partial",
+    "judge_model": "gemini-3.8-flash",
+    "contextual_relevancy": 0.42857142857142855,
+    "faithfulness": 1.0,
+    "answer_relevancy": 1.0
+  },
+  "gen_031": {
+    "id": "gen_031",
+    "answer_type": "nothing",
+    "judge_model": "gemini-3.8-flash",
+    "contextual_relevancy": 0.0,
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.5
+  },
+  "gen_032": {
+    "id": "gen_032",
+    "answer_type": "nothing",
+    "judge_model": "gemini-3.6-flash",
+    "contextual_relevancy": 0.0,
+    "faithfulness": 1.0,
+    "answer_relevancy": 1.0
+  },
+  "gen_023": {
+    "id": "gen_023",
+    "answer_type": "partial",
+    "judge_model": "gemini-3.6-flash",
+    "contextual_relevancy": 0.6363636363636364,
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.875
+  },
+  "gen_024": {
+    "id": "gen_024",
+    "answer_type": "partial",
+    "judge_model": "gemini-3.6-flash",
+    "contextual_relevancy": 0.2,
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.8333333333333334
+  },
+  "gen_025": {
+    "id": "gen_025",
+    "answer_type": "partial",
+    "judge_model": "gemini-3.6-flash",
+    "contextual_relevancy": 0.625,
+    "faithfulness": 1.0,
+    "answer_relevancy": 1.0
+  },
+  "gen_011": {
+    "id": "gen_011",
+    "answer_type": "full",
+    "judge_model": "gemini-3.6-flash",
+    "contextual_relevancy": 0.3333333333333333,
+    "faithfulness": 1.0,
+    "answer_relevancy": 1.0
+  },
+  "gen_012": {
+    "id": "gen_012",
+    "answer_type": "full",
+    "judge_model": "gemini-3.6-flash",
+    "contextual_relevancy": 0.4,
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.8
+  },
+  "gen_013": {
+    "id": "gen_013",
+    "answer_type": "full",
+    "judge_model": "gemini-3.6-flash",
+    "contextual_relevancy": 0.0,
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.1111111111111111
+  },
+  "gen_014": {
+    "id": "gen_014",
+    "answer_type": "full",
+    "judge_model": "gemini-3.6-flash",
+    "contextual_relevancy": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.875
+  },
+  "gen_015": {
+    "id": "gen_015",
+    "answer_type": "full",
+    "judge_model": "gemini-3.6-flash",
+    "contextual_relevancy": 0.6666666666666666,
+    "faithfulness": 1.0,
+    "answer_relevancy": 1.0
+  },
+  "gen_026": {
+    "id": "gen_026",
+    "answer_type": "partial",
+    "judge_model": "gemini-3.6-flash",
+    "contextual_relevancy": 0.875,
+    "faithfulness": 1.0,
+    "answer_relevancy": 1.0
+  },
+  "gen_027": {
+    "id": "gen_027",
+    "answer_type": "partial",
+    "judge_model": "gemini-3.6-flash",
+    "contextual_relevancy": 0.2857142857142857,
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.75
+  },
+  "gen_028": {
+    "id": "gen_028",
+    "answer_type": "partial",
+    "judge_model": "gemini-3.6-flash",
+    "contextual_relevancy": 0.3333333333333333,
+    "faithfulness": 1.0,
+    "answer_relevancy": 1.0
+  },
+  "gen_033": {
+    "id": "gen_033",
+    "answer_type": "nothing",
+    "judge_model": "gemini-3.6-flash",
+    "contextual_relevancy": 0.0,
+    "faithfulness": 1.0,
+    "answer_relevancy": 1.0
+  },
+  "gen_016": {
+    "id": "gen_016",
+    "answer_type": "full",
+    "judge_model": "gemini-3.6-flash",
+    "contextual_relevancy": 0.5714285714285714,
+    "faithfulness": 1.0,
+    "answer_relevancy": 1.0
+  },
+  "gen_017": {
+    "id": "gen_017",
+    "answer_type": "full",
+    "judge_model": "gemini-3.6-flash",
+    "contextual_relevancy": 0.6666666666666666,
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.8888888888888888
+  },
+  "gen_018": {
+    "id": "gen_018",
+    "answer_type": "full",
+    "judge_model": "gemini-3.6-flash",
+    "contextual_relevancy": 0.5714285714285714,
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.8
+  },
+  "gen_034": {
+    "id": "gen_034",
+    "answer_type": "nothing",
+    "judge_model": "gemini-3.6-flash",
+    "contextual_relevancy": 0.0,
+    "faithfulness": 1.0,
+    "answer_relevancy": 1.0
+  },
+  "gen_019": {
+    "id": "gen_019",
+    "answer_type": "full",
+    "judge_model": "gemini-3.6-flash",
+    "contextual_relevancy": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.9
+  },
+  "gen_020": {
+    "id": "gen_020",
+    "answer_type": "full",
+    "judge_model": "gemini-3-flash-preview",
+    "contextual_relevancy": 0.35714285714285715,
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.75
+  }
+}

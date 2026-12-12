@@ -1,0 +1,362 @@
+[
+  {
+    "id": "gen_001",
+    "question": "What depreciation rates apply when replacing rubber or plastic parts, fibre-glass components, and glass parts after an accident?",
+    "ideal_answer": "The applicable depreciation rates are 50% for rubber, nylon and plastic parts, tyres, tubes, batteries and airbags; 30% for fibre-glass components; and Nil (0%) depreciation for all parts made of glass.",
+    "answer_type": "full"
+  },
+  {
+    "id": "gen_002",
+    "question": "I own multiple two-wheelers. What discount can I get if I insure 4 vehicles under the same ownership?",
+    "ideal_answer": "For 3–5 vehicles, the insurer provides a 10% discount on the applicable base own damage rates from the second vehicle onwards. The vehicles must be declared by the insured and may be added to the policy through an endorsement or insured independently, provided they are identified by the same owner. In case of fraudulent disclosure, the insurer reserves the right to revoke the discount.",
+    "answer_type": "full"
+  },
+  {
+    "id": "gen_003",
+    "question": "My two-wheeler took 5 days to repair after an admissible partial-loss claim. How much cash allowance will I receive, and from which date is the allowance calculated?",
+    "ideal_answer": "The Cash Allowance add-on pays Rs. 200 per day for a valid and admissible Section I (Own Damage) claim. For partial-loss repairs, the maximum payable period is 10 days. Although there is a three-day franchise, if the repair period exceeds three days, the allowance is paid for the full number of days taken for repair, subject to the 10-day maximum. Therefore, for a five-day repair period, the allowance would be Rs. 1,000. Entitlement starts when the vehicle is delivered to the workshop and the insurer is informed, and ends when the workshop informs the insured that the vehicle is ready for delivery. The benefit is limited to one claim paid or pending per policy year. Delays caused by the unavailability of parts or materials at the workshop are not payable.",
+    "answer_type": "full"
+  },
+  {
+    "id": "gen_004",
+    "question": "If my insured commercial vehicle becomes disabled following a covered accident, how much will the insurer pay for its protection, removal and redelivery?",
+    "ideal_answer": "The insurer will bear reasonable costs of protection, removal to the nearest repairer and redelivery to the insured. The maximum amount per accident is Rs. 750 for three-wheeled vehicles, Rs. 1,500 for taxis and Rs. 2,500 for other commercial vehicles.",
+    "answer_type": "full"
+  },
+  {
+    "id": "gen_005",
+    "question": "When is an insured vehicle considered a Constructive Total Loss (CTL) under this policy?",
+    "ideal_answer": "The vehicle is treated as a Constructive Total Loss when the aggregate cost of retrieval and/or repair, subject to the policy's terms and conditions, exceeds 75% of the vehicle's Insured Declared Value (IDV).",
+    "answer_type": "full"
+  },
+  {
+    "id": "gen_006",
+    "question": "What compensation is payable under the owner-driver personal accident cover for death or permanent disability, and what is the maximum liability?",
+    "ideal_answer": "The owner-driver personal accident cover provides 100% compensation for death, loss of two limbs or sight of two eyes or one limb and sight of one eye, and permanent total disablement from other injuries. It provides 50% compensation for loss of one limb or sight of one eye. Only one compensation category is payable for any one occurrence, and the insurer's total aggregate liability is limited to Rs. 15 lakh during any one policy period. The cover is subject to the policy's other terms and exclusions.",
+    "answer_type": "full"
+  },
+  {
+    "id": "gen_007",
+    "question": "What does the Nil Depreciation Cover provide, and what are its eligibility and claim limits?",
+    "ideal_answer": "The Nil Depreciation Cover indemnifies depreciation on the replacement of parts for Partial Loss Claims. It is available for private cars up to 10 years of age, does not permit midterm inclusion, and has no limit on the number of claims during the policy period. Total Loss and Constructive Total Loss claims are settled on the basis of the Insured Declared Value (IDV).",
+    "answer_type": "full"
+  },
+  {
+    "id": "gen_008",
+    "question": "What are the claim requirements and maximum liability under the Personal Belongings Cover?",
+    "ideal_answer": "The cover indemnifies the insured for theft, loss or damage of personal belongings, including electronics such as laptops and mobile phones, on account of damage to or theft from the insured's car. The total number of claims is restricted to two during the policy period. An FIR is mandatory for theft or loss, and an invoice copy or proof of purchase is mandatory for theft, loss or damage. The insurer's liability is limited to Rs. 50,000 or the current market price of the personal belongings, whichever is lower.",
+    "answer_type": "full"
+  },
+  {
+    "id": "gen_009",
+    "question": "When is the daily allowance payable under the Inconvenience Cover, and how is the eligible repair period calculated?",
+    "ideal_answer": "The Inconvenience Cover provides a daily allowance of Rs. 1,000 for each completed day the insured vehicle remains under repair in a garage due to loss or damage caused by a peril covered under the policy. The vehicle must remain under repair for a minimum of five days before the benefit becomes payable. The eligible period is reckoned from five days after claim intimation until the day immediately preceding discharge, the invoice date or the re-inspection date after complete repair, whichever is earlier, subject to a maximum of seven days.",
+    "answer_type": "full"
+  },
+  {
+    "id": "gen_010",
+    "question": "What are the time excess periods for the first and second EMI Cover options, and how many claims are allowed during the policy period?",
+    "ideal_answer": "The time excess for the first EMI Cover option is 15 days, while the time excess for the second EMI Cover option is 45 days. Only one claim is allowed during the policy period. The number of monthly instalments payable depends on the option exercised by the insured at the time of policy issuance and is subject to the repair period exceeding the applicable time excess.",
+    "answer_type": "full"
+  },
+  {
+    "id": "gen_011",
+    "question": "What is the maximum amount the company will pay for towing and removal if my two-wheeler is disabled in an accident?",
+    "ideal_answer": "If the insured vehicle is disabled due to loss or damage covered under the policy, the Company will bear the reasonable cost of protection, removal to the nearest repairer, and redelivery to the insured, subject to a maximum limit of Rs. 300/- in respect of any one accident.",
+    "answer_type": "full"
+  },
+  {
+    "id": "gen_012",
+    "question": "What premium discount is available if a two-wheeler is specially modified for a person with disabilities?",
+    "ideal_answer": "Under Endorsement IMT.12, a discount of 50% on the Own Damage premium is allowed if the insured vehicle is specially designed or modified for use by blind, handicapped, and mentally challenged persons, provided a suitable endorsement to this effect has been incorporated in the Registration Book by the Registering Authority.",
+    "answer_type": "full"
+  },
+  {
+    "id": "gen_013",
+    "question": "How is the IDV calculated for a private car that is between 7 and 8 years old, and how does this differ from a car over 10 years old?",
+    "ideal_answer": "For fixing the Insured's Declared Value (IDV) on the vehicle's ex-showroom price for Total Loss/Constructive Total Loss claims, a private car exceeding 7 years but not exceeding 8 years of age has a 70% depreciation rate, whereas a car exceeding 10 years (up to the age permitted by the RTA) has an 85% depreciation rate.",
+    "answer_type": "full"
+  },
+  {
+    "id": "gen_014",
+    "question": "How is a Total Loss or Constructive Total Loss claim settled for an insured Vintage Car under IMT.2?",
+    "ideal_answer": "Under Endorsement IMT.2 (Agreed Value Clause, applicable only to Vintage Cars), in the event of a Total Loss or Constructive Total Loss due to an insured peril, the amount payable is the Insured's Declared Value (IDV) mentioned in the policy without deduction of any depreciation. For partial losses, however, depreciation on replaced parts applies as stated in Section I of the policy.",
+    "answer_type": "full"
+  },
+  {
+    "id": "gen_015",
+    "question": "If I participate in a reliability trial or rally with IMT.31 coverage, what deductible applies and are racing or occupant injuries covered?",
+    "ideal_answer": "For a private car participating in a covered reliability trial or rally under Endorsement IMT.31, the insured must bear a deductible of Rs. 5000/- or the amount stated in IMT.22, whichever is higher, for each and every claim under Section I. The policy does not cover organised racing, pace making, or speed testing, nor is the Company liable for death or bodily injury to any person being carried in, entering, or alighting from the vehicle during the event.",
+    "answer_type": "full"
+  },
+  {
+    "id": "gen_016",
+    "question": "How much does Loss of Use - Down Time Protection pay per day for alternate transport, and what are the day and frequency limits?",
+    "ideal_answer": "Subject to an admissible claim under Section 1 and a 24-hour time deductible, Loss of Use - Down Time Protection reimburses the cost of alternate means of transport for Private Vehicles up to Rs. 5000/- per day. Coverage is limited to the period from when the vehicle is reported for repair until it is repaired, replaced, or a settlement is offered, up to a maximum of 5 days for partial loss or 15 days for total loss, whichever is earlier. It can be availed up to three times for partial loss and once for a total loss or theft claim per policy year.",
+    "answer_type": "full"
+  },
+  {
+    "id": "gen_017",
+    "question": "Does the Zero Depreciation Claim add-on cover tyres, and if I buy Tyre Secure instead, how is the payout calculated?",
+    "ideal_answer": "No, the Zero Depreciation Claim add-on explicitly excludes tyres. Under the Tyre Secure add-on, accidental damage to tyres and tubes (such as burst, bulge, cut, or puncture, even without damage to the rest of the vehicle, for up to 4 tyres) is indemnified based on the mean residual tread depth at the time of loss: 90% for 5.6 mm or more, 75% for 4.2 mm to less than 5.6 mm, 60% for 2.8 mm to less than 4.2 mm, and Nil (0%) if the residual tread depth is less than 2.8 mm.",
+    "answer_type": "full"
+  },
+  {
+    "id": "gen_018",
+    "question": "Under Pay As You Drive - Kilometer Benefit, when must I submit my odometer reading and when is the benefit forfeited?",
+    "ideal_answer": "To receive the Pay As You Drive - Kilometer Benefit at the end of the policy year, you must submit your odometer reading via self-inspection on the Company's App (or another prescribed mode) between 7 days prior to expiry and 15 days post expiry of the Own Damage cover. The benefit will not apply in the event of sale (transfer of ownership) of the vehicle, theft of the vehicle, a Total Loss or Constructive Total Loss claim, or cancellation of the base policy. Additionally, a 5% additional benefit on the basic own damage renewal premium is subject to having no own damage claim under the policy.",
+    "answer_type": "full"
+  },
+  {
+    "id": "gen_019",
+    "question": "What is the maximum compensation payable under Personal Accident Cover for the owner-driver in the Bundled Policy versus the Liability Only Policy?",
+    "ideal_answer": "Under Section III (Personal Accident Cover for Owner-Driver) of the Private Car Policy - Bundled, the total liability of the insurer shall not in the aggregate exceed Rs. 2 lakh during any one period of insurance, whereas under Section 2 (Personal Accident Cover for Owner-Driver) of the Liability Only Policy, the aggregate limit is Rs. 15 lakhs during any one period of insurance.",
+    "answer_type": "full"
+  },
+  {
+    "id": "gen_020",
+    "question": "How does the policy limit third-party property damage liability under Endorsement IMT.20, and what premium reduction does a private car owner get?",
+    "ideal_answer": "Under Endorsement IMT.20, the Company's liability is limited to Rs. 6000/- for damage to property other than property belonging to the insured or held in trust or in the custody or control of the insured. In consideration of this reduction in the limit of liability, a premium reduction of Rs. 100 is granted for private cars.",
+    "answer_type": "full"
+  },
+  {
+    "id": "gen_021",
+    "question": "If I employ a Soldier, Sailor, or Airman to drive my car, what protection does Endorsement IMT.32 provide and what does it cost?",
+    "ideal_answer": "For a flat additional premium of Rs. 100/- (irrespective of the insurance period not exceeding 12 months; extensions beyond 12 months require further additional premium), Endorsement IMT.32 extends the policy to relieve the insured of their liability to indemnify the Ministry of Defence under the respective regulations if any Soldier, Sailor, or Airman employed by the insured to drive the vehicle is injured or killed while so employed.",
+    "answer_type": "full"
+  },
+  {
+    "id": "gen_022",
+    "question": "How much does the Passenger Carrying Vehicle Package Policy pay for protection, removal, and re-delivery if the vehicle is disabled due to a covered loss, and is overloading damage covered?",
+    "ideal_answer": "Under Section I (Loss of or Damage to the Vehicle Insured), if the vehicle is disabled due to covered loss or damage, the Company bears the reasonable cost of protection, removal to the nearest repairer, and re-delivery to the insured up to Rs. 750/- for three-wheeled vehicles, Rs. 1500/- for taxis, and Rs. 2500/- for other commercial vehicles in respect of any one accident. However, the Company is not liable to make any payment for damage caused by overloading or strain of the insured vehicle.",
+    "answer_type": "full"
+  },
+  {
+    "id": "gen_023",
+    "question": "How do Endorsements IMT.21 and IMT.23 affect coverage for lamps, tyres/tubes, mudguards, bonnet, side parts, bumpers, headlights, and paintwork?",
+    "ideal_answer": "Under Endorsement IMT.21 (applicable to commercial vehicles excluding taxis and two-wheelers carrying passengers for hire/reward), loss or damage to lamps, tyres, tubes, mudguards, bonnet, side parts, bumpers, and paintwork is excluded except in the case of Total Loss, in addition to the compulsory deductible. Conversely, Endorsement IMT.23 (for all commercial vehicles) restores cover for an additional premium against loss or damage (excluding theft under any circumstances) to these parts plus headlights and paintwork of the damaged portion only—provided the vehicle is damaged at the same time—subject to Section I depreciation and the insured bearing 50% of the assessed loss on each claim.",
+    "answer_type": "full"
+  },
+  {
+    "id": "gen_024",
+    "question": "What happens to my Private Car Package Policy if the sole insured dies, and what documents must legal heirs submit to transfer it?",
+    "ideal_answer": "Under Condition 8, in the event of the death of the sole insured, the policy does not immediately lapse; it remains valid for three months from the date of death or until the policy expires, whichever is earlier. Within that period, the legal heir(s) to whom custody and use of the vehicle pass may apply to have the policy transferred into their name(s) or obtain a new policy by submitting an application accompanied by: (a) the Death Certificate of the insured, (b) Proof of title to the vehicle, and (c) the Original Policy.",
+    "answer_type": "full"
+  },
+  {
+    "id": "gen_025",
+    "question": "How many times can Loss of Use Downtime Protection be availed in a policy year and what time deductible applies, and what are the coverage limits under Higher Protection and Removal Costs?",
+    "ideal_answer": "Under Loss of Use Downtime Protection (Revision), once a claim is admitted under Section 1, the insurer indemnifies loss of profit in commercial vehicles up to 3 times for partial losses and once for a total loss or theft claim per policy year, subject to a 24-hour time deductible measured from the date the vehicle is reported for repair until it is repaired, replaced, or settlement is offered. Under Higher Protection and Removal Costs, the insurer covers reasonable protection, removal to the nearest repairer, and re-delivery expenses (above India Motor Tariff limits) up to Rs. 10,000/- for three-wheeled vehicles, Rs. 15,000/- for taxis, and Rs. 25,000/- for other commercial vehicles per accident.",
+    "answer_type": "full"
+  },
+  {
+    "id": "gen_026",
+    "question": "Can Endorsements IMT. 26 (Fire and/or Theft Risks Only) or IMT. 27 (Liability and Fire and/or Theft) be opted for Miscellaneous and Special Types of vehicles under Class-D?",
+    "ideal_answer": "No. Both Endorsement IMT. 26 (Fire and/or Theft Risks Only while laid up in a garage, which cancels Section II) and Endorsement IMT. 27 (Liability and Fire and/or Theft, which restricts Section I cover to fire, explosion, self-ignition, lightning, burglary, housebreaking, theft, riot, strike, malicious damage, terrorism, and natural perils) explicitly state in their applicability clauses that they are not applicable for Miscellaneous and Special Types of vehicles rateable under Class-D of the Commercial Vehicles Tariff.",
+    "answer_type": "full"
+  },
+  {
+    "id": "gen_027",
+    "question": "What are the maximum reimbursement limits for protecting, removing, and re-delivering a disabled goods vehicle after a covered accident, and under what conditions can the insured authorize repairs without prior approval?",
+    "ideal_answer": "Under Section I, if the vehicle is disabled due to covered loss or damage, the Company bears the reasonable cost of protection, removal to the nearest repairer, and re-delivery to the insured up to Rs. 750/- for three-wheeled vehicles, Rs. 1,500/- for taxis, and Rs. 2,500/- for other commercial vehicles in respect of any one accident. Furthermore, the insured may authorize repairs necessitated by covered loss or damage without prior approval provided that: (a) the estimated cost including replacements does not exceed Rs. 500/-, (b) the Company is furnished forthwith with a detailed estimate of repair costs, and (c) the insured gives the Company every assistance to verify that the repair is necessary and the charges are reasonable.",
+    "answer_type": "full"
+  },
+  {
+    "id": "gen_028",
+    "question": "How is the Insured's Declared Value (IDV) determined for two-wheelers of different ages or obsolete models, and when does a damaged two-wheeler qualify as a Constructive Total Loss (CTL)?",
+    "ideal_answer": "The Insured's Declared Value (IDV)—deemed the Sum Insured—is fixed at the commencement of each policy period based on the manufacturer's listed selling price of the brand and model (including fitted accessories) adjusted by age-wise depreciation: 5% (not exceeding 6 months), 15% (6 months to 1 year), 20% (1 to 2 years), 30% (2 to 3 years), 40% (3 to 4 years), and 50% (4 to 5 years). For vehicles over 5 years old and obsolete/discontinued models, IDV is determined by mutual understanding between the insurer and the insured. IDV is treated as the 'Market Value' throughout the policy period without further depreciation for Total Loss (TL) or Constructive Total Loss (CTL) claims, and the vehicle is treated as a CTL if the aggregate cost of retrieval and/or repair exceeds 75% of its IDV.",
+    "answer_type": "full"
+  },
+  {
+    "id": "gen_029",
+    "question": "How does Cover 3 (Zero Depreciation Claim for Battery, Charger and Accessories Cover) indemnify depreciation deductions, and under what type of claim is it triggered?",
+    "ideal_answer": "Under Cover 3 (Zero Depreciation Claim for Battery, Charger and Accessories Cover), upon payment of an additional premium, the Company indemnifies the Insured for the amount of depreciation deducted on the replacement of a battery (including a detachable battery), charger, or accessories—or any of their damaged parts—when replaced under an admissible partial Own Damage claim under the Policy, subject otherwise to the Policy's terms, exceptions, deductibles, conditions, and limitations.",
+    "answer_type": "full"
+  },
+  {
+    "id": "gen_030",
+    "question": "What perils and repair expenses are covered under the EV Electric Motor Cover (Cover 2), and what customer obligation and specific exclusions apply?",
+    "ideal_answer": "Upon payment of an additional premium, Cover 2 (Electric Motor Cover) indemnifies loss or damage to the insured EV's propulsion motor and/or its related internal child parts arising out of water ingression and/or leakage of oil or grease. Covered expenses include the repair or replacement of the propulsion motor and related internal child parts, labour costs incurred to overhaul the damaged propulsion motor, and other machining charges prescribed by the manufacturer. Under Customer Obligations, the customer must follow all precautionary measures when the vehicle is stopped or parked in a water-logged area for a considerable amount of time, and the cover specifically excludes: (i) any loss concurrently covered under a manufacturer's warranty, recall campaign, or other package, and (ii) any consequential loss arising out of the covered damage.",
+    "answer_type": "full"
+  },
+  {
+    "id": "gen_031",
+    "question": "If I choose a voluntary deductible of Rs. 3,000 for my two-wheeler, how much OD premium discount will I receive, and what is the exact compulsory deductible amount in rupees for a 150cc bike?",
+    "ideal_answer": "Choosing a voluntary deductible of Rs. 3,000 provides a 25% discount on the two-wheeler's own damage premium, and applies over and above the compulsory deductible under the main motor insurance policy. However, the retrieved policy documents do not specify the exact rupee amount of the compulsory deductible for a 150cc two-wheeler.",
+    "answer_type": "partial"
+  },
+  {
+    "id": "gen_032",
+    "question": "If my two-wheeler stays in the garage for more than 60 days for accidental repairs, will EMI Protector pay two EMIs, and what GST rate applies to the premium for this add-on?",
+    "ideal_answer": "Under the EMI Protector add-on, two EMIs are payable when the insured two-wheeler remains in the garage for accidental repairs for more than 60 days, provided a hypothecation or lease clause is endorsed in the schedule and the damage is admissible under Section I (Own Damage partial loss). The benefit is restricted to the EMI amount in the original loan or lease agreement, is available once per policy year, is payable in the insured's name subject to the financier's NOC, and does not apply to total loss, theft or constructive total loss. However, the retrieved policy documents do not state the GST rate applicable to the premium for this add-on.",
+    "answer_type": "partial"
+  },
+  {
+    "id": "gen_033",
+    "question": "Will the Depreciation Waiver add-on reimburse the depreciation deducted from parts replaced on my two-wheeler after an accident, and can you give me the list of cashless network garages where this will be settled?",
+    "ideal_answer": "Yes. If Depreciation Waiver is mentioned in the policy schedule and the claim under Section I (Own Damage) is valid and admissible, the insurer pays the amount deducted towards depreciation on replacement parts. It cannot be used to replace parts that do not require replacement, the necessity of replacement is decided by the surveyor or analyst approved by HDFC ERGO, the benefit is limited to one claim paid or pending per policy year, and losses covered under a manufacturer's warranty, recall campaign or another such package are excluded. However, the retrieved policy documents do not contain a list of cashless network garages.",
+    "answer_type": "partial"
+  },
+  {
+    "id": "gen_034",
+    "question": "Does the Zero Depreciation Claim add-on on my 3-year Long Term Two Wheeler Package cover tyres and batteries and how many partial-loss claims can I make without depreciation, and what is the exact rupee premium for this add-on on a 125cc scooter?",
+    "ideal_answer": "Under the Zero Depreciation Claim add-on for the Long Term Two Wheeler Package Policy (2 or 3 years), depreciation under Section I is deleted for partial-loss claims, but tyres and batteries are excluded. The benefit can be used for partial-loss own damage claims up to two times during every 12-month period of the policy; from the third claim onwards in each 12-month period, standard depreciation slabs as per the erstwhile Indian Motor Tariff 2002 apply. However, the retrieved policy documents do not state the exact rupee premium for this add-on on a 125cc scooter.",
+    "answer_type": "partial"
+  },
+  {
+    "id": "gen_035",
+    "question": "My trailer is 2 years and 6 months old. What depreciation rate applies to replaced parts other than rubber, plastic, fibre-glass or glass parts, and what GST will I pay on the garage's repair bill?",
+    "ideal_answer": "A depreciation rate of 15% applies, because the vehicle falls within the category of vehicles exceeding 2 years but not exceeding 3 years; this schedule applies to all other parts, including wooden parts. However, the retrieved policy documents do not specify the GST rate applicable to the garage's repair bill.",
+    "answer_type": "partial"
+  },
+  {
+    "id": "gen_036",
+    "question": "Can I authorize repairs to my accident-damaged trailer without prior approval from the insurer, and what exact compulsory deductible in rupees will be applied to my claim?",
+    "ideal_answer": "The insured may authorize repairs without prior approval provided the estimated repair cost, including replacements, does not exceed Rs. 500. The company must be furnished immediately with a detailed repair estimate, and the insured must give every assistance necessary to establish that the repairs are required and the charges are reasonable. However, the retrieved policy documents do not specify the exact rupee amount of any compulsory deductible applicable to the trailer claim.",
+    "answer_type": "partial"
+  },
+  {
+    "id": "gen_037",
+    "question": "Can the insurer accept a delayed claim intimation or late submission of documents if the delay was beyond my control, and what is the maximum number of days of delay it will condone?",
+    "ideal_answer": "The company may condone delays in claim intimation or document submission on merit when it is established that the delay occurred due to reasons beyond the insured's control. Such a delay will not be condoned if the claim would otherwise have been rejected even if it had been reported within the required time. However, the retrieved policy documents do not specify a maximum number of days of delay that can be condoned.",
+    "answer_type": "partial"
+  },
+  {
+    "id": "gen_038",
+    "question": "What does the Key Protect add-on cover if my car keys are stolen, and what is the maximum rupee limit for replacing a smart key?",
+    "ideal_answer": "The Key Protect add-on covers the cost of repairing or replacing vehicle keys, locks and locksets, including locksmith charges, when keys are lost, misplaced, stolen or damaged, or when the lock is broken during burglary, attempted burglary, theft or attempted theft. In cases of theft, burglary, misplacement or loss of keys, the entire set comprising the key, lock and lockset is replaced; claims from burglary or theft require an acknowledgement from the Police Authority, replacements must be of the same nature and kind as the original, and the cover is available for private cars up to 10 years of age. However, the retrieved policy documents do not specify a maximum rupee limit for replacing a smart key.",
+    "answer_type": "partial"
+  },
+  {
+    "id": "gen_039",
+    "question": "What types of tyre and alloy losses are covered under the Tyre and Alloy Cover for my passenger vehicle, how many replacements are allowed per policy term, and what is the exact add-on premium for a vehicle with six tyres?",
+    "ideal_answer": "The Tyre and Alloy Cover pays for the repair or replacement of tyres damaged due to cuts, bursts, bulges or continuous running under deflated or inflated conditions, and covers replacement of a standalone tyre, alloy or rim if damaged or deformed. A maximum of four tyres and/or four alloys or rims can be replaced during a policy term. However, the retrieved policy documents do not state the exact premium for this add-on for a vehicle with six tyres.",
+    "answer_type": "partial"
+  },
+  {
+    "id": "gen_040",
+    "question": "If the sole owner of my insured two-wheeler passes away, how long does the policy stay valid and does the NCB pass to the family, and what exact NCB percentage will they inherit after four claim-free years?",
+    "ideal_answer": "Upon the death of the sole insured, the policy remains valid for three months from the date of death or until the policy's expiry, whichever is earlier. During this period the legal heir(s) to whom custody and use of the vehicle pass may apply to transfer the policy or obtain a new one by submitting the Death Certificate, proof of title to the vehicle, and the original policy. If the insured was an individual and custody and use pass to their spouse, children and/or parents, the original insured's NCB entitlement also transfers to them. However, the retrieved policy documents do not state the exact NCB percentage applicable after four claim-free years.",
+    "answer_type": "partial"
+  },
+  {
+    "id": "gen_041",
+    "question": "If I cancel my private car own damage policy after making a claim, will I get a premium refund, and what exact short-period refund percentage applies if I cancel after five months?",
+    "ideal_answer": "If you cancel the policy after making a claim, no refund is made for the policy year in which the claim was made, but the Company refunds proportionate premium for the remaining unexpired policy years. If no claim was made, proportionate premium is refunded for the entire unexpired policy period. However, the retrieved policy documents do not state an exact short-period refund percentage for cancellation after five months.",
+    "answer_type": "partial"
+  },
+  {
+    "id": "gen_042",
+    "question": "What does the Engine & Gear Box Protector cover, what must I do if my car stalls in a waterlogged area, and what is the toll-free number I should call?",
+    "ideal_answer": "The Engine & Gear Box Protector covers consequential damage to internal child parts of the engine and/or gear box caused by water ingression or lubricating oil leakage due to accidental means, including repair or replacement of parts (such as pistons, crankshaft, valves, gears, bearings, oils and gaskets), overhaul labour costs, cylinder re-boring, compression tests and machining charges. If the vehicle stops in a waterlogged area or suffers undercarriage damage, you must not try to crank or push-start the engine, and must call the toll-free number to arrange a spot survey without shifting the vehicle until the survey is done. However, the retrieved policy documents do not state the actual toll-free number to call.",
+    "answer_type": "partial"
+  },
+  {
+    "id": "gen_043",
+    "question": "Under Enhanced Roadside Assistance, how far will my car be towed after a breakdown or accident, and what is the guaranteed response time in minutes for the tow truck to reach me?",
+    "ideal_answer": "Under the Enhanced Roadside Assistance Cover, towing to the nearest garage in case of breakdown or accident is covered within a 100 km radius from the incident location, and charges beyond 100 km are borne by the insured. However, the retrieved policy documents do not specify a guaranteed response time in minutes for the tow truck to reach the insured.",
+    "answer_type": "partial"
+  },
+  {
+    "id": "gen_044",
+    "question": "What additional premium does Endorsement IMT.28 charge for legal liability to a paid driver or cleaner, and what exact compensation amount would a paid driver be entitled to under the Employee Compensation Act?",
+    "ideal_answer": "For an additional premium of Rs. 50, Endorsement IMT.28 indemnifies the insured against legal liability under the Employee Compensation Act, 2010 (also referenced as 1923 in the Liability Only section), the Fatal Accidents Act, 1855, or at Common Law (plus costs and expenses incurred with written consent) for personal injury to any paid driver, conductor or cleaner engaged in the service of the insured in connection with the insured vehicle. The insured must take reasonable precautions, comply with statutory obligations and maintain wage and employee records, and no premium refund is allowed if the policy is cancelled at the insured's request. However, the retrieved policy documents do not state the exact compensation amount payable to a paid driver under the Employee Compensation Act.",
+    "answer_type": "partial"
+  },
+  {
+    "id": "gen_045",
+    "question": "What safety equipment and trip rules apply to a goods carriage carrying hazardous chemicals under Rules 129A and 131-133, and what fine applies if a transporter violates them?",
+    "ideal_answer": "Under Rule 129A, a goods carriage carrying dangerous or hazardous goods must be fitted with a spark arrester. Under Rules 131 and 132, the consignor and vehicle owner/transporter must ensure valid registration, equip the vehicle with first-aid, safety equipment, a tool box and antidotes, provide full written hazard information, and lay down a fixed route and timetable for each trip. Under Rule 133, the driver must keep the written hazard information in the cabin at all times and, when parked, keep the vehicle in a place safe from fire, explosion or other risk under the continuous control of the driver or a competent person above 18 years of age. However, the retrieved policy documents do not state any fine or penalty for violating these rules.",
+    "answer_type": "partial"
+  },
+  {
+    "id": "gen_046",
+    "question": "In which loss scenarios does NCB Protection let a commercial vehicle owner retain the No Claim Bonus, how many occurrences are allowed, and what is the exact rupee premium for this add-on on a 12-tonne truck?",
+    "ideal_answer": "Under the No Claim Bonus Protection add-on, the insured retains the applicable NCB despite a partial-loss claim under Section 1 in three scenarios: (a) loss or accidental damage solely to the windshield glass caused by an external object, (b) loss or damage to a parked vehicle caused by accidental external means, and (c) loss or damage to a parked vehicle caused by flood, earthquake or Act of God perils. The benefit applies only to covered partial losses and is limited to a maximum of 3 occurrences during the policy period. However, the retrieved policy documents do not state the exact rupee premium for this add-on on a 12-tonne truck.",
+    "answer_type": "partial"
+  },
+  {
+    "id": "gen_047",
+    "question": "What compensation scale and aggregate limit apply to owner-driver Personal Accident cover under Section IV of the Miscellaneous and Special Type Vehicles policy, and what is the exact rupee premium charged for it?",
+    "ideal_answer": "Section IV pays 100% compensation for death, loss of two limbs, sight of two eyes, one limb and sight of one eye, or permanent total disablement from other injuries, and 50% for loss of one limb or sight of one eye, where the injury is caused by violent, accidental, external and visible means and results within six calendar months. Compensation is payable under only one item per occurrence up to an aggregate limit of Rs. 15 lakh during any one period of insurance, and the owner-driver must be the registered owner, the named insured and hold an effective driving license under Rule 3 of the Central Motor Vehicles Rules, 1989. However, the retrieved policy documents do not state the exact rupee premium charged for this cover.",
+    "answer_type": "partial"
+  },
+  {
+    "id": "gen_048",
+    "question": "What must I do to safeguard a damaged goods vehicle under Condition 5, on what grounds can HDFC ERGO cancel the policy, and within how many days will a cancellation refund be credited to my account?",
+    "ideal_answer": "Under Condition 5, the insured must take all reasonable steps to safeguard and maintain the vehicle, must not leave it unattended after an accident or breakdown without proper precautions to prevent further damage, and assumes full risk for any extension of damage if the vehicle is driven before necessary repairs are effected. Under Condition 6, the Company may cancel only on grounds of established fraud with at least 7 days' notice, refunding pro-rata premium if no claims were made, and cannot cancel statutory Motor Third Party Liability or compulsory insurance except in cases of double insurance or total loss. However, the retrieved policy documents do not specify the number of days within which a cancellation refund will be credited.",
+    "answer_type": "partial"
+  },
+  {
+    "id": "gen_049",
+    "question": "What compensation scale and aggregate limit apply to owner-driver Personal Accident cover under Section III of the Two Wheeler Package Policy, and what is the exact rupee premium for it on a 110cc scooter?",
+    "ideal_answer": "Section III pays 100% compensation for death, loss of two limbs, sight of two eyes, one limb and sight of one eye, or permanent total disablement from other injuries, and 50% for loss of one limb or sight of one eye, where the injury is caused by violent, accidental, external and visible means and results within six calendar months. Compensation is payable under only one item per occurrence up to an aggregate limit of Rs. 15 lakhs during any one period of insurance, and the owner-driver must be the registered owner, the named insured and hold an effective driving license under Rule 3 of the Central Motor Vehicles Rules, 1989. However, the retrieved policy documents do not state the exact rupee premium for this cover on a 110cc scooter.",
+    "answer_type": "partial"
+  },
+  {
+    "id": "gen_050",
+    "question": "What does the EV Battery, Charger and Accessories Cover (Cover 1) insure, and is damage from power surges covered, and what premium percentage of battery value is charged for it?",
+    "ideal_answer": "Cover 1 indemnifies, on payment of an additional premium, loss or damage to the Battery (including a Detachable Battery removed for charging), Wall Box Charger, Standalone Charger and charging accessories caused by Own Damage section perils as well as sudden and unexpected electrical or mechanical breakdown, up to the Sum Insured in the Policy Schedule. Loss or damage resulting from power outages, surges, dips, or improper voltage or current supply is excluded. However, the retrieved policy documents do not state the premium percentage of battery value charged for this cover.",
+    "answer_type": "partial"
+  },
+  {
+    "id": "gen_051",
+    "question": "What special coverage for autonomous Level-4 LiDAR sensor calibration is provided under Endorsement IMT.99?",
+    "ideal_answer": "Based on the retrieved policy documents, there is insufficient information to answer this question.",
+    "answer_type": "nothing"
+  },
+  {
+    "id": "gen_052",
+    "question": "What is the traffic police challan amount for riding a two-wheeler without a helmet under the Motor Vehicles Act?",
+    "ideal_answer": "Based on the retrieved policy documents, there is insufficient information to answer this question.",
+    "answer_type": "nothing"
+  },
+  {
+    "id": "gen_053",
+    "question": "For how many months is a Pollution Under Control (PUC) certificate valid for a newly registered petrol car?",
+    "ideal_answer": "Based on the retrieved policy documents, there is insufficient information to answer this question.",
+    "answer_type": "nothing"
+  },
+  {
+    "id": "gen_054",
+    "question": "What solatium amount is paid by the Solatium Fund to the family of a hit-and-run accident victim who dies?",
+    "ideal_answer": "Based on the retrieved policy documents, there is insufficient information to answer this question.",
+    "answer_type": "nothing"
+  },
+  {
+    "id": "gen_055",
+    "question": "What is the waiting period for pre-existing diseases under a standard family floater health insurance policy?",
+    "ideal_answer": "Based on the retrieved policy documents, there is insufficient information to answer this question.",
+    "answer_type": "nothing"
+  },
+  {
+    "id": "gen_056",
+    "question": "What is the maximum entry age for buying a new term life insurance policy in India?",
+    "ideal_answer": "Based on the retrieved policy documents, there is insufficient information to answer this question.",
+    "answer_type": "nothing"
+  },
+  {
+    "id": "gen_057",
+    "question": "How long is a learner's licence valid after it is issued for a two-wheeler in India?",
+    "ideal_answer": "Based on the retrieved policy documents, there is insufficient information to answer this question.",
+    "answer_type": "nothing"
+  },
+  {
+    "id": "gen_058",
+    "question": "What does Endorsement IMT.68 cover regarding transit of bullion and cash in a commercial vehicle?",
+    "ideal_answer": "Based on the retrieved policy documents, there is insufficient information to answer this question.",
+    "answer_type": "nothing"
+  },
+  {
+    "id": "gen_059",
+    "question": "What penalty is charged for passing through a FASTag lane without a valid or functional tag?",
+    "ideal_answer": "Based on the retrieved policy documents, there is insufficient information to answer this question.",
+    "answer_type": "nothing"
+  },
+  {
+    "id": "gen_060",
+    "question": "What is the fine for driving a car with tinted window film that exceeds the permitted visible light transmission?",
+    "ideal_answer": "Based on the retrieved policy documents, there is insufficient information to answer this question.",
+    "answer_type": "nothing"
+  }
+]
