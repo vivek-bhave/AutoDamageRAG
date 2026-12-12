@@ -1,6 +1,6 @@
 # AutoDamageRAG — Hybrid Retrieval & Grounded Generation for Vehicle Insurance Policies
 
-A domain-specific Retrieval-Augmented Generation (RAG) system tailored for **vehicle damage, Own-Damage (OD) claims, add-on covers, and automotive repair coverage** across Indian motor insurance policy wordings—covering **HDFC ERGO General Insurance** package/add-on wordings alongside standard **India Motor Tariff (`IMT`)** clauses (Private Car, Two-Wheeler, Goods Carrying Vehicles, Passenger Carrying Vehicles, Miscellaneous-D, and EV covers). Built with contextual chunking (`1000` chunk size / `150` overlap), dense semantic embeddings (`BAAI/bge-base-en-v1.5`), lexical `BM25Okapi` matching, **Reciprocal Rank Fusion (RRF)**, local cross-encoder reranking (`BAAI/bge-reranker-base`), and grounded citation-backed generation via **Groq**, benchmarked end-to-end on a curated 35-query evaluation dataset (`dev_35.json`) across `full`, `partial`, and `nothing` (unanswerable) splits using **DeepEval** (**Contextual Relevancy**, **Faithfulness**, and **Answer Relevancy**).
+A domain-specific Retrieval-Augmented Generation (RAG) system tailored for **vehicle damage, Own-Damage (OD) claims, add-on covers, and automotive repair coverage** across Indian motor insurance policy wordings—covering **HDFC ERGO General Insurance** package/add-on wordings alongside standard **India Motor Tariff (`IMT`)** clauses (Private Car, Two-Wheeler, Goods Carrying Vehicles, Passenger Carrying Vehicles, Miscellaneous-D, and EV covers). Built with contextual chunking (`1000` chunk size / `150` overlap), dense semantic embeddings (`BAAI/bge-base-en-v1.5`), lexical `BM25Okapi` matching, **Reciprocal Rank Fusion (RRF)**, local cross-encoder reranking (`BAAI/bge-reranker-base`), and grounded citation-backed generation via **gemini-3.5-flash-lite**, benchmarked end-to-end on a curated 32-query evaluation dataset out of 35 query (`golden_generator_isolation_dataset.json`) respecting the gemini free tier token limit across `full`, `partial`, and `nothing` (unanswerable) splits using **DeepEval** (**Contextual Relevancy**, **Faithfulness**, and **Answer Relevancy**).
 
 ---
 
@@ -25,7 +25,7 @@ Chroma Vector Store              BM25Okapi Index
         Reciprocal Rank Fusion (RRF, c=60, 0.6 Dense / 0.4 BM25)
                        │
                        ▼
-        Cross-Encoder Reranker (BAAI/bge-reranker-base, top_n=7 / top_n=5)
+        Cross-Encoder Reranker (BAAI/bge-reranker-base, top_n=7)
                        │
                        ▼
         Context Formatter ([Source N | File | Page]) + Gemini Generator
@@ -33,7 +33,7 @@ Chroma Vector Store              BM25Okapi Index
 ```
 ## Retriever Implementation (`ContextualHybridRRFRerankRetriever`)
 
-The retrieval module (`contextual_retriever_2.py`) ingests motor insurance PDFs, enriches chunks with policy metadata headers, and combines dense semantic search, lexical `BM25Okapi` matching, Reciprocal Rank Fusion (RRF), and cross-encoder reranking.
+The retrieval module (`contextual_retriever.py`) ingests motor insurance PDFs, enriches chunks with policy metadata headers, and combines dense semantic search, lexical `BM25Okapi` matching, Reciprocal Rank Fusion (RRF), and cross-encoder reranking.
 
 ### 1. Ingestion, Classification & Contextual Chunking
 
@@ -59,7 +59,7 @@ The retrieval module (`contextual_retriever_2.py`) ingests motor insurance PDFs,
 * **Factory Function:** `build_contextual_hybrid_rerank_retriever(candidate_k=20, top_n=7, bm25_weight=0.4, dense_weight=0.6, rrf_c=60)` returns a configured `ContextualHybridRRFRerankRetriever` instance[cite: 8].
 
 ```python
-from contextual_retriever_2 import build_contextual_hybrid_rerank_retriever
+from contextual_retriever import build_contextual_hybrid_rerank_retriever
 
 retriever = build_contextual_hybrid_rerank_retriever(
     candidate_k=20,
@@ -111,7 +111,7 @@ Before invoking the chain, `_format_context(docs)` normalizes retrieved chunks i
 **4. Execution Modes & Usage**
 
 * **`generate_from_contexts(query, docs)`:** Formats the provided `docs`, enforces `min_interval_sec` pacing, invokes `self.chain`, and returns a `GenerationResult` without running retrieval.
-* **`generate(query)`:** Runs `self.retriever.invoke(query)` (raising a `RuntimeError` if `skip_retriever=True`) and passes the retrieved documents to `generate_from_contexts(query, retrieved_docs)`[cite: 7].
+* **`generate(query)`:** Runs `self.retriever.invoke(query)` (raising a `RuntimeError` if `skip_retriever=True`) and passes the retrieved documents to `generate_from_contexts(query, retrieved_docs)`
 
 
 ```python
@@ -248,17 +248,18 @@ Evaluated across **35 vehicle damage and repair claim test cases** covering part
 | :--- | :---: | :---: | :---: | :--- |
 | **Baseline** (`Dense k=5`, `bge-base-en-v1.5`) | — | 71.43% (`25/35`) | 77.14% (`27/35`) | Pure semantic retrieval baseline |
 | **Hybrid + RRF + Reranker** (`BM25 + Dense`, `bge-reranker-base`, `top_n=5`) | — | 71.43% (`25/35`) | **80.00%** (`28/35`) | **+2.86% precision** gain; surfaces exact `IMT` & damage clauses at rank #1 |
-| **Metadata-Prepended Hybrid + RRF + Reranker** (`candidate_k=20`, `top_n=7`) | `1000 / 150` | **82.86%** (`29/35`) | 71.83 (`25/35`) | Highest recall (82.86%), improving by +11.43 percentage points over the Hybrid baseline. However, precision decreases by 8.57 percentage points, indicating a recall–precision trade-off |
+| **Metadata-Prepended Hybrid + RRF + Reranker** (`candidate_k=20`, `top_n=7`) | `1000 / 150` | **82.86%** (`29/35`) | 71.43% (`25/35`) | Highest recall (82.86%), improving by +11.43 percentage points over the Hybrid baseline. However, precision decreases by 8.57 percentage points, indicating a recall–precision trade-off |
 | **Metadata-Prepended Hybrid + RRF + Reranker** (`candidate_k=20`, `top_n=6`) | `850 / 120` | **77.14%** (`27/35`) | 74.29% (`26/35`) | Finer chunking improves the balance between recall and precision compared with the 1000/150, top_n=7 configuration: recall decreases by 5.72 percentage points, while precision improves by 2.86 percentage points. |
 | **Metadata-Prepended Hybrid + RRF + Reranker** (`candidate_k=20`, `top_n=3`) | `1000 / 150` | 65.71% (`23/35`) | **80.00%** (`28/35`) | Tighter `top_n=3` preserves peak `80.00%` precision while dropping `-5.71%` recall |
 
 ### Engineering Takeaways & Error Analysis
 
 * **Exact Clause & Code Matching via Hybrid Search + RRF:** Moving from the dense-only baseline (`bge-base-en-v1.5`) to **Hybrid Search (`BM25 + Dense`) fused with Reciprocal Rank Fusion (RRF)** pairs semantic understanding with exact lexical matching. In insurance policy documents, pure dense embeddings often blur domain-specific identifiers such as `IMT` endorsement numbers (`IMT-23`, `IMT-28`), depreciation percentages, and policy exclusions. BM25 captures exact alphanumeric clause references while dense vectors capture paraphrased user intent, and RRF combines both ranked lists without requiring score normalization—consistently surfacing exact policy clauses into the candidate pool.
-* **Precision Gain from Cross-Encoder Reranking & Metadata Prepending:** Reranking the RRF candidate pool with `bge-reranker-base` lifted Contextual Precision from **77.14% to 80.00%** (`28/35`). Joint query-chunk attention plus explicit policy headers filters out near-duplicate damage clauses across different vehicle categories (e.g., Private Car vs. Commercial Vehicle wordings).
-* **Recall Bottleneck (`candidate_k`, `top_n` & Chunking):** Recall varied across the metadata-prepended configurations. The `1000/150` chunking configuration with `top_n=7` achieved the **highest Contextual Recall of 82.86% (29/35)**, while reducing `top_n` to 6 with finer `850/120` chunks resulted in **77.14% (27/35)**. Further reducing `top_n` to 3 dropped recall to **65.71% (23/35)**, despite maintaining 80.00% precision. This highlights the trade-off between retrieving sufficient relevant context and maintaining retrieval precision. Queries requiring multiple related clauses or information distributed across document sections remain important areas for recall improvement.
+* **Precision Gain from Hybrid Retrieval and Reranking:** Moving from the dense-only baseline (77.14%) to Hybrid Search + RRF + Cross-Encoder Reranking (80.00%) improved Contextual Precision by 2.86 percentage points (28/35 vs. 27/35). This indicates that combining lexical matching with semantic retrieval and reranking improved the precision of the retrieved results in this experiment.
+
+* **Metadata-Prepending and Recall Improvement:** The metadata-prepended configuration (`1000/150`, `top_n=7`) achieved the highest Contextual Recall of 82.86% (29/35), compared with 71.43% (25/35) for the non-metadata hybrid configuration. However, its Contextual Precision was 71.43%, indicating a recall–precision trade-off.
 ---
-#### Retriever Selection Rationale ($F_1$ & Precision-Preserving Recall)
+#### Retriever Selection Rationale (F1 and Recall–Precision Trade-off)
 
 | Configuration | Chunking (`size / overlap`) | Contextual Recall | Contextual Precision | $F_1$ Score |
 | :--- | :---: | :---: | :---: | :---: |
@@ -294,6 +295,8 @@ The `1000 / 150` (`top_n=7`) configuration was selected because it achieves the 
 
 > \* **Note on `nothing` Split Answer Relevancy (`20.00%`):** On unanswerable queries (`nothing`), `gemini-3.5-flash-lite` achieves **`100.00%` Faithfulness (`1.0000`)** and **`100.00%` G-Eval (`1.0000`)**, confirming it safely abstains without hallucinating. DeepEval's `AnswerRelevancyMetric` compares `actual_output` strictly against the user `input` without inspecting `retrieval_context`, penalizing explicit refusal statements (e.g., *"The provided policy documents do not contain information about..."*) as non-answers—making **G-Eval (`100.00%`)** and **Faithfulness (`100.00%`)** the true indicators of abstention quality.
 
+
+
 ### End-to-End RAG Triad Evaluation (`n = 32`)
 
 > **Evaluation Scope:** Evaluates the full retrieval + generation pipeline (`Metadata Hybrid + RRF + Reranker` + `gemini-3.5-flash-lite`) using DeepEval's **RAG Triad** (`threshold >= 0.50`). Contextual Relevancy is evaluated on answerable queries (`full` + `partial`, `n = 28`), since `nothing` queries (`n = 4`) intentionally have no supporting clauses in the policy corpus.
@@ -314,13 +317,15 @@ The `1000 / 150` (`top_n=7`) configuration was selected because it achieves the 
 | **`partial` (`8`)** | 50.00% (`0.4903`) | **100.00%** (`1.0000`) | **100.00%** (`0.9323`) |
 | **`nothing` (`4`)** | 0.00% (`0.0000`)* | **100.00%** (`1.0000`) | **100.00%** (`0.8750`) |
 
-> \* **Note on `nothing` Split (`n = 4`):** Because no relevant policy clause exists in the corpus for `nothing` queries, Contextual Relevancy is `0.00%` by definition and excluded from the aggregate `42.86%` pass rate. On these out-of-scope queries, the end-to-end pipeline achieves **`100.00%` Faithfulness (`1.0000`)** and **`100.00%` Answer Relevancy (`0.8750`)**, confirming safe refusal without hallucination.
+> **Note on `nothing` Split Answer Relevancy (20.00%):** On unanswerable queries, Answer Relevancy achieved only 20.00%, despite 100.00% Faithfulness and 100.00% G-Eval pass rates. This illustrates a limitation of using Answer Relevancy alone to assess abstention: refusal-style answers may receive lower relevance scores even when they appropriately avoid unsupported claims. Faithfulness and the custom G-Eval rubric provide complementary evaluation signals, although neither metric alone establishes universally reliable abstention.
+
+
 
 #### 3. End-to-End Diagnostic Takeaways
 
-* **Zero Hallucinations in End-to-End Execution:** **`100.00%` Faithfulness (`1.0000`)** across all 32 queries matches the isolated generator benchmark, proving that noisy real-world retrieved chunks do not induce fabricated claims.
+* **No Faithfulness Violations Detected:** The end-to-end evaluation achieved 100.00% Faithfulness (32/32) at the selected threshold. No faithfulness violations were detected by DeepEval in this 32-query test. This is an observed evaluation result, not proof that the system is hallucination-free.
 * **High End-to-End Answer Relevancy (`93.75%`):** **`30 / 32`** queries pass at `>= 0.50` (`100.00%` on `partial` and `nothing`, `90.00%` on `full`).
-* **Contextual Relevancy (`42.86%`) Is the Primary Optimization Lever:** While `top_n = 7` (`1000 / 150` chunks) protects recall (`71.43%`) and precision (`80.00%`), feeding 7 full chunks into the context window means roughly half of the retrieved sentences are auxiliary policy boilerplate—pointing to **post-rerank context compression / sentence-level filtering** or **tighter `top_n` tuning (`top_n = 4–5`)** as the clearest next step to lift Contextual Relevancy above `0.50`.
+* **Contextual Relevancy (42.86%) Is the Primary Optimization Lever:** Only 12 of 28 answerable queries passed the Contextual Relevancy threshold of 0.50 in the end-to-end evaluation. This indicates that improving the relevance of retrieved context is an important area for further optimization.
 
 ## Project Structure
 
@@ -334,7 +339,7 @@ AutoDamageRAG/
 │       ├── __init__.py
 │       ├── retriever.py                       # Baseline retriever
 │       ├── hybrid_rerank_retriever.py         # Hybrid + rerank
-│       ├── contextual_retriever_850_120.py    # Active best retriever (or merge into contextual_retriever.py)
+│       ├── contextual_retriever.py    # Active best retriever 
 │       └── generator.py                       # Answer generator
 ├── evals/
 │   ├── __init__.py
@@ -345,7 +350,7 @@ AutoDamageRAG/
 │   ├── eval_generator_retrieve.py             # Generates retrieval + answer cache
 │   ├── generate_generator_answers.py
 │   ├── evaluate_retrival_triad.py             # Active DeepEval triad script
-│   └── results/                               # Keep only final benchmark JSONs
+│   └── results/                               # Results across all the evaluations 
 ├── .env.example
 ├── .gitignore
 ├── ReadME.md
@@ -393,8 +398,8 @@ python -m src.rag.retriever
 # Hybrid (BM25 + Dense) + RRF + Cross-Encoder Reranker smoke test
 python -m src.rag.hybrid_rerank_retriever
 
-# Contextual retriever (850 chunk size / 120 overlap) smoke test
-python -m src.rag.contextual_retriever_850_120
+# Contextual retriever (1000 chunk size / 150 overlap) smoke test
+python -m src.rag.contextual_retriever
 
 ```
 
@@ -405,7 +410,7 @@ python -m src.rag.contextual_retriever_850_120
 $env:PYTHONUTF8=1; python evals/eval_baseline.py
 
 # Contextual Hybrid + RRF + Reranker evaluation
-$env:PYTHONUTF8=1; python evals/eval_contextual_hybrid_rerank_850_120.py
+$env:PYTHONUTF8=1; python evals/eval_contextual_hybrid_rerank.py
 
 # Generate retrieval & answer cache
 $env:PYTHONUTF8=1; python evals/eval_generator_retrieve.py
@@ -423,7 +428,7 @@ $env:PYTHONUTF8=1; python evals/evaluate_retrival_triad.py
 * **Core RAG Framework:** `langchain`, `langchain-core`,`langchain-text-splitters`
 * **Vector Database:** `chromadb`, `langchain-chroma`
 * **Embeddings:** `sentence-transformers`, `langchain-huggingface`
-* **LLM (Groq):** `langchain-groq`
+* **LLM :** `langchain-groq`,`langchain-google-genai` (Gemini 3.5 Flash Lite)
 * **PDF Processing:** `pypdf`
 * **Evaluation & Monitoring:** `deepeval`, `sentry-sdk>=2.40`
 * **Custom Retrieval Metrics:** `scikit-learn`

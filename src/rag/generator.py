@@ -106,8 +106,8 @@ class AutoDamageGenerator:
             self.retriever = None
         else:
             self.retriever = retriever or build_hybrid_rerank_retriever(
-                candidate_k=15,
-                top_n=5,
+                candidate_k=20,
+                top_n=7,
                 bm25_weight=0.4,
                 dense_weight=0.6,
                 rrf_c=60,
