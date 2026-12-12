@@ -1,6 +1,6 @@
 # AutoDamageRAG — Hybrid Retrieval & Grounded Generation for Vehicle Insurance Policies
 
-A domain-specific Retrieval-Augmented Generation (RAG) system tailored for **vehicle damage, Own-Damage (OD) claims, add-on covers, and automotive repair coverage** across Indian motor insurance policy wordings—covering **HDFC ERGO General Insurance** package/add-on wordings alongside standard **India Motor Tariff (`IMT`)** clauses (Private Car, Two-Wheeler, Goods Carrying Vehicles, Passenger Carrying Vehicles, Miscellaneous-D, and EV covers). Built with contextual chunking (`850` chunk size / `120` overlap), dense semantic embeddings (`BAAI/bge-base-en-v1.5`), lexical `BM25Okapi` matching, **Reciprocal Rank Fusion (RRF)**, local cross-encoder reranking (`BAAI/bge-reranker-base`), and grounded citation-backed generation via **Groq**, benchmarked end-to-end on a curated 35-query evaluation dataset (`dev_35.json`) across `full`, `partial`, and `nothing` (unanswerable) splits using **DeepEval** (**Contextual Relevancy**, **Faithfulness**, and **Answer Relevancy**).
+A domain-specific Retrieval-Augmented Generation (RAG) system tailored for **vehicle damage, Own-Damage (OD) claims, add-on covers, and automotive repair coverage** across Indian motor insurance policy wordings—covering **HDFC ERGO General Insurance** package/add-on wordings alongside standard **India Motor Tariff (`IMT`)** clauses (Private Car, Two-Wheeler, Goods Carrying Vehicles, Passenger Carrying Vehicles, Miscellaneous-D, and EV covers). Built with contextual chunking (`1000` chunk size / `150` overlap), dense semantic embeddings (`BAAI/bge-base-en-v1.5`), lexical `BM25Okapi` matching, **Reciprocal Rank Fusion (RRF)**, local cross-encoder reranking (`BAAI/bge-reranker-base`), and grounded citation-backed generation via **Groq**, benchmarked end-to-end on a curated 35-query evaluation dataset (`dev_35.json`) across `full`, `partial`, and `nothing` (unanswerable) splits using **DeepEval** (**Contextual Relevancy**, **Faithfulness**, and **Answer Relevancy**).
 
 ---
 
@@ -248,15 +248,15 @@ Evaluated across **35 vehicle damage and repair claim test cases** covering part
 | :--- | :---: | :---: | :---: | :--- |
 | **Baseline** (`Dense k=5`, `bge-base-en-v1.5`) | — | 71.43% (`25/35`) | 77.14% (`27/35`) | Pure semantic retrieval baseline |
 | **Hybrid + RRF + Reranker** (`BM25 + Dense`, `bge-reranker-base`, `top_n=5`) | — | 71.43% (`25/35`) | **80.00%** (`28/35`) | **+2.86% precision** gain; surfaces exact `IMT` & damage clauses at rank #1 |
-| **Metadata-Prepended Hybrid + RRF + Reranker** (`candidate_k=20`, `top_n=7`) | `1000 / 150` | 71.43% (`25/35`) | **80.00%** (`28/35`) | Prepended `Policy: HDFC ERGO {policy_category} ({doc_type})`; expanding to `top_n=7` adds no extra recall over `top_n=5` |
-| **Metadata-Prepended Hybrid + RRF + Reranker** (`candidate_k=20`, `top_n=6`) | `850 / 120` | **77.14%** (`27/35`) | 74.29% (`26/35`) | **Highest recall (+5.71%)** via finer `850/120` chunks, at the cost of `-5.71%` precision |
+| **Metadata-Prepended Hybrid + RRF + Reranker** (`candidate_k=20`, `top_n=7`) | `1000 / 150` | **82.86%** (`29/35`) | 71.83 (`25/35`) | Highest recall (82.86%), improving by +11.43 percentage points over the Hybrid baseline. However, precision decreases by 8.57 percentage points, indicating a recall–precision trade-off |
+| **Metadata-Prepended Hybrid + RRF + Reranker** (`candidate_k=20`, `top_n=6`) | `850 / 120` | **77.14%** (`27/35`) | 74.29% (`26/35`) | Finer chunking improves the balance between recall and precision compared with the 1000/150, top_n=7 configuration: recall decreases by 5.72 percentage points, while precision improves by 2.86 percentage points. |
 | **Metadata-Prepended Hybrid + RRF + Reranker** (`candidate_k=20`, `top_n=3`) | `1000 / 150` | 65.71% (`23/35`) | **80.00%** (`28/35`) | Tighter `top_n=3` preserves peak `80.00%` precision while dropping `-5.71%` recall |
 
 ### Engineering Takeaways & Error Analysis
 
 * **Exact Clause & Code Matching via Hybrid Search + RRF:** Moving from the dense-only baseline (`bge-base-en-v1.5`) to **Hybrid Search (`BM25 + Dense`) fused with Reciprocal Rank Fusion (RRF)** pairs semantic understanding with exact lexical matching. In insurance policy documents, pure dense embeddings often blur domain-specific identifiers such as `IMT` endorsement numbers (`IMT-23`, `IMT-28`), depreciation percentages, and policy exclusions. BM25 captures exact alphanumeric clause references while dense vectors capture paraphrased user intent, and RRF combines both ranked lists without requiring score normalization—consistently surfacing exact policy clauses into the candidate pool.
-* **Precision Gain from Cross-Encoder Reranking & Metadata Prepending:** Reranking the RRF candidate pool with `bge-reranker-base` and prepending `Policy: HDFC ERGO {policy_category} ({doc_type})` lifted Contextual Precision from **77.14% to 80.00%** (`28/35`). Joint query-chunk attention plus explicit policy headers filters out near-duplicate damage clauses across different vehicle categories (e.g., Private Car vs. Commercial Vehicle wordings).
-* **Recall Bottleneck (`candidate_k` & Table Splits):** Because cross-encoder reranking only reorders candidates surfaced by the first-stage pool (initially `candidate_k = 15`, later expanded to `candidate_k = 20`), queries requiring clauses ranked outside the first-stage cutoff or spanning split multi-page depreciation tables accounted for the remaining recall misses (`71.43%`, `25/35`).
+* **Precision Gain from Cross-Encoder Reranking & Metadata Prepending:** Reranking the RRF candidate pool with `bge-reranker-base` lifted Contextual Precision from **77.14% to 80.00%** (`28/35`). Joint query-chunk attention plus explicit policy headers filters out near-duplicate damage clauses across different vehicle categories (e.g., Private Car vs. Commercial Vehicle wordings).
+* **Recall Bottleneck (`candidate_k`, `top_n` & Chunking):** Recall varied across the metadata-prepended configurations. The `1000/150` chunking configuration with `top_n=7` achieved the **highest Contextual Recall of 82.86% (29/35)**, while reducing `top_n` to 6 with finer `850/120` chunks resulted in **77.14% (27/35)**. Further reducing `top_n` to 3 dropped recall to **65.71% (23/35)**, despite maintaining 80.00% precision. This highlights the trade-off between retrieving sufficient relevant context and maintaining retrieval precision. Queries requiring multiple related clauses or information distributed across document sections remain important areas for recall improvement.
 ---
 #### Retriever Selection Rationale ($F_1$ & Precision-Preserving Recall)
 
@@ -264,15 +264,17 @@ Evaluated across **35 vehicle damage and repair claim test cases** covering part
 | :--- | :---: | :---: | :---: | :---: |
 | Baseline (`Dense k=5`, `bge-base-en-v1.5`) | — | 71.43% (`25/35`) | 77.14% (`27/35`) | 74.18% |
 | Hybrid + RRF + Reranker (`top_n=5`) | — | 71.43% (`25/35`) | **80.00%** (`28/35`) | 75.47% |
-| **Metadata Hybrid + RRF + Reranker (`candidate_k=20`, `top_n=7`)** | **`1000 / 150`** | **71.43%** (`25/35`) | **80.00%** (`28/35`) | **75.47%** |
-| Metadata Hybrid + RRF + Reranker (`candidate_k=20`, `top_n=6`) | `850 / 120` | **77.14%** (`27/35`) | 74.29% (`26/35`) | 75.69% |
+| **Metadata Hybrid + RRF + Reranker (`candidate_k=20`, `top_n=7`)** | **`1000 / 150`** | **82.86% (`29/35`)** | 71.43% (`25/35`) | **76.72%** |
+| Metadata Hybrid + RRF + Reranker (`candidate_k=20`, `top_n=6`) | `850 / 120` | **77.14% (`27/35`)** | 74.29% (`26/35`) | 75.69% |
 | Metadata Hybrid + RRF + Reranker (`candidate_k=20`, `top_n=3`) | `1000 / 150` | 65.71% (`23/35`) | **80.00%** (`28/35`) | 72.16% |
 
-* **Selected Configuration:** **Metadata-Prepended Hybrid + RRF + Reranker (`chunk_size=1000`, `overlap=150`, `candidate_k=20`, `top_n=7`)** (`F1 = 75.47%`).
-##### Why `1000 / 150` (`top_n=7`) Was Chosen Over `850 / 120` (`top_n=6`)
-Even though `850 / 120` (`top_n=6`) edges out `1000 / 150` (`top_n=7`) slightly on $F_1$ (`75.69%` vs. `75.47%`), we selected **`1000 / 150` (`top_n=7`)** because retrieving all relevant policy context produces more accurate, dependable answers and a better long-term user experience—even if passing a larger context (`top_n=7`, `1,000`-char chunks) introduces minor temporary latency overhead:
+##### Why `1000 / 150` (`top_n=7`) Was Chosen
 
-* **Full Context Over Slight Latency:** In auto insurance claim QA, missing an endorsement, exclusion, or condition degrades answer reliability far more than a slight increase in latency. `top_n=7` with `1,000`-character chunks (`150` overlap) keeps surrounding policy wording intact and gives the generator a wider window of relevant clauses.
+The `1000 / 150` (`top_n=7`) configuration was selected because it achieves the **highest F₁ score of 76.72%** among all tested configurations, outperforming `850 / 120` (`top_n=6`), which achieves 75.69%.
+
+* **Best Overall Balance:** The selected configuration achieves 82.86% contextual recall and 71.43% contextual precision, providing the best harmonic balance between retrieving relevant policy context and maintaining retrieval relevance.
+* **Higher Context Coverage:** It retrieves relevant context for 29 out of 35 questions, compared with 27 out of 35 for `850 / 120` (`top_n=6`). In auto insurance claim QA, retrieving relevant endorsements, exclusions, and policy conditions is important for generating dependable answers.
+* **Trade-off:** Although the selected configuration has lower precision (71.43% vs. 74.29%), its improvement in recall results in a higher overall F₁ score.
 
 ##### Why Other Configurations Were Rejected
 * **Lower Recall / Insufficient Context Coverage:** Configurations such as `1000 / 150` (`top_n=3`, `65.71%` recall) and narrower top-`k` / un-prepended baselines (`71.43%` recall with smaller `k=5` windows) were rejected because lower recall and smaller context cutoffs risk missing secondary policy clauses and cross-referenced `IMT` endorsements.
