@@ -1,6 +1,7 @@
 # AutoDamageRAG — Hybrid Retrieval & Grounded Generation for Vehicle Insurance Policies
 
-A domain-specific Retrieval-Augmented Generation (RAG) system tailored for **vehicle damage, Own-Damage (OD) claims, add-on covers, and automotive repair coverage** across Indian motor insurance policy wordings—covering **HDFC ERGO General Insurance** package/add-on wordings alongside standard **India Motor Tariff (`IMT`)** clauses (Private Car, Two-Wheeler, Goods Carrying Vehicles, Passenger Carrying Vehicles, Miscellaneous-D, and EV covers). Built with dense semantic embeddings (`BAAI/bge-base-en-v1.5`), lexical `BM25Okapi` matching, **Reciprocal Rank Fusion (RRF)**, and local cross-encoder reranking (`BAAI/bge-reranker-base`), benchmarked end-to-end on curated 35-query evaluation datasets (`dev_35.json`) across `full`, `partial`, and `nothing` (unanswerable) splits using **DeepEval**.
+A domain-specific Retrieval-Augmented Generation (RAG) system tailored for **vehicle damage, Own-Damage (OD) claims, add-on covers, and automotive repair coverage** across Indian motor insurance policy wordings—covering **HDFC ERGO General Insurance** package/add-on wordings alongside standard **India Motor Tariff (`IMT`)** clauses (Private Car, Two-Wheeler, Goods Carrying Vehicles, Passenger Carrying Vehicles, Miscellaneous-D, and EV covers). Built with contextual chunking (`850` chunk size / `120` overlap), dense semantic embeddings (`BAAI/bge-base-en-v1.5`), lexical `BM25Okapi` matching, **Reciprocal Rank Fusion (RRF)**, local cross-encoder reranking (`BAAI/bge-reranker-base`), and grounded citation-backed generation via **Groq**, benchmarked end-to-end on a curated 35-query evaluation dataset (`dev_35.json`) across `full`, `partial`, and `nothing` (unanswerable) splits using **DeepEval** (**Contextual Relevancy**, **Faithfulness**, and **Answer Relevancy**).
+
 ---
 
 ## Architecture Overview
@@ -70,7 +71,7 @@ retriever = build_contextual_hybrid_rerank_retriever(
 docs = retriever.invoke("What protection and cost does Endorsement IMT.32 provide?")
 for doc in docs:
     print(doc.metadata["source"], doc.metadata["page_number"])
-'''
+```
 
 ### Generator 
 
