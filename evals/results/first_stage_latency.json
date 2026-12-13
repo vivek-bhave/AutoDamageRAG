@@ -1,0 +1,353 @@
+{
+  "summary": {
+    "dataset": "data\\goldendataset\\dev_35.json",
+    "num_queries": 35,
+    "cold_start_ms": 11922.51,
+    "warmup_first_stage_ms": 82.185,
+    "bm25_ms": {
+      "mean_ms": 5.97,
+      "p50_ms": 6.06,
+      "p95_ms": 7.97,
+      "min_ms": 4.05,
+      "max_ms": 8.27
+    },
+    "dense_ms": {
+      "mean_ms": 31.5,
+      "p50_ms": 30.07,
+      "p95_ms": 42.18,
+      "min_ms": 25.16,
+      "max_ms": 50.69
+    },
+    "rrf_ms": {
+      "mean_ms": 0.05,
+      "p50_ms": 0.05,
+      "p95_ms": 0.07,
+      "min_ms": 0.04,
+      "max_ms": 0.08
+    },
+    "first_stage_ms": {
+      "mean_ms": 37.53,
+      "p50_ms": 35.41,
+      "p95_ms": 49.54,
+      "min_ms": 29.29,
+      "max_ms": 56.53
+    }
+  },
+  "per_query": [
+    {
+      "id": "g029",
+      "query": "What expenses are covered under the Key Protect add-on if the insured vehicle's keys are lost, stolen or damaged?",
+      "num_fused_docs": 20,
+      "bm25_ms": 5.333,
+      "dense_ms": 27.727,
+      "rrf_ms": 0.069,
+      "first_stage_ms": 33.134
+    },
+    {
+      "id": "g007",
+      "query": "If my insured two-wheeler is stolen and never recovered, can the Return to Invoice add-on pay the original invoice value?",
+      "num_fused_docs": 20,
+      "bm25_ms": 7.101,
+      "dense_ms": 33.531,
+      "rrf_ms": 0.048,
+      "first_stage_ms": 40.682
+    },
+    {
+      "id": "g071",
+      "query": "Does the Zero Depreciation Claim add-on cover tyres, and if I buy Tyre Secure instead, how is the payout calculated?",
+      "num_fused_docs": 20,
+      "bm25_ms": 5.053,
+      "dense_ms": 27.154,
+      "rrf_ms": 0.051,
+      "first_stage_ms": 32.26
+    },
+    {
+      "id": "g063",
+      "query": "What coverage and exclusions apply if I extend my private car policy to cover a trailer under IMT.30?",
+      "num_fused_docs": 20,
+      "bm25_ms": 4.622,
+      "dense_ms": 26.018,
+      "rrf_ms": 0.076,
+      "first_stage_ms": 30.719
+    },
+    {
+      "id": "g058",
+      "query": "What are the timelines for surveyor assignment, workshop visit, and survey report submission for a private car claim?",
+      "num_fused_docs": 20,
+      "bm25_ms": 6.975,
+      "dense_ms": 30.109,
+      "rrf_ms": 0.058,
+      "first_stage_ms": 37.145
+    },
+    {
+      "id": "g036",
+      "query": "What are the time excess periods for the first and second EMI Cover options, and how many claims are allowed during the policy period?",
+      "num_fused_docs": 20,
+      "bm25_ms": 6.057,
+      "dense_ms": 34.319,
+      "rrf_ms": 0.069,
+      "first_stage_ms": 40.449
+    },
+    {
+      "id": "g027",
+      "query": "What does the Nil Depreciation Cover provide, and what are its eligibility and claim limits?",
+      "num_fused_docs": 20,
+      "bm25_ms": 4.058,
+      "dense_ms": 27.587,
+      "rrf_ms": 0.048,
+      "first_stage_ms": 31.696
+    },
+    {
+      "id": "g140",
+      "query": "What are the maximum reimbursement limits for towing/protecting a disabled two-wheeler and authorizing emergency repairs without prior insurer approval, and how are tyre/tube damage and painting depreciation calculated under Section I?",
+      "num_fused_docs": 20,
+      "bm25_ms": 7.971,
+      "dense_ms": 45.825,
+      "rrf_ms": 0.053,
+      "first_stage_ms": 53.853
+    },
+    {
+      "id": "g023",
+      "query": "What steps must I take to notify the insurer after an accident or theft that may result in an insurance claim?",
+      "num_fused_docs": 20,
+      "bm25_ms": 5.599,
+      "dense_ms": 30.542,
+      "rrf_ms": 0.053,
+      "first_stage_ms": 36.196
+    },
+    {
+      "id": "g109",
+      "query": "What happens to my Private Car Package Policy if the sole insured dies, and what documents must legal heirs submit to transfer it?",
+      "num_fused_docs": 20,
+      "bm25_ms": 5.119,
+      "dense_ms": 30.098,
+      "rrf_ms": 0.05,
+      "first_stage_ms": 35.27
+    },
+    {
+      "id": "g009",
+      "query": "My two-wheeler's engine was damaged after water entered it while the vehicle was submerged in a waterlogged area. Can the Drive Through Protection for Engine add-on cover the damage?",
+      "num_fused_docs": 20,
+      "bm25_ms": 6.984,
+      "dense_ms": 38.388,
+      "rrf_ms": 0.06,
+      "first_stage_ms": 45.435
+    },
+    {
+      "id": "g008",
+      "query": "My two-wheeler took 5 days to repair after an admissible partial-loss claim. How much cash allowance will I receive, and from which date is the allowance calculated?",
+      "num_fused_docs": 20,
+      "bm25_ms": 6.921,
+      "dense_ms": 34.589,
+      "rrf_ms": 0.055,
+      "first_stage_ms": 41.567
+    },
+    {
+      "id": "g024",
+      "query": "Can the insurance company accept a delayed claim notification or late submission of claim documents if the delay was beyond my control?",
+      "num_fused_docs": 20,
+      "bm25_ms": 5.397,
+      "dense_ms": 33.639,
+      "rrf_ms": 0.05,
+      "first_stage_ms": 39.088
+    },
+    {
+      "id": "g056",
+      "query": "If I switch insurers and do not have proof of my previous No Claim Bonus, how can I still claim it and what is the risk if I am wrong?",
+      "num_fused_docs": 20,
+      "bm25_ms": 8.266,
+      "dense_ms": 30.663,
+      "rrf_ms": 0.063,
+      "first_stage_ms": 38.995
+    },
+    {
+      "id": "g060",
+      "query": "What happens to my insurance coverage if I lay up my private car in a garage during a declared period under IMT.11.A?",
+      "num_fused_docs": 20,
+      "bm25_ms": 6.245,
+      "dense_ms": 26.69,
+      "rrf_ms": 0.051,
+      "first_stage_ms": 32.988
+    },
+    {
+      "id": "g130",
+      "query": "How are depreciation deductions calculated on replaced parts and painting charges under Section I, and when does the Goods Carrying Vehicle Package Policy cover tyre/tube damage or stolen accessories?",
+      "num_fused_docs": 20,
+      "bm25_ms": 7.164,
+      "dense_ms": 32.185,
+      "rrf_ms": 0.052,
+      "first_stage_ms": 39.404
+    },
+    {
+      "id": "g152",
+      "query": "What perils and repair expenses are covered under the EV Electric Motor Cover (Cover 2), and what customer obligation and specific exclusions apply?",
+      "num_fused_docs": 20,
+      "bm25_ms": 7.984,
+      "dense_ms": 32.942,
+      "rrf_ms": 0.045,
+      "first_stage_ms": 40.974
+    },
+    {
+      "id": "g051",
+      "query": "Up to what repair cost limit can I authorise immediate repairs on my private car without waiting for the insurer, and what conditions apply?",
+      "num_fused_docs": 20,
+      "bm25_ms": 6.087,
+      "dense_ms": 26.468,
+      "rrf_ms": 0.051,
+      "first_stage_ms": 32.609
+    },
+    {
+      "id": "g108",
+      "query": "What is the maximum repair cost I can authorize on my own after an accident without prior insurer approval, and how much is covered for towing a disabled vehicle?",
+      "num_fused_docs": 20,
+      "bm25_ms": 7.146,
+      "dense_ms": 28.221,
+      "rrf_ms": 0.043,
+      "first_stage_ms": 35.412
+    },
+    {
+      "id": "g057",
+      "query": "Can I transfer my No Claim Bonus earned on a company-owned car to my personal policy when the company transfers the car's ownership to me?",
+      "num_fused_docs": 20,
+      "bm25_ms": 6.376,
+      "dense_ms": 27.511,
+      "rrf_ms": 0.053,
+      "first_stage_ms": 33.943
+    },
+    {
+      "id": "g115",
+      "query": "Under which loss scenarios does the No Claim Bonus Protection add-on allow a commercial vehicle owner to retain their NCB, and how many claims are permitted?",
+      "num_fused_docs": 20,
+      "bm25_ms": 6.817,
+      "dense_ms": 28.846,
+      "rrf_ms": 0.052,
+      "first_stage_ms": 35.719
+    },
+    {
+      "id": "g072",
+      "query": "Which electronic items and valuables are covered or excluded under the Loss of Personal Belongings add-on, and how are electronics depreciated?",
+      "num_fused_docs": 20,
+      "bm25_ms": 6.155,
+      "dense_ms": 28.505,
+      "rrf_ms": 0.044,
+      "first_stage_ms": 34.706
+    },
+    {
+      "id": "g002",
+      "query": "If I choose a voluntary deductible of Rs. 3000, how much discount will I receive, and will it replace the compulsory deductible?",
+      "num_fused_docs": 20,
+      "bm25_ms": 5.179,
+      "dense_ms": 27.866,
+      "rrf_ms": 0.057,
+      "first_stage_ms": 33.105
+    },
+    {
+      "id": "g041",
+      "query": "Are my two-wheeler's tyres and accessories covered if they are damaged or stolen on their own?",
+      "num_fused_docs": 20,
+      "bm25_ms": 5.115,
+      "dense_ms": 26.369,
+      "rrf_ms": 0.055,
+      "first_stage_ms": 31.542
+    },
+    {
+      "id": "g144",
+      "query": "What happens to a Two Wheeler Package Policy upon the death of the sole insured, what documents must legal heirs submit to transfer or replace it, and how are total versus partial losses settled under Condition 3?",
+      "num_fused_docs": 20,
+      "bm25_ms": 7.551,
+      "dense_ms": 39.211,
+      "rrf_ms": 0.05,
+      "first_stage_ms": 46.815
+    },
+    {
+      "id": "g088",
+      "query": "If I employ a Soldier, Sailor, or Airman to drive my car, what protection does Endorsement IMT.32 provide and what does it cost?",
+      "num_fused_docs": 20,
+      "bm25_ms": 5.534,
+      "dense_ms": 32.243,
+      "rrf_ms": 0.053,
+      "first_stage_ms": 37.832
+    },
+    {
+      "id": "g148",
+      "query": "How do endorsements IMT. 28, IMT. 29, IMT. 31, IMT. 32, and IMT. 33 cover paid drivers, non-driver employees, reliability trials/rallies, military drivers, and standalone theft of two-wheeler accessories?",
+      "num_fused_docs": 20,
+      "bm25_ms": 5.789,
+      "dense_ms": 50.69,
+      "rrf_ms": 0.053,
+      "first_stage_ms": 56.534
+    },
+    {
+      "id": "g020",
+      "query": "Does the third-party liability section cover injuries or property damage caused while loading or unloading the insured vehicle?",
+      "num_fused_docs": 20,
+      "bm25_ms": 4.474,
+      "dense_ms": 27.727,
+      "rrf_ms": 0.057,
+      "first_stage_ms": 32.261
+    },
+    {
+      "id": "g028",
+      "query": "Under the Engine Protect add-on, when is damage to the engine or gearbox covered following accidental undercarriage damage?",
+      "num_fused_docs": 20,
+      "bm25_ms": 4.422,
+      "dense_ms": 28.497,
+      "rrf_ms": 0.049,
+      "first_stage_ms": 32.971
+    },
+    {
+      "id": "g123",
+      "query": "What restrictions apply to goods carrying vehicles confined to sites under IMT. 14, and how does Personal Accident cover work for unnamed hirers and pillion passengers on two-wheelers under IMT. 18?",
+      "num_fused_docs": 20,
+      "bm25_ms": 7.027,
+      "dense_ms": 40.611,
+      "rrf_ms": 0.052,
+      "first_stage_ms": 47.693
+    },
+    {
+      "id": "g098",
+      "query": "How is the Insured's Declared Value (IDV) determined for vehicles older than 5 years or obsolete models, and when is a vehicle treated as a Constructive Total Loss?",
+      "num_fused_docs": 20,
+      "bm25_ms": 6.121,
+      "dense_ms": 36.12,
+      "rrf_ms": 0.064,
+      "first_stage_ms": 42.308
+    },
+    {
+      "id": "g044",
+      "query": "What happens to my policy and No Claim Bonus if the sole insured person passes away?",
+      "num_fused_docs": 20,
+      "bm25_ms": 5.15,
+      "dense_ms": 30.065,
+      "rrf_ms": 0.05,
+      "first_stage_ms": 35.267
+    },
+    {
+      "id": "g014",
+      "query": "How is depreciation calculated on painting charges when repairing an accident-damaged vehicle?",
+      "num_fused_docs": 20,
+      "bm25_ms": 4.07,
+      "dense_ms": 25.165,
+      "rrf_ms": 0.047,
+      "first_stage_ms": 29.285
+    },
+    {
+      "id": "g012",
+      "query": "What depreciation rates apply when replacing rubber or plastic parts, fibre-glass components and glass parts after an accident?",
+      "num_fused_docs": 20,
+      "bm25_ms": 4.053,
+      "dense_ms": 28.261,
+      "rrf_ms": 0.047,
+      "first_stage_ms": 32.363
+    },
+    {
+      "id": "g049",
+      "query": "What premium discount is available if a two-wheeler is specially modified for a person with disabilities?",
+      "num_fused_docs": 20,
+      "bm25_ms": 4.916,
+      "dense_ms": 28.225,
+      "rrf_ms": 0.055,
+      "first_stage_ms": 33.198
+    }
+  ]
+}

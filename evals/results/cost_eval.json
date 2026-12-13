@@ -1,0 +1,10 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "sample_size": 10,
+  "mean_input_tokens": 2890.4,
+  "mean_output_tokens": 233.8,
+  "mean_total_tokens": 3124.2,
+  "cost_per_query_usd": 0.001452,
+  "cost_per_1k_queries_usd": 1.4516,
+  "local_retrieval_rerank_cost_usd": 0.0
+}

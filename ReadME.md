@@ -319,13 +319,52 @@ The `1000 / 150` (`top_n=7`) configuration was selected because it achieves the 
 
 > **Note on `nothing` Split Answer Relevancy (20.00%):** On unanswerable queries, Answer Relevancy achieved only 20.00%, despite 100.00% Faithfulness and 100.00% G-Eval pass rates. This illustrates a limitation of using Answer Relevancy alone to assess abstention: refusal-style answers may receive lower relevance scores even when they appropriately avoid unsupported claims. Faithfulness and the custom G-Eval rubric provide complementary evaluation signals, although neither metric alone establishes universally reliable abstention.
 
-
-
 #### 3. End-to-End Diagnostic Takeaways
 
 * **No Faithfulness Violations Detected:** The end-to-end evaluation achieved 100.00% Faithfulness (32/32) at the selected threshold. No faithfulness violations were detected by DeepEval in this 32-query test. This is an observed evaluation result, not proof that the system is hallucination-free.
 * **High End-to-End Answer Relevancy (`93.75%`):** **`30 / 32`** queries pass at `>= 0.50` (`100.00%` on `partial` and `nothing`, `90.00%` on `full`).
 * **Contextual Relevancy (42.86%) Is the Primary Optimization Lever:** Only 12 of 28 answerable queries passed the Contextual Relevancy threshold of 0.50 in the end-to-end evaluation. This indicates that improving the relevance of retrieved context is an important area for further optimization.
+
+## Operational Evaluation
+
+### Latency (CPU)
+
+Benchmarked on the first 10 queries of `dev_35.json`, with 20 candidates reranked to the top 7.
+
+**Reranker optimisation**
+
+| Reranker (`bge-reranker-base`) | Rerank mean | Rerank p50 | Rerank p95 | Retrieval total p50 |
+| :--- | ---: | ---: | ---: | ---: |
+| PyTorch FP32 | 8,894 ms | 8,998 ms | 10,517 ms | 9,067 ms |
+| OpenVINO FP32 | 6,706 ms | 6,904 ms | 8,344 ms | 7,000 ms |
+| OpenVINO int8 | 2,415 ms | 2,343 ms | 4,014 ms | 2,419 ms |
+
+OpenVINO int8 reduced median reranking latency by 74% compared with the PyTorch baseline.
+
+**Warm end-to-end latency (OpenVINO int8)**
+
+| Stage | Mean | p50 | p95 |
+| :--- | ---: | ---: | ---: |
+| First-stage retrieval (BM25 + dense + RRF) | 42 ms | 39 ms | 51 ms |
+| Cross-encoder reranking | 1,491 ms | 1,475 ms | 1,739 ms |
+| Generation | 1,508 ms | 1,490 ms | 1,862 ms |
+| **End-to-end** | **3,041 ms** | **3,021 ms** | **3,375 ms** |
+
+Cold start and warm-up time are excluded from these figures. Reranking was faster in the end-to-end run than in the standalone benchmark, so compare results within the same run type.
+
+### Cost
+
+Estimated generation cost using Gemini 3.5 Flash-Lite paid standard rates (December 2026): $0.30 per 1M input tokens and $2.50 per 1M output tokens.
+
+| Metric | Value |
+| :--- | ---: |
+| Mean input tokens | 2,890.4 |
+| Mean output tokens | 233.8 |
+| Estimated cost per query | $0.001452 |
+| Estimated cost per 1,000 queries | $1.45 |
+
+Development used free-tier APIs. The estimate excludes hosting and evaluation calls.
+
 
 ## Project Structure
 
@@ -339,7 +378,7 @@ AutoDamageRAG/
 │       ├── __init__.py
 │       ├── retriever.py                       # Baseline retriever
 │       ├── hybrid_rerank_retriever.py         # Hybrid + rerank
-│       ├── contextual_retriever.py    # Active best retriever 
+│       ├── contextual_retriever.py            # Active best retriever
 │       └── generator.py                       # Answer generator
 ├── evals/
 │   ├── __init__.py
@@ -350,7 +389,9 @@ AutoDamageRAG/
 │   ├── eval_generator_retrieve.py             # Generates retrieval + answer cache
 │   ├── generate_generator_answers.py
 │   ├── evaluate_retrival_triad.py             # Active DeepEval triad script
-│   └── results/                               # Results across all the evaluations 
+│   ├── eval_first_stage_latency.py            # BM25 + dense + RRF latency
+│   ├── eval_e2e_latency.py                    # End-to-end latency
+│   └── results/                               # Results across all the evaluations
 ├── .env.example
 ├── .gitignore
 ├── ReadME.md
@@ -410,32 +451,45 @@ python -m src.rag.contextual_retriever
 $env:PYTHONUTF8=1; python evals/eval_baseline.py
 
 # Contextual Hybrid + RRF + Reranker evaluation
-$env:PYTHONUTF8=1; python evals/eval_contextual_hybrid_rerank.py
+$env:PYTHONUTF8=1; python evals/eval_contextual_hybrid_rerank_850_120.py
 
 # Generate retrieval & answer cache
 $env:PYTHONUTF8=1; python evals/eval_generator_retrieve.py
 
 # Incremental DeepEval RAG Triad evaluation (Contextual Relevancy, Faithfulness, Answer Relevancy)
 $env:PYTHONUTF8=1; python evals/evaluate_retrival_triad.py
-
 ```
 
+### 5. Run Latency Benchmarks
+
+```powershell
+# First-stage retrieval latency (BM25 + Dense + RRF)
+$env:PYTHONUTF8=1; python evals/eval_first_stage_latency.py
+
+# Cross-encoder reranking latency
+$env:PYTHONUTF8=1; python evals/eval_rerank_latency.py
+
+# Warm end-to-end latency (retrieval + reranking + generation)
+$env:PYTHONUTF8=1; python evals/eval_e2e_latency.py
 ```
 
-```
 ## Tech Stack
 
-* **Core RAG Framework:** `langchain`, `langchain-core`,`langchain-text-splitters`
-* **Vector Database:** `chromadb`, `langchain-chroma`
-* **Embeddings:** `sentence-transformers`, `langchain-huggingface`
-* **LLM :** `langchain-groq`,`langchain-google-genai` (Gemini 3.5 Flash Lite)
-* **PDF Processing:** `pypdf`
-* **Evaluation & Monitoring:** `deepeval`, `sentry-sdk>=2.40`
-* **Custom Retrieval Metrics:** `scikit-learn`
-* **Application & Serving:** `streamlit`,`fastapi` 
-* **Configuration & Environment:** `python-dotenv`, 
-* **Data Analysis & Visualization:** `pandas`, `matplotlib`
+- **Core RAG Framework:** `langchain`, `langchain-core`, `langchain-text-splitters`
+- **Vector Database:** `chromadb`, `langchain-chroma`
+- **Embeddings & Reranking:** `sentence-transformers`, `langchain-huggingface`, `rank-bm25`
+- **Inference & Latency Optimization:** `openvino`, `optimum[openvino]`, `nncf`
+- **LLM:** `langchain-groq`, `langchain-google-genai` (Gemini 3.5 Flash Lite)
+- **PDF Processing:** `pypdf`
+- **Evaluation & Monitoring:** `deepeval`, `sentry-sdk>=2.40`
+- **Custom Retrieval & Latency Metrics:** `scikit-learn`, `numpy`
+- **Application & Serving:** `streamlit`, `fastapi`
+- **Configuration & Environment:** `python-dotenv`
+- **Data Analysis & Visualization:** `pandas`, `matplotlib`
 
-## Roadmap
-- [ ] Operational evaluation tracking end-to-end latency (retrieval, reranking, and generation breakdown) and token usage / API cost per query
-- [ ] FastAPI backend service + Streamlit interactive Q&A interface with cloud deployment
+## Future Improvements
+
+* **Metadata filtering:** Filter chunks by vehicle and policy type before reranking, with the aim of improving Contextual Precision and Contextual Relevancy while keeping recall.
+* **Larger evaluation:** Evaluate retrieval and end-to-end quality on 100+ queries from the 153-query golden dataset, using a paid API tier to avoid free-tier limits.
+* **Context pruning:** Remove near-duplicate clauses and test a reranker score threshold to reduce irrelevant context.
+* **Int8 quality check:** Compare retrieval quality between the PyTorch and OpenVINO int8 rerankers on the same queries.

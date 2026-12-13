@@ -14,8 +14,10 @@ __pycache__/
 *.egg-info/
 .pytest_cache/
 
-# Local vector database & DeepEval cache
+# Local vector databases, exported models & DeepEval cache
 chroma_store/
+chroma_store_contextual/
+models/
 .deepeval/
 
 # OS / Editor files
