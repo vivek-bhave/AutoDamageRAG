@@ -1,43 +1,25 @@
-
-# Core RAG Framework
+# Core RAG
 langchain
 langchain-core
 langchain-community
 langchain-text-splitters
 
-# Vector Database
+# Retrieval
 chromadb
 langchain-chroma
-
-# Embeddings
-sentence-transformers
+rank-bm25
+sentence-transformers[openvino]
 langchain-huggingface
 
-# LLM - Groq
+# LLMs
+langchain-google-genai
 langchain-groq
 
-# PDF Processing
+# PDF processing
 pypdf
 
-# Evaluation
-deepeval
-sentry-sdk>=2.40
-
-# Custom Retrieval Metrics
-scikit-learn
-# Experiment Tracking
-mlflow
-
-# Application
+# Application and configuration
 streamlit
-
-# Configuration and Environment
 python-dotenv
 PyYAML
-
-# Data Analysis and Visualization
 pandas
-matplotlib
-
-# Testing
-pytest
