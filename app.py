@@ -26,10 +26,10 @@ GITHUB_URL = "https://github.com/vivek-bhave/AutoDamageRAG"
 COOLDOWN_SEC = 5
 
 SAMPLES = {
-    "Depreciation on parts": "What depreciation rates apply to replaced glass, rubber, and fibre-glass parts after an accident?",
-    "Voluntary deductible": "If I choose a voluntary deductible of Rs. 3,000 for my two-wheeler, how much OD discount do I get?",
-    "Drink-driving exclusion": "Does the Private Car Standalone Own-Damage policy cover damage caused while driving under the influence of alcohol?",
-    "Out-of-scope test": "What special coverage for autonomous Level-4 LiDAR sensor calibration is provided under Endorsement IMT.99?",
+    "✅ Answerable: Total loss": "When is a private car considered a Constructive Total Loss (CTL)?",
+    "✅ Answerable: Drink-driving": "Does the Private Car Standalone Own-Damage policy cover damage caused while driving under the influence of alcohol?",
+    "🟡 Partial: EV battery cover": "What does the EV Battery, Charger and Accessories Cover insure, is damage from power surges covered, and what premium percentage of battery value is charged for it?",
+    "⛔ Unanswerable: Helmet fine": "What is the traffic police challan amount for riding a two-wheeler without a helmet under the Motor Vehicles Act?",
 }
 
 st.session_state.setdefault("query_text", "")
