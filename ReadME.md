@@ -4,6 +4,45 @@ A domain-specific Retrieval-Augmented Generation (RAG) system tailored for **veh
 
 ---
 
+## Problem Statement & Business Use Case
+
+Motor insurance policy information is distributed across multiple lengthy and complex documents, including base policy wordings, add-on covers, exclusions, and India Motor Tariff (IMT) endorsements.
+
+Answering policy-related questions requires users to manually locate, cross-reference, and interpret relevant policy clauses across these documents.
+
+### 1. Existing Workflow (Without AutoDamageRAG)
+
+- Manually searching through multiple insurance policy documents.
+- Cross-referencing related clauses across base policies, add-on covers, exclusions, and endorsements.
+- Interpreting the retrieved policy information.
+- Formulating an answer to the user's question.
+
+### 2. Business Problems
+
+- **Time Consumption:** Manually searching and interpreting lengthy policy documents is time-consuming.
+- **Manual Effort:** Information retrieval and interpretation require continuous human involvement.
+- **Repetition:** Similar document searches and interpretations are performed repeatedly for different inquiries.
+- **Complexity:** Technical terminology, policy conditions, exclusions, and endorsements make information difficult to interpret.
+- **Human Error:** Relevant clauses, conditions, or exceptions may be overlooked during manual searching.
+
+### 3. Proposed Solution
+
+**AutoDamageRAG** automates the manual information retrieval and question-answering workflow using Retrieval-Augmented Generation (RAG).
+
+The system allows users to ask natural language questions and receive concise, policy-grounded answers with verifiable document and page-level citations.
+
+It retrieves relevant policy clauses, supplies them to an LLM for interpretation and answer generation, and explicitly acknowledges insufficient information rather than generating unsupported answers.
+
+### 4. Expected Business Benefits
+
+- **Time Savings:** Reduces the time spent manually searching and interpreting policy documents.
+- **Reduced Manual Effort:** Minimizes repetitive document reading and cross-referencing.
+- **Increased Productivity:** Enables claims executives to potentially handle more inquiries in less time.
+- **Improved Accessibility:** Helps policyholders understand complex insurance policy information through natural language interactions.
+- **Improved Traceability:** Enables users to verify generated answers against the original policy documents through source citations.
+
+> These are expected business benefits. The current project evaluates technical performance, including retrieval quality, generation quality, latency, and estimated operational cost, rather than measured business outcomes.
+
 ## Architecture Overview
 
 ```text
